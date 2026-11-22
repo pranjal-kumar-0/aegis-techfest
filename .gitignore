@@ -1,0 +1,21 @@
+# dependencies and build output
+node_modules
+.next
+*.tsbuildinfo
+next-env.d.ts
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# generated, rebuilt by `npm run preprocess`
+backend/data/compact
+
+# local noise
+.DS_Store
+*.log
+
+# build output and python caches
+dist
+__pycache__
