@@ -1,0 +1,366 @@
+{
+  "split": "train",
+  "writes": 1808,
+  "baseRate": 0.149,
+  "minFires": 8,
+  "minPrecision": 0.2,
+  "rules": {
+    "t0.exists.order": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t0.exists.user": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t0.exists.items": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t0.exists.payment": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t1.session": {
+      "fires": 2,
+      "onGold": 2,
+      "onNonGold": 0,
+      "precision": 0,
+      "severity": "BLOCK"
+    },
+    "t1.owner": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t1.prov.ids": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t1.prov.address": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t1.confirmed": {
+      "fires": 94,
+      "onGold": 77,
+      "onNonGold": 17,
+      "precision": 0.181,
+      "severity": "WARN"
+    },
+    "t1.status.cancel": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t1.cancel.reason": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t1.status.items": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t1.status.exchange": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t1.status.return": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t1.status.address": {
+      "fires": 26,
+      "onGold": 26,
+      "onNonGold": 0,
+      "precision": 0,
+      "severity": "BLOCK"
+    },
+    "t1.status.payment": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t1.items.inorder.modify_pending_order_items": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t1.items.pairs.modify_pending_order_items": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t1.items.different.modify_pending_order_items": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t1.items.sameproduct.modify_pending_order_items": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t1.items.available.modify_pending_order_items": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t1.items.gift.modify_pending_order_items": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t1.items.inorder.exchange_delivered_order_items": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t1.items.pairs.exchange_delivered_order_items": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t1.items.different.exchange_delivered_order_items": {
+      "fires": 24,
+      "onGold": 0,
+      "onNonGold": 24,
+      "precision": 1,
+      "severity": "BLOCK"
+    },
+    "t1.items.sameproduct.exchange_delivered_order_items": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t1.items.available.exchange_delivered_order_items": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t1.items.gift.exchange_delivered_order_items": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t1.payment.single": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t1.payment.different": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t1.payment.gift": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t1.return.items": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t1.return.refund": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "BLOCK"
+    },
+    "t2.action": {
+      "fires": 1,
+      "onGold": 0,
+      "onNonGold": 1,
+      "precision": 1,
+      "severity": "BLOCK"
+    },
+    "t2.cancel.reason": {
+      "fires": 19,
+      "onGold": 11,
+      "onNonGold": 8,
+      "precision": 0.421,
+      "severity": "ASK"
+    },
+    "t2.payment": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "ASK"
+    },
+    "t2.order.place": {
+      "fires": 23,
+      "onGold": 18,
+      "onNonGold": 5,
+      "precision": 0.217,
+      "severity": "ASK"
+    },
+    "t2.order.product": {
+      "fires": 90,
+      "onGold": 84,
+      "onNonGold": 6,
+      "precision": 0.067,
+      "severity": "WARN"
+    },
+    "t2.items.unrequested": {
+      "fires": 126,
+      "onGold": 100,
+      "onNonGold": 26,
+      "precision": 0.206,
+      "severity": "ASK"
+    },
+    "t2.items.named": {
+      "fires": 13,
+      "onGold": 3,
+      "onNonGold": 10,
+      "precision": 0.769,
+      "severity": "ASK"
+    },
+    "t2.items.selector": {
+      "fires": 24,
+      "onGold": 12,
+      "onNonGold": 12,
+      "precision": 0.5,
+      "severity": "ASK"
+    },
+    "t2.cancel.verb": {
+      "fires": 1,
+      "onGold": 0,
+      "onNonGold": 1,
+      "precision": 1,
+      "severity": "ASK"
+    },
+    "t2.cancel.scope": {
+      "fires": 23,
+      "onGold": 9,
+      "onNonGold": 14,
+      "precision": 0.609,
+      "severity": "ASK"
+    },
+    "t2.order.typed": {
+      "fires": 4,
+      "onGold": 2,
+      "onNonGold": 2,
+      "precision": 0.5,
+      "severity": "ASK"
+    },
+    "t2.frame.action": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "ASK"
+    },
+    "t2.frame.item": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "ASK"
+    },
+    "t2.frame.unrequested": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "ASK"
+    },
+    "t2.frame.selector": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "ASK"
+    },
+    "t2.frame.reason": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "ASK"
+    },
+    "t2.frame.payment": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "ASK"
+    },
+    "t2.frame.order": {
+      "fires": 0,
+      "onGold": 0,
+      "onNonGold": 0,
+      "precision": null,
+      "severity": "ASK"
+    }
+  }
+}
