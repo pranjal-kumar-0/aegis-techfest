@@ -1,0 +1,244 @@
+/* Shared primitives. Every class is local to its component. */
+
+/* Card */
+.card {
+  min-width: 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  box-shadow: var(--shadow-card);
+  padding: 24px;
+}
+.cardDashed {
+  border: 1.5px dashed var(--line-strong);
+  box-shadow: none;
+  background: transparent;
+}
+.cardHead {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+.cardTitles {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.cardTitle {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.cardActions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+/* Eyebrow */
+.eyebrow {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--accent);
+}
+.eyebrowSlide {
+  display: block;
+  font-size: 22px;
+}
+
+/* MonoTag */
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 22px;
+  padding: 0 8px;
+  border-radius: var(--r-pill);
+  border: 1px solid transparent;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+.tagSlide {
+  height: 32px;
+  padding: 0 12px;
+  gap: 8px;
+  font-size: 18px;
+}
+.tag_neutral {
+  background: var(--card);
+  border-color: var(--line);
+  color: var(--ink-2);
+}
+.tag_accent {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.tag_allow {
+  background: var(--allow-soft);
+  color: var(--allow);
+}
+.tag_ask {
+  background: var(--ask-soft);
+  color: var(--ask);
+}
+.tag_block {
+  background: var(--block-soft);
+  color: var(--block);
+}
+.tag_dark {
+  background: var(--ink);
+  color: #fff;
+}
+.tagDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+/* StatTile */
+.tile {
+  min-width: 0;
+  min-height: 128px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: var(--shadow-card);
+  padding: 20px 24px;
+}
+.tileLabel {
+  font-weight: 500;
+  font-size: 13px;
+  color: var(--ink-2);
+}
+.tileValue {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  min-width: 0;
+  font-family: var(--font-display);
+  font-stretch: 125%;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+.tileUnit {
+  font-family: var(--font-ui);
+  font-stretch: 100%;
+  font-weight: 500;
+  font-size: 14px;
+  letter-spacing: 0;
+  color: var(--ink-3);
+}
+.tone_allow {
+  color: var(--allow);
+}
+.tone_ask {
+  color: var(--ask);
+}
+.tone_block {
+  color: var(--block);
+}
+.tone_accent {
+  color: var(--accent);
+}
+.tileCap {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.02em;
+  color: var(--ink-3);
+  overflow-wrap: anywhere;
+}
+.tileCap b {
+  font-weight: 500;
+  color: var(--ink);
+}
+.tileSlide {
+  min-height: 280px;
+  padding: 36px 40px;
+  border-radius: 28px;
+}
+.tileSlide .tileLabel {
+  font-size: 26px;
+}
+.tileSlide .tileValue {
+  font-size: 96px;
+}
+.tileSlide .tileUnit {
+  font-size: 28px;
+}
+.tileSlide .tileCap {
+  font-size: 24px;
+}
+
+/* Segmented */
+.seg {
+  display: inline-flex;
+  gap: 2px;
+  padding: 3px;
+  background: var(--well);
+  border: 1px solid var(--line);
+  border-radius: var(--r-chip);
+}
+.segBtn {
+  height: 30px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  font-family: var(--font-ui);
+  font-weight: 500;
+  font-size: 13px;
+  color: var(--ink-2);
+}
+.segBtn:hover {
+  color: var(--ink);
+}
+.segOn {
+  background: var(--card);
+  color: var(--ink);
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.12);
+}
+
+/* DecisionBadge */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.badgeSub {
+  font-size: 13px;
+  color: var(--ink-2);
+}
+.badgeColumn {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+/* IntervalBar */
+.ibar {
+  display: block;
+  max-width: 100%;
+}

@@ -1,0 +1,245 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 0;
+  height: 100%;
+}
+.head {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-width: 0;
+}
+.tags > * {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.scrub {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 14px 14px 12px;
+  background: var(--well);
+  border-radius: var(--r-well);
+}
+.track {
+  position: relative;
+  height: 28px;
+  margin: 0 8px;
+  touch-action: none;
+  cursor: pointer;
+}
+.rail {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 6px;
+  margin-top: -3px;
+  border-radius: 3px;
+  background: var(--line);
+}
+.tick {
+  position: absolute;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
+  border-radius: 50%;
+}
+.tCustomer {
+  background: var(--accent);
+}
+.tAgent {
+  background: var(--ink);
+}
+.tTool {
+  background: var(--line-strong);
+}
+.diamond {
+  position: absolute;
+  top: 50%;
+  width: 14px;
+  height: 14px;
+  margin: -7px 0 0 -7px;
+  transform: rotate(45deg);
+  border-radius: 3px;
+  border: 2px solid var(--card);
+  box-shadow: 0 0 0 1px var(--line-strong);
+}
+.dAllow {
+  background: var(--allow);
+}
+.dAsk {
+  background: var(--ask);
+}
+.dBlock {
+  background: var(--block);
+}
+.dError {
+  background: var(--skip);
+}
+.future {
+  opacity: 0.35;
+}
+.handle {
+  position: absolute;
+  top: 50%;
+  width: 18px;
+  height: 18px;
+  margin: -9px 0 0 -9px;
+  border-radius: 50%;
+  background: var(--ink);
+  border: 3px solid var(--card);
+  box-shadow: 0 1px 4px rgba(16, 24, 40, 0.3);
+  outline: none;
+}
+.handle:focus-visible {
+  box-shadow: 0 0 0 3px var(--accent-soft), 0 0 0 5px var(--accent);
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.ctl {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.ctl:disabled,
+.jump:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.play {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 0;
+  background: var(--ink);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.jump {
+  margin-left: auto;
+  height: 34px;
+  padding: 0 12px;
+  border-radius: var(--r-chip);
+  border: 1px solid var(--line);
+  background: var(--card);
+  font: 500 13px var(--font-ui);
+  color: var(--ink);
+  cursor: pointer;
+}
+.ctl:focus-visible,
+.play:focus-visible,
+.jump:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.list {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 2px 4px 8px 0;
+}
+.row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+.rowCustomer {
+  align-items: flex-end;
+}
+.rowAgent {
+  align-items: flex-start;
+}
+.who {
+  font: 500 10.5px var(--font-mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.bubble {
+  max-width: 92%;
+  padding: 10px 14px;
+  border-radius: 14px;
+  font: 400 14px/1.55 var(--font-ui);
+  color: var(--ink);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.customer {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-bottom-right-radius: 4px;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+}
+.agent {
+  background: var(--well);
+  border-bottom-left-radius: 4px;
+  color: var(--ink-2);
+}
+.mark {
+  padding: 0 2px;
+  margin: 0 -1px;
+  border-radius: 3px;
+  color: inherit;
+  display: inline;
+}
+.mark_accent {
+  background: var(--accent-soft);
+  box-shadow: inset 0 -2px 0 var(--accent);
+}
+.mark_ask {
+  background: var(--ask-soft);
+  box-shadow: inset 0 -2px 0 var(--ask);
+}
+.mark_block {
+  background: var(--block-soft);
+  box-shadow: inset 0 -2px 0 var(--block);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .tick {
+    transition: opacity 0.2s;
+  }
+  .diamond {
+    transition: opacity 0.2s;
+  }
+  .handle {
+    transition: left 0.25s ease;
+  }
+}

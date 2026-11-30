@@ -1,0 +1,331 @@
+.pipe {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr) 52px;
+  grid-template-rows: auto auto auto;
+  row-gap: 10px;
+  min-width: 0;
+}
+
+.node {
+  grid-row: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+}
+.nodeAgent {
+  grid-column: 1;
+  align-items: flex-start;
+}
+.nodeDb {
+  grid-column: 3;
+  align-items: flex-end;
+}
+.circle {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  z-index: 1;
+}
+.nodeDb .circle {
+  background: var(--card);
+  color: var(--ink);
+  border: 1.5px solid var(--line-strong);
+}
+.nodeLabel {
+  font: 500 10.5px var(--font-mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.agentRing {
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  opacity: 0;
+  pointer-events: none;
+}
+.ring_ask {
+  border-color: var(--ask);
+  opacity: 1;
+}
+.ring_block {
+  border-color: var(--block);
+  opacity: 1;
+}
+.dbFill {
+  position: absolute;
+  inset: -1.5px;
+  border-radius: 50%;
+  background: var(--allow);
+  opacity: 0;
+}
+.dbOn {
+  opacity: 1;
+}
+.nodeDb .circle svg {
+  position: relative;
+}
+.dbOn ~ svg {
+  color: #fff;
+}
+
+.rail {
+  grid-column: 2;
+  grid-row: 1;
+  position: relative;
+  height: 44px;
+  min-width: 0;
+}
+.line {
+  position: absolute;
+  left: -32px;
+  right: -32px;
+  top: 19px;
+  height: 2px;
+  background: repeating-linear-gradient(90deg, var(--line-strong) 0 6px, transparent 6px 10px);
+}
+.stop {
+  position: absolute;
+  top: 14px;
+  width: 12px;
+  height: 12px;
+  margin-left: -6px;
+  border-radius: 50%;
+  background: var(--card);
+  border: 2px solid var(--line-strong);
+}
+.token {
+  position: absolute;
+  left: 0;
+  top: 5px;
+  height: 30px;
+  width: 28px;
+  opacity: 0;
+  border-radius: 999px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  box-shadow: 0 6px 16px -6px rgba(16, 24, 40, 0.35), 0 1px 2px rgba(16, 24, 40, 0.08);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.tokenText {
+  padding: 0 12px;
+  font: 600 12.5px var(--font-ui);
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.lanes {
+  grid-column: 2;
+  grid-row: 2;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  align-items: stretch;
+}
+.lane {
+  position: relative;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 12px 14px;
+  background: var(--well);
+  border-radius: var(--r-well);
+}
+.ring {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--r-well);
+  border: 2px solid transparent;
+  opacity: 0;
+  pointer-events: none;
+}
+.tone_ask .ring {
+  border-color: var(--ask);
+  opacity: 1;
+}
+.tone_block .ring {
+  border-color: var(--block);
+  opacity: 1;
+}
+.laneSkip {
+  opacity: 0.45;
+}
+.laneDashed {
+  background: transparent;
+  border: 1.5px dashed var(--line-strong);
+}
+.laneHead {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+.q {
+  font: 600 15px/1.25 var(--font-ui);
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.note {
+  margin: 0;
+  font: 400 12.5px/1.5 var(--font-ui);
+  color: var(--ink-2);
+}
+.checks {
+  list-style: none;
+  margin: 4px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.check {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  min-width: 0;
+}
+.glyph {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.gPass {
+  color: var(--allow);
+}
+.gAsk {
+  color: var(--ask);
+}
+.gFail {
+  color: var(--block);
+}
+.checkText {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.checkLabel {
+  font: 500 13px/1.35 var(--font-ui);
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.checkMsg {
+  font: 400 12px/1.45 var(--font-ui);
+  color: var(--ink-2);
+  overflow-wrap: anywhere;
+}
+.fold {
+  border: 0;
+  background: none;
+  padding: 0;
+  font: 500 13px/1.35 var(--font-ui);
+  color: var(--ink);
+  cursor: pointer;
+  text-align: left;
+}
+.fold:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.caret {
+  margin-left: 6px;
+  font-family: var(--font-mono);
+  color: var(--ink-3);
+}
+.count {
+  margin-top: auto;
+  padding-top: 8px;
+  font: 500 12px/1.4 var(--font-mono);
+  color: var(--ink-2);
+}
+
+.slide {
+  grid-template-columns: 96px minmax(0, 1fr) 96px;
+  row-gap: 8px;
+}
+.slide .circle {
+  width: 72px;
+  height: 72px;
+}
+.slide .circle svg {
+  width: 32px;
+  height: 32px;
+}
+.slide .nodeLabel {
+  font-size: 20px;
+}
+.slide .rail {
+  height: 80px;
+}
+.slide .line {
+  left: -60px;
+  right: -60px;
+  top: 35px;
+}
+.slide .stop {
+  top: 28px;
+  width: 18px;
+  height: 18px;
+  margin-left: -9px;
+}
+.slide .token {
+  top: 10px;
+  height: 52px;
+}
+.slide .tokenText {
+  font-size: 24px;
+}
+.slide .lane {
+  padding: 16px 18px;
+  gap: 10px;
+}
+.slide .laneHead {
+  gap: 8px;
+}
+.slide .q {
+  font-size: 28px;
+}
+.slide .note,
+.slide .checkLabel,
+.slide .checkMsg,
+.slide .fold {
+  font-size: 24px;
+  line-height: 1.3;
+}
+.slide .checks {
+  gap: 6px;
+  margin-top: 0;
+}
+.slide .check {
+  gap: 10px;
+}
+.slide .glyph {
+  width: 24px;
+  height: 24px;
+  margin-top: 3px;
+}
+.slide .count {
+  font-size: 22px;
+}
+
+.slide .tokenText > span {
+  font-size: 24px;
+}

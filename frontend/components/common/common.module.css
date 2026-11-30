@@ -1,0 +1,124 @@
+.chip {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 8px;
+  border-radius: 4px;
+  font-size: var(--fs-12);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border: 1px solid currentColor;
+  background: var(--white);
+}
+
+.chipSm {
+  height: 18px;
+  padding: 0 6px;
+  font-size: 10px;
+}
+
+.allow {
+  color: var(--allow);
+  background: var(--allow-tint);
+}
+
+.block {
+  color: var(--block);
+  background: var(--block-tint);
+}
+
+.ask {
+  color: var(--ask);
+  background: var(--ask-tint);
+}
+
+.fact {
+  display: inline-flex;
+  gap: 4px;
+  font-size: var(--fs-12);
+  white-space: nowrap;
+}
+
+.factLabel {
+  color: var(--ink-2);
+}
+
+.factOn {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.factOff {
+  color: var(--ink);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: var(--hair);
+  text-underline-offset: 3px;
+}
+
+.empty {
+  margin: 48px auto;
+  max-width: 560px;
+  padding: 32px;
+  border: 1px solid var(--hair);
+  border-radius: var(--radius);
+  text-align: left;
+}
+
+.emptyTitle {
+  margin: 0 0 8px;
+  font-size: var(--fs-16);
+  font-weight: 600;
+}
+
+.emptyBody {
+  color: var(--ink-2);
+  line-height: 1.6;
+}
+
+.cmd {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 6px 10px;
+  background: var(--surface);
+  border: 1px solid var(--hair);
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: var(--fs-12);
+}
+
+.dot {
+  display: inline-block;
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1.5px solid var(--idle);
+  background: var(--white);
+}
+
+.dot[data-status="pass"] {
+  border-color: var(--allow);
+  background: var(--allow);
+}
+
+.dot[data-status="warn"] {
+  border-color: var(--ask);
+  background: var(--white);
+}
+
+.dot[data-status="ask"] {
+  border-color: var(--ask);
+  background: var(--ask);
+}
+
+.dot[data-status="fail"] {
+  border-color: var(--block);
+  background: var(--block);
+}
+
+.dot[data-status="skip"] {
+  border-color: var(--idle);
+  border-style: dashed;
+}

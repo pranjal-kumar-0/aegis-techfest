@@ -1,0 +1,81 @@
+.wrap {
+  min-width: 0;
+}
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin-bottom: 12px;
+  font-size: 13px;
+  color: var(--ink-2);
+}
+.legendSlide {
+  gap: 12px 32px;
+  font-size: 22px;
+  margin-bottom: 16px;
+}
+.key {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: 4px;
+}
+.svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.plot {
+  fill: var(--well);
+}
+.grid {
+  stroke: var(--line-strong);
+  stroke-width: 1;
+  stroke-dasharray: 2 4;
+}
+.gridZero {
+  stroke: var(--line-strong);
+  stroke-width: 1;
+}
+.axis {
+  font-family: var(--font-mono);
+  fill: var(--ink-3);
+  text-anchor: middle;
+}
+.label {
+  font-family: var(--font-ui);
+  font-weight: 600;
+  fill: var(--ink);
+}
+.val {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  fill: var(--ink);
+}
+.n {
+  font-family: var(--font-mono);
+  fill: var(--ink-3);
+  text-anchor: end;
+}
+.nStart {
+  text-anchor: start;
+}
+.bar,
+.whisker {
+  transform-box: fill-box;
+}
+.bar {
+  transform-origin: 0 50%;
+}
+.whisker {
+  transform-origin: 50% 50%;
+}
+.sep {
+  stroke: var(--line);
+  stroke-width: 1;
+}

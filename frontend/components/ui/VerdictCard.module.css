@@ -1,0 +1,101 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 0;
+}
+.panel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 16px;
+  padding: 18px 20px;
+  border-radius: var(--r-well);
+}
+.panel_allow {
+  background: var(--allow-soft);
+  color: var(--allow);
+}
+.panel_ask {
+  background: var(--ask-soft);
+  color: var(--ask);
+}
+.panel_block {
+  background: var(--block-soft);
+  color: var(--block);
+}
+.panel_dark,
+.panel_neutral {
+  background: var(--well);
+  color: var(--ink);
+}
+.word {
+  font: 800 44px/1 var(--font-display);
+  font-stretch: 125%;
+  letter-spacing: -0.02em;
+}
+.sub {
+  font: 500 14px var(--font-ui);
+  color: var(--ink-2);
+}
+.back {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.bubble {
+  margin: 0;
+  min-height: 3em;
+  padding: 14px 16px;
+  background: var(--well);
+  border: 1px solid var(--line);
+  border-radius: 14px 14px 14px 4px;
+  font: 400 13px/1.6 var(--font-mono);
+  color: var(--ink);
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.nothing,
+.wait {
+  margin: 0;
+  font: 400 15px/1.5 var(--font-ui);
+  color: var(--ink-2);
+}
+.rule {
+  font: 400 14px var(--font-ui);
+  color: var(--ink-2);
+}
+.rule summary {
+  cursor: pointer;
+  font-weight: 500;
+  width: fit-content;
+}
+.rule ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  overflow-wrap: anywhere;
+}
+.slide .word {
+  font-size: 96px;
+}
+.slide .sub {
+  font-size: 28px;
+}
+.slide .bubble {
+  font-size: 24px;
+}
+.slide .nothing,
+.slide .wait {
+  font-size: 26px;
+}
+.slide .rule {
+  font-size: 24px;
+}
+.micros {
+  margin: 0;
+  font: 400 12px var(--font-mono);
+  color: var(--ink-3);
+}

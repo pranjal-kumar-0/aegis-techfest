@@ -1,0 +1,46 @@
+.nav {
+  height: 64px;
+  position: relative;
+  z-index: 5;
+}
+.inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  font-family: var(--font-display);
+  font-stretch: 125%;
+  font-weight: 700;
+  font-size: 20px;
+  color: var(--ink);
+}
+.links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  font-weight: 500;
+  font-size: 15px;
+}
+.links a {
+  color: var(--ink-2);
+  text-decoration: none;
+}
+.links a:hover,
+.links a.active {
+  color: var(--ink);
+}
+.footer {
+  padding: 24px 0 40px;
+  font: 400 13px var(--font-ui);
+  color: var(--ink-3);
+}
+.footer a {
+  color: var(--ink-2);
+}

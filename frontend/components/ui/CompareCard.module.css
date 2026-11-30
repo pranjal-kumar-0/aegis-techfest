@@ -1,0 +1,145 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+.cols,
+.row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 36px minmax(0, 1fr);
+  gap: 0 6px;
+  align-items: stretch;
+}
+.colHead {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font: 500 12px var(--font-mono);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  padding: 0 4px 6px;
+  border-bottom: 1px solid var(--line);
+}
+.cols > div:nth-child(2) {
+  border-bottom: 1px solid var(--line);
+}
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+.dotAccent {
+  background: var(--accent);
+}
+.dotInk {
+  background: var(--ink);
+}
+.row {
+  border-radius: var(--r-well);
+  padding: 12px 8px;
+}
+.row_allow {
+  background: var(--allow-soft);
+}
+.row_ask {
+  background: var(--ask-soft);
+}
+.row_block {
+  background: var(--block-soft);
+}
+.said,
+.has {
+  min-width: 0;
+  font: 400 15px/1.5 var(--font-ui);
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.said {
+  border-right: 1px solid rgba(11, 13, 18, 0.1);
+  padding-right: 10px;
+}
+.has {
+  padding-left: 4px;
+}
+.head {
+  font: 700 20px/1.25 var(--font-display);
+  font-stretch: 125%;
+  letter-spacing: -0.01em;
+}
+.none {
+  color: var(--ink-3);
+  font-style: italic;
+}
+.hasText {
+  position: relative;
+  display: inline;
+}
+.underline {
+  display: block;
+  height: 2px;
+  margin-top: 6px;
+  border-radius: 1px;
+}
+.ul_ask {
+  background: var(--ask);
+}
+.ul_block {
+  background: var(--block);
+}
+.mid {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mid_allow {
+  color: var(--allow);
+}
+.mid_ask {
+  color: var(--ask);
+}
+.mid_block {
+  color: var(--block);
+}
+.wait,
+.match {
+  margin: 8px 0 0;
+  font: 400 14px/1.5 var(--font-ui);
+  color: var(--ink-2);
+}
+.note {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: var(--r-well);
+  background: var(--well);
+  font: 400 13.5px/1.5 var(--font-ui);
+  color: var(--ink-2);
+}
+.foot {
+  margin: 4px 0 0;
+  font: 400 11.5px/1.5 var(--font-mono);
+  letter-spacing: 0.02em;
+  color: var(--ink-3);
+}
+.slide .head {
+  font-size: 40px;
+}
+.slide .said,
+.slide .has {
+  font-size: 28px;
+}
+.slide .colHead {
+  font-size: 20px;
+}
+.slide .row {
+  padding: 22px 12px;
+}
+.slide .note,
+.slide .wait,
+.slide .match {
+  font-size: 24px;
+}
+.slide .foot {
+  font-size: 20px;
+}
