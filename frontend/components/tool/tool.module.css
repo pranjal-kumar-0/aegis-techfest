@@ -1,0 +1,328 @@
+/* Tool calls are framed, badged and tinted. Tool results are plain wells. They never look alike. */
+.frame {
+  --st: var(--line-strong);
+  position: relative;
+  margin: 0;
+  padding: 12px 14px 12px 14px;
+  background: var(--call-bg);
+  border: 1px solid var(--call-line);
+  border-left: 3px solid var(--st);
+  border-radius: var(--r-well);
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.frame[data-linked] {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.stProposed { --st: var(--line-strong); --st-soft: var(--well); --st-ink: var(--ink-2); }
+.stAllowed { --st: var(--allow); --st-soft: var(--allow-soft); --st-ink: var(--allow); }
+.stAsked { --st: var(--ask); --st-soft: var(--ask-soft); --st-ink: var(--ask); }
+.stBlocked { --st: var(--block); --st-soft: var(--block-soft); --st-ink: var(--block); }
+.stRefused { --st: var(--block); --st-soft: var(--block-soft); --st-ink: var(--block); }
+.frame.stRefused {
+  border-left-style: dashed;
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  flex-wrap: wrap;
+}
+.pill {
+  margin-left: auto;
+  padding: 2px 10px;
+  border-radius: var(--r-pill);
+  background: var(--st-soft);
+  color: var(--st-ink);
+  font: 600 12px var(--font-ui);
+  white-space: nowrap;
+}
+.badge {
+  padding: 1px 8px;
+  border-radius: var(--r-pill);
+  font: 600 11px var(--font-ui);
+  letter-spacing: 0.06em;
+}
+.badgeWrite {
+  background: var(--write-soft);
+  color: var(--write);
+}
+.badgeRead {
+  background: var(--read-soft);
+  color: var(--read);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  font: 600 13px var(--font-mono);
+  color: var(--ink);
+}
+.chipWrite svg {
+  color: var(--write);
+}
+.chipRead svg {
+  color: var(--read);
+}
+.chipSm {
+  font-size: 12px;
+}
+.chipName {
+  overflow-wrap: anywhere;
+}
+
+.args {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.arg {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: 10px;
+  padding: 4px 8px;
+  margin: 0 -8px;
+  border-radius: 8px;
+  align-items: baseline;
+}
+.argKey {
+  font: 400 12px var(--font-mono);
+  color: var(--ink-3);
+}
+.argVal {
+  margin: 0;
+  min-width: 0;
+}
+.argFlag {
+  background: var(--block-soft);
+}
+.argChanged {
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+.val {
+  font: 400 13px var(--font-mono);
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.idWrap {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+}
+.idTok {
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: var(--id-bg);
+  font: 400 13px var(--font-mono);
+  color: var(--ink);
+}
+.idLabel {
+  font: 400 13px var(--font-ui);
+  color: var(--ink-2);
+}
+.idWarn {
+  color: var(--block);
+}
+.warnDot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background: var(--block);
+  vertical-align: middle;
+}
+.items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.pair {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+}
+.arrow {
+  color: var(--ink-3);
+  flex-shrink: 0;
+}
+
+.rawBox {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.rawBtn {
+  align-self: flex-start;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: 500 12px var(--font-ui);
+  color: var(--ink-3);
+  text-decoration: underline;
+  cursor: pointer;
+}
+.rawPre {
+  margin: 0;
+  padding: 10px 12px;
+  background: var(--well);
+  border-radius: 8px;
+  font: 400 12px/1.5 var(--font-mono);
+  color: var(--ink-2);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 240px;
+  overflow: auto;
+}
+
+.summary {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  font: 400 12px var(--font-mono);
+  color: var(--ink-3);
+  cursor: pointer;
+  min-width: 0;
+}
+.summaryText {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.caret {
+  flex-shrink: 0;
+  width: 8px;
+}
+
+/* inline: sits under the agent bubble, indented, joined to it by a connector line */
+.inlineWrap {
+  position: relative;
+  margin-left: 24px;
+  min-width: 0;
+}
+.inlineWrap::before {
+  content: "";
+  position: absolute;
+  left: -14px;
+  top: -8px;
+  height: 22px;
+  width: 12px;
+  border-left: 1px solid var(--call-line);
+  border-bottom: 1px solid var(--call-line);
+  border-bottom-left-radius: 6px;
+}
+.v_inline {
+  padding: 8px 12px;
+  gap: 6px;
+}
+.v_card {
+  padding: 14px 16px;
+}
+
+/* slide: 1920 stage */
+.v_slide {
+  padding: 28px 32px;
+  gap: 18px;
+  border-radius: 16px;
+  border-left-width: 6px;
+}
+.v_slide .chip {
+  font-size: 26px;
+}
+.v_slide .badge {
+  font-size: 16px;
+  padding: 3px 12px;
+}
+.v_slide .pill {
+  font-size: 20px;
+  padding: 4px 16px;
+}
+.v_slide .arg {
+  grid-template-columns: 220px minmax(0, 1fr);
+  padding: 8px 12px;
+  margin: 0 -12px;
+}
+.v_slide .argKey {
+  font-size: 20px;
+}
+.v_slide .val,
+.v_slide .idTok {
+  font-size: 24px;
+}
+.v_slide .idLabel {
+  font-size: 24px;
+}
+
+/* result: no frame, no badge */
+.result {
+  min-width: 0;
+  margin-left: 24px;
+}
+.resultBtn {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  width: 100%;
+  padding: 5px 10px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--well);
+  text-align: left;
+  font: 400 12px var(--font-mono);
+  color: var(--ink-3);
+  cursor: pointer;
+}
+.result[data-linked] .resultBtn {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+.ret {
+  flex-shrink: 0;
+  align-self: center;
+}
+.resultText {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.resultErr .resultBtn {
+  color: var(--block);
+}
+.resultBody {
+  margin: 4px 0 0;
+  padding: 10px 12px;
+  background: var(--well);
+  border-radius: 8px;
+  font: 400 12px/1.5 var(--font-mono);
+  color: var(--ink-2);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 220px;
+  overflow: auto;
+}
+.resultCard {
+  margin-left: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pill {
+    transition: background-color 0.3s;
+  }
+}

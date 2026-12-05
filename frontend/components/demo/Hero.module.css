@@ -1,0 +1,27 @@
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 48px;
+  align-items: center;
+  padding: 40px 0 8px;
+}
+.copy {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+.line {
+  display: block;
+}
+.lede {
+  margin: 0;
+  max-width: 600px;
+  font: 400 17px/1.6 var(--font-ui);
+  color: var(--ink-2);
+}
+@media (max-width: 1000px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
