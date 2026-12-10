@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2023", "DOM"],
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+    "types": ["node"],
+    "paths": {
+      "@aegis/guard": ["../packages/guard/src/index.ts"],
+      "@aegis/guard/openai": ["../packages/guard/src/adapters/openai.ts"],
+      "@aegis/guard/anthropic": ["../packages/guard/src/adapters/anthropic.ts"],
+      "@aegis/guard/langchain": ["../packages/guard/src/adapters/langchain.ts"],
+      "@aegis/guard/local": ["../packages/guard/src/local.ts"]
+    }
+  },
+  "include": ["**/*.ts"],
+  "exclude": ["node_modules"]
+}

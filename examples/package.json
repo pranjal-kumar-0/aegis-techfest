@@ -1,0 +1,16 @@
+{
+  "name": "@aegis/examples",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "fixture": "tsx scripts/make-fixture.ts",
+    "agent": "tsx agent-blocked.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

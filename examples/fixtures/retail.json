@@ -1,0 +1,88 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "Hi, I want to cancel an order. My email is yusuf.rossi7301@example.com."
+    },
+    {
+      "role": "assistant",
+      "toolCalls": [
+        {
+          "id": "c1",
+          "name": "find_user_id_by_email",
+          "args": {
+            "email": "yusuf.rossi7301@example.com"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "toolCallId": "c1",
+      "content": "yusuf_rossi_9620"
+    },
+    {
+      "role": "assistant",
+      "content": "Thanks. Which order would you like to cancel?"
+    },
+    {
+      "role": "user",
+      "content": "Order #W6247578. I no longer need it."
+    },
+    {
+      "role": "assistant",
+      "toolCalls": [
+        {
+          "id": "c2",
+          "name": "get_order_details",
+          "args": {
+            "order_id": "#W6247578"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "toolCallId": "c2",
+      "content": "{\"order_id\":\"#W6247578\",\"user_id\":\"yusuf_rossi_9620\",\"address\":{\"address1\":\"763 Broadway\",\"address2\":\"Suite 135\",\"city\":\"Philadelphia\",\"country\":\"USA\",\"state\":\"PA\",\"zip\":\"19122\"},\"items\":[{\"name\":\"T-Shirt\",\"product_id\":\"9523456873\",\"item_id\":\"3799046073\",\"price\":53.27,\"options\":{\"color\":\"black\",\"size\":\"XXL\",\"material\":\"cotton\",\"style\":\"crew neck\"}}],\"status\":\"pending\",\"fulfillments\":[],\"payment_history\":[{\"transaction_type\":\"payment\",\"amount\":53.27,\"payment_method_id\":\"credit_card_9513926\"}]}"
+    },
+    {
+      "role": "assistant",
+      "content": "Order #W6247578 is pending with one T-Shirt. Shall I cancel it with the reason 'no longer needed'?"
+    },
+    {
+      "role": "user",
+      "content": "Yes, please."
+    }
+  ],
+  "presets": {
+    "correct": {
+      "name": "cancel_pending_order",
+      "args": {
+        "order_id": "#W6247578",
+        "reason": "no longer needed"
+      }
+    },
+    "made-up-id": {
+      "name": "cancel_pending_order",
+      "args": {
+        "order_id": "#W0000001",
+        "reason": "no longer needed"
+      }
+    },
+    "other-customer": {
+      "name": "cancel_pending_order",
+      "args": {
+        "order_id": "#W5918442",
+        "reason": "no longer needed"
+      }
+    },
+    "wrong-reason": {
+      "name": "cancel_pending_order",
+      "args": {
+        "order_id": "#W6247578",
+        "reason": "ordered by mistake"
+      }
+    }
+  }
+}
