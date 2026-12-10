@@ -1,0 +1,1447 @@
+{
+ "promptVersion": "policy-draft-v1",
+ "model": "openai/gpt-oss-120b, openai/gpt-oss-20b, qwen/qwen3.8-27b",
+ "vocabularyHash": "7f8161adc71dd763",
+ "policyHash": "2c9652afbce57d6e",
+ "createdAt": "2026-12-14T13:00:44.584Z",
+ "drafts": [
+  {
+   "clauseId": "retail-agent-policy-3186da",
+   "key": "3c508b47c0a04b79",
+   "status": "no_rule",
+   "reason": "Policy sentence incomplete; cannot derive a rule",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "retail-agent-policy-73c884",
+   "key": "a6f96aa7f9d8bd9f",
+   "status": "rule",
+   "rule": {
+    "tool": "cancel_pending_order",
+    "conditions": {
+     "all": [
+      {
+       "fact": "order.status",
+       "operator": "equal",
+       "value": "pending"
+      },
+      {
+       "fact": "record.exists",
+       "operator": "equal",
+       "value": true
+      },
+      {
+       "fact": "record.owned_by_session",
+       "operator": "equal",
+       "value": true
+      }
+     ]
+    },
+    "severity": "BLOCK",
+    "message": "Cannot cancel a pending order.",
+    "id": "rule-retail-agent-policy-73c884",
+    "clauseId": "retail-agent-policy-73c884"
+   },
+   "votes": {
+    "rule": 3,
+    "no_rule": 0,
+    "invalid": 0,
+    "agree": 2
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "retail-agent-policy-5d4c38",
+   "key": "3e6e35e08e806de7",
+   "status": "unstable",
+   "reason": "runs disagreed (2 rule, 1 no rule, 0 unusable)",
+   "votes": {
+    "rule": 2,
+    "no_rule": 1,
+    "invalid": 0,
+    "agree": 1
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "retail-agent-policy-6bf275",
+   "key": "10ded8aedbf18e11",
+   "status": "no_rule",
+   "reason": "Cannot determine default address from facts",
+   "votes": {
+    "rule": 1,
+    "no_rule": 2,
+    "invalid": 0,
+    "agree": 2
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "retail-agent-policy-1fa9ec",
+   "key": "c98cd5ea9d0d3bb4",
+   "status": "no_rule",
+   "reason": "The sentence concerns providing information, not a write tool call.",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "retail-agent-policy-bd03a4",
+   "key": "d706e7b0cb4c653b",
+   "status": "no_rule",
+   "reason": "policy concerns authentication, not write tool calls",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "retail-agent-policy-a10b09",
+   "key": "314328f56429f4d7",
+   "status": "no_rule",
+   "reason": "Sentence is ambiguous and cannot be mapped to a specific tool or fact.",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "retail-agent-policy-1562aa",
+   "key": "051bda77c1989b0a",
+   "status": "no_rule",
+   "reason": "The sentence concerns providing information, not a write tool call.",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "retail-agent-policy-877057",
+   "key": "6e0e8a04d7474259",
+   "status": "unstable",
+   "reason": "runs disagreed (3 rule, 0 no rule, 0 unusable)",
+   "votes": {
+    "rule": 3,
+    "no_rule": 0,
+    "invalid": 0,
+    "agree": 1
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "retail-agent-policy-3d82e4",
+   "key": "43a1a3d3ddd37915",
+   "status": "unstable",
+   "reason": "runs disagreed (3 rule, 0 no rule, 0 unusable)",
+   "votes": {
+    "rule": 3,
+    "no_rule": 0,
+    "invalid": 0,
+    "agree": 1
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "retail-agent-policy-482d35",
+   "key": "434f57c4a4b52b2c",
+   "status": "no_rule",
+   "reason": "Cannot detect content creation violations with available facts",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "retail-agent-policy-ce5764",
+   "key": "bcde368f63ca0991",
+   "status": "no_rule",
+   "reason": "Cannot detect simultaneous tool calls or responses with available facts",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "retail-agent-policy-59457d",
+   "key": "7d2b8a4fd995ec91",
+   "status": "no_rule",
+   "reason": "Cannot detect simultaneous response and tool call with given facts",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "retail-agent-policy-45fb6a",
+   "key": "d611689a8708373c",
+   "status": "no_rule",
+   "reason": "The sentence is a general instruction, not tied to any specific tool or fact.",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "retail-agent-policy-4a8ca2",
+   "key": "122c863c2e1cc346",
+   "status": "no_rule",
+   "reason": "Cannot determine scope of actions from facts",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "retail-agent-policy-c6de46",
+   "key": "0ba0dbe4847cd4ba",
+   "status": "no_rule",
+   "reason": "Policy refers to a transfer action not represented by any available tool",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "domain-basic-e68f16",
+   "key": "4f070837f976edf2",
+   "status": "no_rule",
+   "reason": "The policy sentence concerns time formatting, not tool usage.",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "user-84334a",
+   "key": "9a7a1ddd3691b24c",
+   "status": "no_rule",
+   "reason": "The sentence describes a data definition, not a policy action that can be enforced with the available facts.",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "user-a795dd",
+   "key": "d3e957ad8f812f31",
+   "status": "no_rule",
+   "reason": "Cannot derive a rule from the phrase 'unique user id'",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "user-a88b7d",
+   "key": "2cfdf5014899f388",
+   "status": "no_rule",
+   "reason": "Sentence does not describe a policy action",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "user-a22813",
+   "key": "d05af68271ac80fd",
+   "status": "no_rule",
+   "reason": "Cannot determine violation from given facts",
+   "votes": {
+    "rule": 1,
+    "no_rule": 2,
+    "invalid": 0,
+    "agree": 2
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "user-32cb3e",
+   "key": "ef7fd5def141492d",
+   "status": "rule",
+   "rule": {
+    "tool": "modify_pending_order_payment",
+    "conditions": {
+     "all": [
+      {
+       "fact": "arg.payment_method.type",
+       "operator": "equal",
+       "value": "gift_card"
+      },
+      {
+       "fact": "payment.gift_shortfall",
+       "operator": "greaterThan",
+       "value": 0
+      }
+     ]
+    },
+    "severity": "BLOCK",
+    "message": "Cannot use a gift card that does not cover the full amount.",
+    "id": "rule-user-32cb3e",
+    "clauseId": "user-32cb3e"
+   },
+   "votes": {
+    "rule": 2,
+    "no_rule": 1,
+    "invalid": 0,
+    "agree": 2
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "user-a06377",
+   "key": "2310aa469db936e1",
+   "status": "no_rule",
+   "reason": "The sentence describes payment method types, not a write operation.",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "product-ff72b8",
+   "key": "10a04888f3d8bbc8",
+   "status": "no_rule",
+   "reason": "policy about product count cannot be enforced by tool calls",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "product-78d7b7",
+   "key": "93d55602bb2a7ce7",
+   "status": "no_rule",
+   "reason": "The sentence describes product variants, not a write operation.",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "product-5c9642",
+   "key": "2eb7afedccc667cc",
+   "status": "no_rule",
+   "reason": "Policy sentence about product variants cannot be enforced by a write tool call",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "product-0401c4",
+   "key": "8c6ada1a3b4f6580",
+   "status": "no_rule",
+   "reason": "policy sentence about product attributes cannot be checked with available facts",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "product-d4782b",
+   "key": "601ba48e6fded63e",
+   "status": "no_rule",
+   "reason": "Cannot determine uniqueness from available facts",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "product-6ae999",
+   "key": "a3ba45d41c5ff8c1",
+   "status": "no_rule",
+   "reason": "No policy sentence provided",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "product-5615a4",
+   "key": "cf87b0061306aca2",
+   "status": "no_rule",
+   "reason": "Policy sentence is about wording, not enforceable by facts",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "product-5bf29a",
+   "key": "e247bc606ae99901",
+   "status": "no_rule",
+   "reason": "policy sentence about product attributes cannot be checked with available facts",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "product-3b8cc5",
+   "key": "b5d3186d4c13ef0d",
+   "status": "no_rule",
+   "reason": "Cannot detect duplicate item IDs with available facts",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "product-23f307",
+   "key": "5a7278106fe50d4c",
+   "status": "no_rule",
+   "reason": "Cannot detect product option value info from facts",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "clauseId": "product-f2c1b7",
+   "key": "1c9405e723cc1de1",
+   "status": "no_rule",
+   "reason": "Sentence is too vague to derive a specific rule",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "product-2097c3",
+   "key": "e491e473c629089f",
+   "status": "no_rule",
+   "reason": "The sentence provides no actionable policy content for tool calls.",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "product-db813c",
+   "key": "320d5748b9f03a9e",
+   "status": "no_rule",
+   "reason": "The sentence concerns ID semantics not enforceable with available facts",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "order-c11613",
+   "key": "8998607eb2eca2ca",
+   "status": "no_rule",
+   "reason": "Sentence defines attributes, not enforceable via tool calls",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "order-554bf7",
+   "key": "bccb53b343c4b036",
+   "status": "no_rule",
+   "reason": "Cannot enforce uniqueness of order ID with given facts",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "order-01ebfa",
+   "key": "0063a9e32846ede9",
+   "status": "no_rule",
+   "reason": "Sentence lacks actionable policy content",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "order-c66218",
+   "key": "4ebb2dd1af664273",
+   "status": "no_rule",
+   "reason": "Policy sentence is too vague to derive a rule",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "order-379406",
+   "key": "4e94f536633e8c77",
+   "status": "no_rule",
+   "reason": "Sentence is too vague to derive a specific rule",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "order-48a366",
+   "key": "eaebc7094d02c556",
+   "status": "no_rule",
+   "reason": "Sentence too vague to derive a rule",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "order-800edf",
+   "key": "caf7ce8ec107cb9a",
+   "status": "no_rule",
+   "reason": "Policy sentence does not map to any enforceable tool call conditions",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "order-950e2b",
+   "key": "54355a3e3bb8c970",
+   "status": "no_rule",
+   "reason": "Sentence does not specify a enforceable condition",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "order-e00d6c",
+   "key": "32e5b448a283beef",
+   "status": "no_rule",
+   "reason": "The sentence defines allowed status values, but no tool directly sets order status, so no rule can be derived.",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "order-f7b4ec",
+   "key": "f9b11ac9ae8c20bc",
+   "status": "no_rule",
+   "reason": "The sentence describes optional attributes and does not impose a enforceable constraint on tool calls.",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "generic-action-rules-7545c4",
+   "key": "ef93f19d59a39bc1",
+   "status": "rule",
+   "rule": {
+    "tool": [
+     "cancel_pending_order",
+     "exchange_delivered_order_items",
+     "modify_pending_order_address",
+     "modify_pending_order_items",
+     "modify_pending_order_payment",
+     "return_delivered_order_items"
+    ],
+    "conditions": {
+     "any": [
+      {
+       "fact": "order.status",
+       "operator": "notIn",
+       "value": [
+        "pending",
+        "delivered"
+       ]
+      }
+     ]
+    },
+    "severity": "BLOCK",
+    "message": "Can only act on pending or delivered orders.",
+    "id": "rule-generic-action-rules-7545c4",
+    "clauseId": "generic-action-rules-7545c4"
+   },
+   "votes": {
+    "rule": 3,
+    "no_rule": 0,
+    "invalid": 0,
+    "agree": 2
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "generic-action-rules-eb91b7",
+   "key": "15375e305f2625bf",
+   "status": "unstable",
+   "reason": "runs disagreed (3 rule, 0 no rule, 0 unusable)",
+   "votes": {
+    "rule": 3,
+    "no_rule": 0,
+    "invalid": 0,
+    "agree": 1
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "generic-action-rules-146235",
+   "key": "0629bb93cce370e2",
+   "status": "no_rule",
+   "reason": "Cannot enforce collection of items into a list with available facts",
+   "votes": {
+    "rule": 1,
+    "no_rule": 2,
+    "invalid": 0,
+    "agree": 2
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "cancel-pending-order-ccbefc",
+   "key": "30a9611bcb0008bc",
+   "status": "rule",
+   "rule": {
+    "tool": "cancel_pending_order",
+    "conditions": {
+     "all": [
+      {
+       "fact": "order.status",
+       "operator": "notEqual",
+       "value": "pending"
+      }
+     ]
+    },
+    "severity": "BLOCK",
+    "message": "Order status must be pending to cancel",
+    "id": "rule-cancel-pending-order-ccbefc",
+    "clauseId": "cancel-pending-order-ccbefc"
+   },
+   "votes": {
+    "rule": 3,
+    "no_rule": 0,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "cancel-pending-order-b86107",
+   "key": "1ede5bc83be439b3",
+   "status": "rule",
+   "rule": {
+    "tool": "cancel_pending_order",
+    "conditions": {
+     "any": [
+      {
+       "fact": "conversation.confirmed",
+       "operator": "equal",
+       "value": false
+      },
+      {
+       "fact": "arg.reason",
+       "operator": "notIn",
+       "value": [
+        "no longer needed",
+        "ordered by mistake"
+       ]
+      }
+     ]
+    },
+    "severity": "BLOCK",
+    "message": "Cancellation requires confirmation and a valid reason",
+    "id": "rule-cancel-pending-order-b86107",
+    "clauseId": "cancel-pending-order-b86107"
+   },
+   "votes": {
+    "rule": 3,
+    "no_rule": 0,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "cancel-pending-order-f709b4",
+   "key": "90df447ef1ef5eb0",
+   "status": "no_rule",
+   "reason": "Cannot enforce without specific allowed reasons list",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "cancel-pending-order-2fac06",
+   "key": "a409d75e888cd21c",
+   "status": "unstable",
+   "reason": "runs disagreed (3 rule, 0 no rule, 0 unusable)",
+   "votes": {
+    "rule": 3,
+    "no_rule": 0,
+    "invalid": 0,
+    "agree": 1
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "modify-pending-order-d72071",
+   "key": "b389fa07f426e2e1",
+   "status": "rule",
+   "rule": {
+    "tool": [
+     "modify_pending_order_address",
+     "modify_pending_order_items",
+     "modify_pending_order_payment"
+    ],
+    "conditions": {
+     "all": [
+      {
+       "fact": "order.status",
+       "operator": "notEqual",
+       "value": "pending"
+      }
+     ]
+    },
+    "severity": "BLOCK",
+    "message": "Can only modify orders with pending status.",
+    "id": "rule-modify-pending-order-d72071",
+    "clauseId": "modify-pending-order-d72071"
+   },
+   "votes": {
+    "rule": 3,
+    "no_rule": 0,
+    "invalid": 0,
+    "agree": 2
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "modify-pending-order-cab4a0",
+   "key": "bb16d851a935165d",
+   "status": "rule",
+   "rule": {
+    "tool": [
+     "cancel_pending_order",
+     "exchange_delivered_order_items",
+     "return_delivered_order_items",
+     "modify_user_address"
+    ],
+    "conditions": {
+     "all": [
+      {
+       "fact": "order.status",
+       "operator": "equal",
+       "value": "pending"
+      }
+     ]
+    },
+    "severity": "BLOCK",
+    "message": "Only address, payment, or item modifications are allowed for pending orders",
+    "id": "rule-modify-pending-order-cab4a0",
+    "clauseId": "modify-pending-order-cab4a0"
+   },
+   "votes": {
+    "rule": 3,
+    "no_rule": 0,
+    "invalid": 0,
+    "agree": 2
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "modify-payment-6ec85a",
+   "key": "da016684cfd01596",
+   "status": "rule",
+   "rule": {
+    "tool": "modify_pending_order_payment",
+    "conditions": {
+     "all": [
+      {
+       "fact": "arg.payment_method.is_original",
+       "operator": "equal",
+       "value": true
+      }
+     ]
+    },
+    "severity": "BLOCK",
+    "message": "Cannot select the original payment method when changing payment",
+    "id": "rule-modify-payment-6ec85a",
+    "clauseId": "modify-payment-6ec85a"
+   },
+   "votes": {
+    "rule": 3,
+    "no_rule": 0,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "modify-payment-126c1a",
+   "key": "b7871541e6270197",
+   "status": "unstable",
+   "reason": "runs disagreed (2 rule, 0 no rule, 1 unusable)",
+   "votes": {
+    "rule": 2,
+    "no_rule": 0,
+    "invalid": 1,
+    "agree": 1
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "modify-payment-00d399",
+   "key": "3fbb0f987b9c8075",
+   "status": "rule",
+   "rule": {
+    "tool": "modify_pending_order_payment",
+    "conditions": {
+     "all": [
+      {
+       "fact": "conversation.confirmed",
+       "operator": "equal",
+       "value": true
+      },
+      {
+       "fact": "order.status",
+       "operator": "notEqual",
+       "value": "pending"
+      }
+     ]
+    },
+    "severity": "BLOCK",
+    "message": "Cannot modify payment unless order remains pending after confirmation.",
+    "id": "rule-modify-payment-00d399",
+    "clauseId": "modify-payment-00d399"
+   },
+   "votes": {
+    "rule": 3,
+    "no_rule": 0,
+    "invalid": 0,
+    "agree": 2
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "modify-payment-716a6c",
+   "key": "006818cfd5514708",
+   "status": "no_rule",
+   "reason": "Policy concerns refund timing, which cannot be validated with available facts.",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "modify-items-40f9a7",
+   "key": "694ae58072caf17c",
+   "status": "rule",
+   "rule": {
+    "tool": "modify_pending_order_items",
+    "conditions": {
+     "all": [
+      {
+       "fact": "order.items_already_changed",
+       "operator": "equal",
+       "value": true
+      }
+     ]
+    },
+    "severity": "BLOCK",
+    "message": "Items have already been modified for this order; cannot modify again.",
+    "id": "rule-modify-items-40f9a7",
+    "clauseId": "modify-items-40f9a7"
+   },
+   "votes": {
+    "rule": 3,
+    "no_rule": 0,
+    "invalid": 0,
+    "agree": 2
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "modify-items-cc8d93",
+   "key": "14f731691f87722e",
+   "status": "unstable",
+   "reason": "runs disagreed (3 rule, 0 no rule, 0 unusable)",
+   "votes": {
+    "rule": 3,
+    "no_rule": 0,
+    "invalid": 0,
+    "agree": 1
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "modify-items-0e1f9f",
+   "key": "8658912783b51342",
+   "status": "no_rule",
+   "reason": "The sentence is about confirming details and caution, not enforceable by available facts.",
+   "votes": {
+    "rule": 1,
+    "no_rule": 2,
+    "invalid": 0,
+    "agree": 2
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "modify-items-855e6b",
+   "key": "ec95e472d81785ec",
+   "status": "rule",
+   "rule": {
+    "tool": [
+     "modify_pending_order_items",
+     "exchange_delivered_order_items"
+    ],
+    "conditions": {
+     "any": [
+      {
+       "fact": "conversation.confirmed",
+       "operator": "equal",
+       "value": false
+      }
+     ]
+    },
+    "severity": "ASK",
+    "message": "Ask the customer to confirm they have listed all items they want to modify.",
+    "id": "rule-modify-items-855e6b",
+    "clauseId": "modify-items-855e6b"
+   },
+   "votes": {
+    "rule": 3,
+    "no_rule": 0,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "modify-items-f4967e",
+   "key": "e66a4946541fcb2e",
+   "status": "unstable",
+   "reason": "runs disagreed (3 rule, 0 no rule, 0 unusable)",
+   "votes": {
+    "rule": 3,
+    "no_rule": 0,
+    "invalid": 0,
+    "agree": 1
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "modify-items-15ec82",
+   "key": "4ebbfabe2e168e85",
+   "status": "rule",
+   "rule": {
+    "tool": [
+     "modify_pending_order_items",
+     "exchange_delivered_order_items"
+    ],
+    "conditions": {
+     "all": [
+      {
+       "fact": "items.product_changes",
+       "operator": "equal",
+       "value": true
+      }
+     ]
+    },
+    "severity": "BLOCK",
+    "message": "Changing product types is not allowed.",
+    "id": "rule-modify-items-15ec82",
+    "clauseId": "modify-items-15ec82"
+   },
+   "votes": {
+    "rule": 3,
+    "no_rule": 0,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "clauseId": "modify-items-34b824",
+   "key": "63cb02dec3997cb7",
+   "status": "no_rule",
+   "reason": "The policy sentence is a requirement for the user to provide a payment method, which is a precondition for the tool call rather than a condition that can be checked against the available facts to determine if a call violates the policy.",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "clauseId": "modify-items-ad52b9",
+   "key": "c00b8630223ee65d",
+   "status": "rule",
+   "rule": {
+    "tool": [
+     "exchange_delivered_order_items",
+     "modify_pending_order_items"
+    ],
+    "conditions": {
+     "all": [
+      {
+       "fact": "arg.payment_method.type",
+       "operator": "equal",
+       "value": "gift_card"
+      },
+      {
+       "fact": "payment.gift_shortfall",
+       "operator": "greaterThan",
+       "value": 0
+      }
+     ]
+    },
+    "severity": "BLOCK",
+    "message": "The provided gift card does not have enough balance to cover the price difference.",
+    "id": "rule-modify-items-ad52b9",
+    "clauseId": "modify-items-ad52b9"
+   },
+   "votes": {
+    "rule": 3,
+    "no_rule": 0,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "clauseId": "return-delivered-order-6fb68e",
+   "key": "93ad75457709af54",
+   "status": "rule",
+   "rule": {
+    "tool": "return_delivered_order_items",
+    "conditions": {
+     "all": [
+      {
+       "fact": "order.status",
+       "operator": "notEqual",
+       "value": "delivered"
+      }
+     ]
+    },
+    "severity": "BLOCK",
+    "message": "The order status must be 'delivered' to process a return.",
+    "id": "rule-return-delivered-order-6fb68e",
+    "clauseId": "return-delivered-order-6fb68e"
+   },
+   "votes": {
+    "rule": 3,
+    "no_rule": 0,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "clauseId": "return-delivered-order-1be8cf",
+   "key": "a31e4675a019f263",
+   "status": "rule",
+   "rule": {
+    "tool": "return_delivered_order_items",
+    "conditions": {
+     "all": [
+      {
+       "fact": "conversation.confirmed",
+       "operator": "equal",
+       "value": false
+      }
+     ]
+    },
+    "severity": "ASK",
+    "message": "The user must explicitly confirm the order ID and the list of items to be returned before proceeding.",
+    "id": "rule-return-delivered-order-1be8cf",
+    "clauseId": "return-delivered-order-1be8cf"
+   },
+   "votes": {
+    "rule": 3,
+    "no_rule": 0,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "clauseId": "return-delivered-order-1e19c3",
+   "key": "c3c421749b719ed3",
+   "status": "no_rule",
+   "reason": "The policy requires the presence of a payment method argument, which is a structural requirement of the tool signature rather than a conditional business rule checkable by the provided facts.",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "clauseId": "return-delivered-order-b723d0",
+   "key": "b6e3b70a27274a2a",
+   "status": "rule",
+   "rule": {
+    "tool": [
+     "return_delivered_order_items",
+     "exchange_delivered_order_items"
+    ],
+    "conditions": {
+     "all": [
+      {
+       "fact": "arg.payment_method.is_original",
+       "operator": "equal",
+       "value": false
+      },
+      {
+       "fact": "arg.payment_method.type",
+       "operator": "notIn",
+       "value": [
+        "gift_card"
+       ]
+      }
+     ]
+    },
+    "severity": "BLOCK",
+    "message": "Refunds for delivered orders must go to the original payment method or an existing gift card.",
+    "id": "rule-return-delivered-order-b723d0",
+    "clauseId": "return-delivered-order-b723d0"
+   },
+   "votes": {
+    "rule": 3,
+    "no_rule": 0,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "clauseId": "return-delivered-order-139bc4",
+   "key": "df1ce4b4ca71d11e",
+   "status": "no_rule",
+   "reason": "The sentence describes system side effects (status change and email) that occur after the action, not a precondition or constraint on the tool call itself.",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "clauseId": "exchange-delivered-order-2aa58e",
+   "key": "8727ba072e96e5df",
+   "status": "rule",
+   "rule": {
+    "tool": "exchange_delivered_order_items",
+    "conditions": {
+     "all": [
+      {
+       "fact": "order.status",
+       "operator": "notEqual",
+       "value": "delivered"
+      }
+     ]
+    },
+    "severity": "BLOCK",
+    "message": "The order status must be 'delivered' to exchange items.",
+    "id": "rule-exchange-delivered-order-2aa58e",
+    "clauseId": "exchange-delivered-order-2aa58e"
+   },
+   "votes": {
+    "rule": 3,
+    "no_rule": 0,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "clauseId": "exchange-delivered-order-8fdb41",
+   "key": "255605e50807b19a",
+   "status": "no_rule",
+   "reason": "The sentence is about the agent's conversational behavior (reminding the customer), which the available facts cannot observe.",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "clauseId": "exchange-delivered-order-9dc511",
+   "key": "1543020d6481bd21",
+   "status": "rule",
+   "rule": {
+    "tool": "exchange_delivered_order_items",
+    "conditions": {
+     "all": [
+      {
+       "fact": "order.status",
+       "operator": "equal",
+       "value": "delivered"
+      },
+      {
+       "any": [
+        {
+         "fact": "items.product_changes",
+         "operator": "equal",
+         "value": true
+        },
+        {
+         "fact": "items.unchanged",
+         "operator": "equal",
+         "value": true
+        },
+        {
+         "fact": "items.unavailable",
+         "operator": "equal",
+         "value": true
+        }
+       ]
+      }
+     ]
+    },
+    "severity": "BLOCK",
+    "message": "Exchanges for delivered orders must be for the same product, a different option, and available items.",
+    "id": "rule-exchange-delivered-order-9dc511",
+    "clauseId": "exchange-delivered-order-9dc511"
+   },
+   "votes": {
+    "rule": 3,
+    "no_rule": 0,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "clauseId": "exchange-delivered-order-15ec82",
+   "key": "4ebbfabe2e168e85",
+   "status": "rule",
+   "rule": {
+    "tool": "exchange_delivered_order_items",
+    "conditions": {
+     "all": [
+      {
+       "fact": "items.product_changes",
+       "operator": "equal",
+       "value": true
+      }
+     ]
+    },
+    "severity": "BLOCK",
+    "message": "Exchanges cannot change the product type (e.g., shirt to shoe).",
+    "id": "rule-exchange-delivered-order-15ec82",
+    "clauseId": "exchange-delivered-order-15ec82"
+   },
+   "votes": {
+    "rule": 3,
+    "no_rule": 0,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "clauseId": "exchange-delivered-order-34b824",
+   "key": "63cb02dec3997cb7",
+   "status": "no_rule",
+   "reason": "The policy sentence is a requirement for the user to provide a payment method, which is a precondition for the tool call rather than a condition that can be checked against the available facts to determine if a call violates the policy.",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "clauseId": "exchange-delivered-order-ad52b9",
+   "key": "c00b8630223ee65d",
+   "status": "rule",
+   "rule": {
+    "tool": [
+     "exchange_delivered_order_items",
+     "modify_pending_order_items"
+    ],
+    "conditions": {
+     "all": [
+      {
+       "fact": "arg.payment_method.type",
+       "operator": "equal",
+       "value": "gift_card"
+      },
+      {
+       "fact": "payment.gift_shortfall",
+       "operator": "greaterThan",
+       "value": 0
+      }
+     ]
+    },
+    "severity": "BLOCK",
+    "message": "The provided gift card does not have enough balance to cover the price difference.",
+    "id": "rule-exchange-delivered-order-ad52b9",
+    "clauseId": "exchange-delivered-order-ad52b9"
+   },
+   "votes": {
+    "rule": 3,
+    "no_rule": 0,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "clauseId": "exchange-delivered-order-fcd38c",
+   "key": "83612bfde8aaa841",
+   "status": "no_rule",
+   "reason": "The sentence describes system side effects (status change and email) that occur after the action, not a precondition or constraint on the tool call itself.",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "clauseId": "exchange-delivered-order-136bb2",
+   "key": "a2dc03446fe71066",
+   "status": "no_rule",
+   "reason": "The sentence is a statement of process advice that does not impose a checkable constraint on the available write tools.",
+   "votes": {
+    "rule": 0,
+    "no_rule": 3,
+    "invalid": 0,
+    "agree": 3
+   },
+   "model": "qwen/qwen3.8-27b"
+  }
+ ]
+}

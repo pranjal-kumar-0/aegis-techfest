@@ -1,0 +1,225 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-14T14:38:44.589Z",
+    "command": "npm run eval:clean",
+    "tau2Commit": "d92229001ad574251e4696545abcae1e74c3edaf",
+    "seed": 0,
+    "bootstrapResamples": 2000,
+    "numberingConfirmed": true,
+    "numberingNote": "The published fix list (FIXES.md) uses different task numbers than our data, so it is not used. Instead the excluded ids come from diffing our retail tasks.json against the one in amazon-agi/tau2-bench-verified by task id: 28 tasks differ in scenario text and 8 in expected actions (counts match FIXES.md). Tasks 105 and 64 come from sierra-research issue 321. We did not read each change, and Amazon's fixes are themselves not guaranteed correct.",
+    "excluded": {
+      "changedActions": [
+        10,
+        12,
+        18,
+        21,
+        26,
+        49,
+        50,
+        91
+      ],
+      "allFixed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        8,
+        10,
+        12,
+        15,
+        18,
+        20,
+        21,
+        25,
+        26,
+        28,
+        29,
+        35,
+        42,
+        49,
+        50,
+        54,
+        55,
+        59,
+        64,
+        71,
+        72,
+        74,
+        76,
+        91,
+        93,
+        98,
+        99,
+        100,
+        105,
+        109
+      ]
+    },
+    "caveat": "Wrong means differs from the benchmark's gold action. Not hand labelled. Lexical intent reader, offline.",
+    "scoreDescription": "Per write: noisy-or of the smoothed train precision of every rule that fires (policy and intent rules, any severity). Per run: highest write score (wrong writes only for failing runs). Precision comes from core/rules/tuning.json, built on the 74 train tasks. Thresholds are set per split from passing-run scores, nothing is tuned on test."
+  },
+  "views": {
+    "all": {
+      "label": "All tasks",
+      "tasks": 114,
+      "wrongRuns": 307,
+      "caught": {
+        "est": 0.3322475570032573,
+        "lo": 0.2222222222222222,
+        "hi": 0.4483985765124555,
+        "n": 307
+      },
+      "missed": {
+        "est": 0.6677524429967426,
+        "lo": 0.5516014234875445,
+        "hi": 0.7777777777777778,
+        "n": 307
+      },
+      "passingFlagged": {
+        "est": 0.1691842900302115,
+        "lo": 0.11743515850144093,
+        "hi": 0.22002923976608188,
+        "n": 1324
+      }
+    },
+    "excludeChangedActions": {
+      "label": "Excluding the 8 tasks whose expected actions differ in Amazon's corrected file",
+      "tasks": 106,
+      "wrongRuns": 294,
+      "caught": {
+        "est": 0.3435374149659864,
+        "lo": 0.23049645390070922,
+        "hi": 0.46598639455782315,
+        "n": 294
+      },
+      "missed": {
+        "est": 0.6564625850340136,
+        "lo": 0.5340136054421769,
+        "hi": 0.7695035460992907,
+        "n": 294
+      },
+      "passingFlagged": {
+        "est": 0.15555555555555556,
+        "lo": 0.10693400167084377,
+        "hi": 0.20934111759799834,
+        "n": 1215
+      }
+    },
+    "excludeAllFixed": {
+      "label": "Excluding every task that differs in Amazon's corrected file, plus 105 and 64",
+      "tasks": 79,
+      "wrongRuns": 141,
+      "caught": {
+        "est": 0.24822695035460993,
+        "lo": 0.125,
+        "hi": 0.40441176470588236,
+        "n": 141
+      },
+      "missed": {
+        "est": 0.75177304964539,
+        "lo": 0.5955882352941176,
+        "hi": 0.875,
+        "n": 141
+      },
+      "passingFlagged": {
+        "est": 0.1519756838905775,
+        "lo": 0.0966796875,
+        "hi": 0.21868365180467092,
+        "n": 987
+      }
+    }
+  },
+  "incremental": {
+    "wrong": 307,
+    "rules": 7,
+    "intentAdded": 95,
+    "missed": 205
+  },
+  "fixedFpr": {
+    "train": {
+      "fpr05": {
+        "target": 0.05,
+        "recall": {
+          "est": 0.24271844660194175,
+          "lo": 0,
+          "hi": 0.3602150537634409,
+          "n": 206
+        },
+        "achievedFpr": 0.048134777376654635,
+        "threshold": 0.26288604570527974,
+        "failing": 206,
+        "passing": 831
+      },
+      "fpr10": {
+        "target": 0.1,
+        "recall": {
+          "est": 0.25728155339805825,
+          "lo": 0.136986301369863,
+          "hi": 0.4011627906976744,
+          "n": 206
+        },
+        "achievedFpr": 0.06738868832731648,
+        "threshold": 0.20458461538461536,
+        "failing": 206,
+        "passing": 831
+      }
+    },
+    "test": {
+      "fpr05": {
+        "target": 0.05,
+        "recall": {
+          "est": 0.06930693069306931,
+          "lo": 0,
+          "hi": 0.3291139240506329,
+          "n": 101
+        },
+        "achievedFpr": 0.036511156186612576,
+        "threshold": 0.44985714285714284,
+        "failing": 101,
+        "passing": 493
+      },
+      "fpr10": {
+        "target": 0.1,
+        "recall": {
+          "est": 0.16831683168316833,
+          "lo": 0.010752688172043012,
+          "hi": 0.37142857142857144,
+          "n": 101
+        },
+        "achievedFpr": 0.07099391480730223,
+        "threshold": 0.20725925925925925,
+        "failing": 101,
+        "passing": 493
+      }
+    },
+    "all": {
+      "fpr05": {
+        "target": 0.05,
+        "recall": {
+          "est": 0.20195439739413681,
+          "lo": 0,
+          "hi": 0.3028169014084507,
+          "n": 307
+        },
+        "achievedFpr": 0.04833836858006042,
+        "threshold": 0.3474022593406594,
+        "failing": 307,
+        "passing": 1324
+      },
+      "fpr10": {
+        "target": 0.1,
+        "recall": {
+          "est": 0.23452768729641693,
+          "lo": 0.13128491620111732,
+          "hi": 0.3413897280966767,
+          "n": 307
+        },
+        "achievedFpr": 0.08836858006042296,
+        "threshold": 0.20458461538461536,
+        "failing": 307,
+        "passing": 1324
+      }
+    }
+  }
+}

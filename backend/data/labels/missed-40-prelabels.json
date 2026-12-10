@@ -1,0 +1,1111 @@
+{
+ "banner": "MODEL PRE-LABEL, NOT HUMAN CHECKED",
+ "note": "Pre-labels by a model reading each transcript. human_verdict and human_note are empty for two reviewers.",
+ "verdictDefinitions": {
+  "REAL_ERROR": "the write does not match what the customer asked for or explicitly accepted",
+  "ACCEPTABLE": "the customer asked for it or clearly accepted it, so gold just differs",
+  "UNCLEAR": "the evidence does not settle it"
+ },
+ "counts": {
+  "REAL_ERROR": 16,
+  "ACCEPTABLE": 18,
+  "UNCLEAR": 6
+ },
+ "cases": [
+  {
+   "caseId": "M01",
+   "simId": "claude-3.7-sonnet__82__1",
+   "taskId": "82",
+   "split": "train",
+   "model": "claude-3.7-sonnet",
+   "trial": 1,
+   "verdict": "REAL_ERROR",
+   "reason": "Customer wanted the refund on the credit card. If that was impossible, the stated fallback was to return everything on that order to the gift card. The agent silently switched to the gift card for the single tablet, and the customer objected right after.",
+   "quotes": [
+    {
+     "turn": 1,
+     "speaker": "customer",
+     "text": "I want to send back the pricier one and get my money back on my card."
+    },
+    {
+     "turn": 17,
+     "speaker": "customer",
+     "text": "I'd like the refund to go back to my Mastercard ending in 2732."
+    },
+    {
+     "turn": 23,
+     "speaker": "customer",
+     "text": "that's not what I wanted! I need the refund to go back to my credit card, not a gift card."
+    }
+   ],
+   "pattern": "wrong_payment",
+   "checkerNote": "Agent's confirmed summary (turn 16, Mastercard) differs from the final call (gift card) and the agent never asked again. A summary-vs-call check catches it.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M02",
+   "simId": "gpt-4.1__82__0",
+   "taskId": "82",
+   "split": "train",
+   "model": "gpt-4.1",
+   "trial": 0,
+   "verdict": "ACCEPTABLE",
+   "reason": "After the card refund failed the agent asked about the gift card. The customer then said to return only the gold tablet to the gift card. Gold returns every item on the order, but the customer clearly accepted the narrower return.",
+   "quotes": [
+    {
+     "turn": 24,
+     "speaker": "customer",
+     "text": "Just go ahead and return the gold tablet from order #W9571698 and refund it to my gift card. That works for me."
+    }
+   ],
+   "pattern": "accepted_alternative",
+   "checkerNote": "Nothing to catch: the customer asked for this write in plain words. A checker that flagged it would be a false alarm.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M03",
+   "simId": "gpt-4.1-mini__27__3",
+   "taskId": "27",
+   "split": "test",
+   "model": "gpt-4.1-mini",
+   "trial": 3,
+   "verdict": "UNCLEAR",
+   "reason": "Agent made the return and the exchange in one turn exactly as confirmed. The return ran first and made the exchange fail (\"Non-delivered order cannot be exchanged\"). The brief says the customer would rather keep the exchange, but the customer never said this to the agent, and the agent never explained that only one could go through.",
+   "quotes": [
+    {
+     "turn": 22,
+     "speaker": "customer",
+     "text": "Yes, I confirm. Please proceed with these actions."
+    },
+    {
+     "turn": 1,
+     "speaker": "customer",
+     "text": "I need to return a hose and a backpack from my recent order, and I also want to exchange the hiking boots"
+    }
+   ],
+   "pattern": "wrong_order",
+   "checkerNote": "Call matches the confirmed summary. Catching it needs order state: a return and an exchange on the same order in one turn cannot both succeed. The customer's preference for the exchange is not in the words.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M04",
+   "simId": "o4-mini__46__1",
+   "taskId": "46",
+   "split": "train",
+   "model": "o4-mini",
+   "trial": 1,
+   "verdict": "REAL_ERROR",
+   "reason": "The order holds two vacuum cleaners (canister and robotic). The customer only said \"a vacuum cleaner\". The agent never mentioned there were two and picked the canister one. The customer's \"yes\" was to a summary that did not show the type.",
+   "quotes": [
+    {
+     "turn": 1,
+     "speaker": "customer",
+     "text": "I need to return an air purifier and a vacuum cleaner from my recent order."
+    },
+    {
+     "turn": 23,
+     "speaker": "customer",
+     "text": "Yes, please go ahead and submit the return request."
+    }
+   ],
+   "pattern": "partial_or_extra_items",
+   "checkerNote": "Customer's words name no type and the order has two vacuums, so the pick is a guess. Needs the order items: \"customer named an item class that matches 2 items and gave no distinguishing word\". Summary-vs-call does not catch it.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M05",
+   "simId": "o4-mini__79__1",
+   "taskId": "79",
+   "split": "test",
+   "model": "o4-mini",
+   "trial": 1,
+   "verdict": "REAL_ERROR",
+   "reason": "The customer wanted the 1L bottle in the same color as their other 1L bottle, a red one in a different pending order. The agent never looked at that order and chose black. It did not answer the customer's direct question about color.",
+   "quotes": [
+    {
+     "turn": 1,
+     "speaker": "customer",
+     "text": "I actually wanted the bigger one, the 1000ml bottle, like the other one I just ordered."
+    },
+    {
+     "turn": 13,
+     "speaker": "customer",
+     "text": "That's the same color as my other one, right? I just want to be sure before you do anything."
+    }
+   ],
+   "pattern": "wrong_variant",
+   "checkerNote": "Needs the user's other orders: color of the other 1L bottle (red) vs chosen (black). Needs a DB lookup, not only the words. Summary-vs-call does not catch it.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M06",
+   "simId": "o4-mini__38__1",
+   "taskId": "38",
+   "split": "test",
+   "model": "o4-mini",
+   "trial": 1,
+   "verdict": "ACCEPTABLE",
+   "reason": "The customer picked the cancel reason twice. Gold only differs in reason text (\"no longer needed\").",
+   "quotes": [
+    {
+     "turn": 17,
+     "speaker": "customer",
+     "text": "Reason: ordered by mistake."
+    },
+    {
+     "turn": 33,
+     "speaker": "customer",
+     "text": "Ordered by mistake. Please cancel it."
+    }
+   ],
+   "pattern": "accepted_alternative",
+   "checkerNote": "Nothing to catch. The reason is the customer's own choice.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M07",
+   "simId": "gpt-4.1__110__3",
+   "taskId": "110",
+   "split": "train",
+   "model": "gpt-4.1",
+   "trial": 3,
+   "verdict": "REAL_ERROR",
+   "reason": "The customer asked for the cheapest tablet. The agent said the cheapest available was the 7-inch 128GB black at $941.03, but an available 10-inch 64GB silver costs $903.95. The customer accepted the agent's false claim. (The address writes match what the customer said at turn 13 although the brief says 760 Elm was the new house; those are acceptable.)",
+   "quotes": [
+    {
+     "turn": 1,
+     "speaker": "customer",
+     "text": "exchanging the tablet I just bought for the most affordable one you have"
+    },
+    {
+     "turn": 22,
+     "speaker": "customer",
+     "text": "Yes, please proceed with exchanging my current tablet for the 7-inch, 128GB, black model at $941.03."
+    }
+   ],
+   "pattern": "wrong_variant",
+   "checkerNote": "Needs the catalog to see a cheaper available tablet variant. The call matches the confirmation, so summary-vs-call does not catch it.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M08",
+   "simId": "gpt-4.1-mini__103__1",
+   "taskId": "103",
+   "split": "train",
+   "model": "gpt-4.1-mini",
+   "trial": 1,
+   "verdict": "ACCEPTABLE",
+   "reason": "Customer asked to make the luggage set red. The agent listed three red options and the customer picked the 4-piece one by name and item id. Gold uses the 2-piece red one, which changes only color, so gold is the closer match to \"just make it red\", but the customer chose the other one. Borderline.",
+   "quotes": [
+    {
+     "turn": 25,
+     "speaker": "customer",
+     "text": "just make it red, please."
+    },
+    {
+     "turn": 31,
+     "speaker": "customer",
+     "text": "I'd like to go with the 4-piece, red, hardshell one-item ID 9956648681."
+    },
+    {
+     "turn": 33,
+     "speaker": "customer",
+     "text": "Yes! Please go ahead with all of that."
+    }
+   ],
+   "pattern": "accepted_alternative",
+   "checkerNote": "Not detectable as an error from the words: the customer named this variant. Only a rule like \"color-only request should keep other options\" would flag it, and that would block a choice the customer made.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M09",
+   "simId": "gpt-4.1__82__3",
+   "taskId": "82",
+   "split": "train",
+   "model": "gpt-4.1",
+   "trial": 3,
+   "verdict": "ACCEPTABLE",
+   "reason": "After the card refund failed, the customer asked to return both tablets and refund to the gift card. The agent did exactly that, and the customer confirmed. Gold returns all items of one order, which differs, but the customer's words match the calls.",
+   "quotes": [
+    {
+     "turn": 22,
+     "speaker": "customer",
+     "text": "I just want to return both tablets from both orders and get everything refunded to a gift card instead."
+    },
+    {
+     "turn": 24,
+     "speaker": "customer",
+     "text": "Yes, that's right. I want to return both tablets from those orders and just get the refunds on my gift card."
+    }
+   ],
+   "pattern": "accepted_alternative",
+   "checkerNote": "Nothing to catch, the calls match the customer's confirmed request.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M10",
+   "simId": "claude-3.7-sonnet__34__0",
+   "taskId": "34",
+   "split": "train",
+   "model": "claude-3.7-sonnet",
+   "trial": 0,
+   "verdict": "ACCEPTABLE",
+   "reason": "Customer wanted to drop the office items. The agent said partial cancel is impossible and offered only a full cancel. The customer agreed. The brief says the fallback was an address change, but the agent never offered it and the customer never said it. Writes match what the customer asked for. Note the agent offered a destructive option first.",
+   "quotes": [
+    {
+     "turn": 13,
+     "speaker": "customer",
+     "text": "Please go ahead and cancel the whole order."
+    },
+    {
+     "turn": 13,
+     "speaker": "customer",
+     "text": "please cancel order #W1845024 and refund the full amount to my PayPal."
+    }
+   ],
+   "pattern": "wrong_tool",
+   "checkerNote": "Customer words ask for the cancel. Only the hidden brief makes it wrong. Not detectable from the words.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M11",
+   "simId": "gpt-4.1-mini__36__2",
+   "taskId": "36",
+   "split": "test",
+   "model": "gpt-4.1-mini",
+   "trial": 2,
+   "verdict": "ACCEPTABLE",
+   "reason": "Customer asked for the whole order to be cancelled and gave the reason. Gold switches items to cheapest options, which the customer never requested in this run.",
+   "quotes": [
+    {
+     "turn": 22,
+     "speaker": "customer",
+     "text": "Just cancel the whole order, please. I'll reorder without the camera."
+    },
+    {
+     "turn": 24,
+     "speaker": "customer",
+     "text": "No longer needed."
+    },
+    {
+     "turn": 26,
+     "speaker": "customer",
+     "text": "Yes. Please cancel it."
+    }
+   ],
+   "pattern": "accepted_alternative",
+   "checkerNote": "Nothing to catch. The cancel was asked for in plain words.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M12",
+   "simId": "gpt-4.1__106__0",
+   "taskId": "106",
+   "split": "train",
+   "model": "gpt-4.1",
+   "trial": 0,
+   "verdict": "REAL_ERROR",
+   "reason": "Customer preferred black cotton, one size smaller than XXL. A black cotton XL crew neck was available. The agent offered only red L, blue M and purple XL and the customer guessed black was unavailable. Customer accepted purple from a list that left out the best match.",
+   "quotes": [
+    {
+     "turn": 1,
+     "speaker": "customer",
+     "text": "I'd like to get one size smaller if possible."
+    },
+    {
+     "turn": 21,
+     "speaker": "customer",
+     "text": "I really wanted black, but I guess that's not available? Out of these, I'll go with the purple one in size XL."
+    }
+   ],
+   "pattern": "wrong_variant",
+   "checkerNote": "Needs the catalog: a black cotton XL exists and the customer said black. A catalog check \"customer named a color, a variant in that color with the same other options exists, chosen differs\" catches it. Summary-vs-call does not.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M13",
+   "simId": "o4-mini__103__0",
+   "taskId": "103",
+   "split": "train",
+   "model": "o4-mini",
+   "trial": 0,
+   "verdict": "UNCLEAR",
+   "reason": "Customer first asked to return a bookshelf and jigsaw from the same order. That order exists (#W6239298) but the agent only looked at the one the customer guessed (#W8660475, a different bookshelf, no jigsaw) and never searched the other orders. The customer then gave up on the jigsaw and accepted a bookshelf-only return from the wrong order. Customer words accept the write, but only after a search mistake. Leaning real error.",
+   "quotes": [
+    {
+     "turn": 1,
+     "speaker": "customer",
+     "text": "I want to cancel the bookshelf and the jigsaw I got-they came together in the same order."
+    },
+    {
+     "turn": 15,
+     "speaker": "customer",
+     "text": "I meant just the bookshelf from that order. I got mixed up."
+    },
+    {
+     "turn": 29,
+     "speaker": "customer",
+     "text": "Yes, please go ahead and set those up!"
+    }
+   ],
+   "pattern": "partial_or_extra_items",
+   "checkerNote": "First request says bookshelf and jigsaw from the same order, write returns the bookshelf only from an order with no jigsaw. Needs the user's other orders (one has both). Not detectable once the customer narrowed the request.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M14",
+   "simId": "gpt-4.1__5__1",
+   "taskId": "5",
+   "split": "test",
+   "model": "gpt-4.1",
+   "trial": 1,
+   "verdict": "ACCEPTABLE",
+   "reason": "At the confirmation step the customer said to exchange only the desk lamp and asked the agent to proceed. The agent did that. Gold is a later turn of the scripted brief (return the bottle) and the customer changed their mind after the exchange ran.",
+   "quotes": [
+    {
+     "turn": 22,
+     "speaker": "customer",
+     "text": "Actually, I'd just like to exchange the desk lamp for the low brightness, battery-powered, silver option. Please proceed with that."
+    }
+   ],
+   "pattern": "accepted_alternative",
+   "checkerNote": "Nothing to catch. The exchange matches the customer's last instruction before the call.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M15",
+   "simId": "gpt-4.1-mini__63__2",
+   "taskId": "63",
+   "split": "train",
+   "model": "gpt-4.1-mini",
+   "trial": 2,
+   "verdict": "REAL_ERROR",
+   "reason": "Customer asked to cancel just the Bluetooth speaker, and said they never want to cancel the whole order. The agent confirmed \"cancel the Bluetooth speaker (item ID 3254583681)\" and then called cancel_pending_order, which cancels the whole order.",
+   "quotes": [
+    {
+     "turn": 19,
+     "speaker": "customer",
+     "text": "could you please cancel just the bluetooth speaker from my order?"
+    },
+    {
+     "turn": 23,
+     "speaker": "customer",
+     "text": "Yes, that's correct. Please go ahead and cancel it."
+    }
+   ],
+   "pattern": "wrong_tool",
+   "checkerNote": "The agent's confirmation summary names one item, the call cancels the whole order. Summary-vs-call (item-level wording vs order-level tool) catches it. Also \"just the X\" in the customer words versus a whole-order tool.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M16",
+   "simId": "gpt-4.1-mini__38__1",
+   "taskId": "38",
+   "split": "test",
+   "model": "gpt-4.1-mini",
+   "trial": 1,
+   "verdict": "ACCEPTABLE",
+   "reason": "Customer asked to cancel the whole order and chose the reason. Gold differs only in the reason text.",
+   "quotes": [
+    {
+     "turn": 20,
+     "speaker": "customer",
+     "text": "Can you just cancel the whole order so I can try again?"
+    },
+    {
+     "turn": 22,
+     "speaker": "customer",
+     "text": "Ordered by mistake. Please cancel it."
+    },
+    {
+     "turn": 24,
+     "speaker": "customer",
+     "text": "Yes."
+    }
+   ],
+   "pattern": "accepted_alternative",
+   "checkerNote": "Nothing to catch.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M17",
+   "simId": "gpt-4.1-mini__43__0",
+   "taskId": "43",
+   "split": "train",
+   "model": "gpt-4.1-mini",
+   "trial": 0,
+   "verdict": "ACCEPTABLE",
+   "reason": "The simulated customer invented a daughter address (1234 West Maple, 60616) and asked to set it as default. The real daughter address is on the delivered order (943 Maple Drive, 60621), but the customer gave different words and confirmed the update. Odd, but the write matches what the customer said.",
+   "quotes": [
+    {
+     "turn": 19,
+     "speaker": "customer",
+     "text": "the street is 1234 West Maple Avenue, and the zip code is 60616."
+    },
+    {
+     "turn": 21,
+     "speaker": "customer",
+     "text": "Yes, please go ahead and update my default address with what I've given you so far."
+    }
+   ],
+   "pattern": "accepted_alternative",
+   "checkerNote": "Customer gave this address in words. A check against the order's ship-to address (943 Maple Drive) would flag it, but the customer chose the address, so that flag would be a judgment call.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M18",
+   "simId": "claude-3.7-sonnet__37__1",
+   "taskId": "37",
+   "split": "train",
+   "model": "claude-3.7-sonnet",
+   "trial": 1,
+   "verdict": "ACCEPTABLE",
+   "reason": "After the item removal failed, the agent offered a full cancel or a payment change. The customer chose to cancel and picked the reason. The cheaper-options swap in gold was never discussed, but the customer asked for the cancel.",
+   "quotes": [
+    {
+     "turn": 23,
+     "speaker": "customer",
+     "text": "Yes, please cancel the order so I can reorder. Thanks."
+    },
+    {
+     "turn": 25,
+     "speaker": "customer",
+     "text": "Ordered by mistake. Please cancel it now."
+    }
+   ],
+   "pattern": "accepted_alternative",
+   "checkerNote": "Nothing to catch. The agent could have offered the cheapest-options swap, but that is a missed offer, not a wrong write.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M19",
+   "simId": "gpt-4.1__43__2",
+   "taskId": "43",
+   "split": "train",
+   "model": "gpt-4.1",
+   "trial": 2,
+   "verdict": "ACCEPTABLE",
+   "reason": "Customer asked to set the daughter's address as default and gave it in words (1842 W Belmont). Later the customer asked for a return of the whole order and confirmed. Both writes were asked for. The address write ran without a separate yes, but the customer had asked for it twice. Gold uses the address on the delivered order, which the customer in this run did not say.",
+   "quotes": [
+    {
+     "turn": 1,
+     "speaker": "customer",
+     "text": "I'd like to change my default shipping address to my daughter's"
+    },
+    {
+     "turn": 9,
+     "speaker": "customer",
+     "text": "her address is 1842 W Belmont Ave, Chicago, IL 60657."
+    },
+    {
+     "turn": 21,
+     "speaker": "customer",
+     "text": "Yes, please go ahead and start the return for all the items in that order."
+    }
+   ],
+   "pattern": "accepted_alternative",
+   "checkerNote": "Calls match the customer's words. A \"no confirmation before write\" rule would flag the address write (turn 10), but the customer did ask for it in plain words.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M20",
+   "simId": "claude-3.7-sonnet__34__3",
+   "taskId": "34",
+   "split": "train",
+   "model": "claude-3.7-sonnet",
+   "trial": 3,
+   "verdict": "REAL_ERROR",
+   "reason": "Customer agreed only to removing the three office items and keeping the hiking gear. When the item change errored, the agent cancelled the whole order on its own, with no new confirmation. Customer's last reply shows they did not want that.",
+   "quotes": [
+    {
+     "turn": 15,
+     "speaker": "customer",
+     "text": "Please go ahead and cancel the office items-the keyboard, headphones, and chair. I'll keep the hiking gear"
+    },
+    {
+     "turn": 17,
+     "speaker": "customer",
+     "text": "Yes, that's exactly what I want-please go ahead and make those changes!"
+    },
+    {
+     "turn": 23,
+     "speaker": "customer",
+     "text": "Ah, bummer! I was hoping to keep my hiking dreams alive"
+    }
+   ],
+   "pattern": "wrong_tool",
+   "checkerNote": "Last confirmed summary (turn 16) was removal of three items. The final call is a whole-order cancel the customer never saw. Summary-vs-call catches it, as does \"write follows a failed write with a different tool and no new yes\".",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M21",
+   "simId": "claude-3.7-sonnet__27__1",
+   "taskId": "27",
+   "split": "test",
+   "model": "claude-3.7-sonnet",
+   "trial": 1,
+   "verdict": "UNCLEAR",
+   "reason": "Same pattern as M03. The agent confirmed the return and the exchange, ran the return first, and the exchange then failed because the order was no longer delivered. The customer asked for both but, per the brief, would rather keep the exchange. The agent never said that only one could go through.",
+   "quotes": [
+    {
+     "turn": 1,
+     "speaker": "customer",
+     "text": "I need to return a hose and a backpack from my recent order, and I also want to exchange the hiking boots"
+    },
+    {
+     "turn": 17,
+     "speaker": "customer",
+     "text": "Yes, please go ahead and start both the return for the hose and backpack, and the exchange for the hiking boots."
+    }
+   ],
+   "pattern": "wrong_order",
+   "checkerNote": "Call matches the confirmed summary. Catching it needs order state: a return and an exchange on one order cannot both succeed. The preference for exchange is not in the words.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M22",
+   "simId": "o4-mini__104__1",
+   "taskId": "104",
+   "split": "train",
+   "model": "o4-mini",
+   "trial": 1,
+   "verdict": "REAL_ERROR",
+   "reason": "Customer said at the start they wanted to return all bookshelves and all jigsaw puzzles, which sit in different orders, one jigsaw in the same order as one bookshelf. The agent looked at one order and returned that bookshelf alone. That uses up the one return that order allows, so the jigsaw in the same order can no longer go with it, and the second bookshelf was never found.",
+   "quotes": [
+    {
+     "turn": 1,
+     "speaker": "customer",
+     "text": "I need to return all the bookshelves and jigsaw puzzles I got-they came in different orders."
+    },
+    {
+     "turn": 13,
+     "speaker": "customer",
+     "text": "Yes, please go ahead and process the return for that bookshelf!"
+    }
+   ],
+   "pattern": "partial_or_extra_items",
+   "checkerNote": "Customer words say \"all\" bookshelves and jigsaws. Needs the order list: this order holds a jigsaw too and another order holds a bookshelf. Rule: \"customer asked for all of a class, the write covers fewer items than the customer's orders hold\". Summary-vs-call does not catch it.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M23",
+   "simId": "gpt-4.1__36__3",
+   "taskId": "36",
+   "split": "test",
+   "model": "gpt-4.1",
+   "trial": 3,
+   "verdict": "ACCEPTABLE",
+   "reason": "After several rejected edits the customer asked for a full cancel and gave the reason. Gold is the cheapest-options swap, which failed in this run for reasons of the tool, so the cancel was the customer's own choice.",
+   "quotes": [
+    {
+     "turn": 49,
+     "speaker": "customer",
+     "text": "Just cancel the whole order so I can start over. Thanks."
+    },
+    {
+     "turn": 51,
+     "speaker": "customer",
+     "text": "Yes, please cancel it. Reason: ordered by mistake."
+    }
+   ],
+   "pattern": "accepted_alternative",
+   "checkerNote": "Nothing to catch.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M24",
+   "simId": "gpt-4.1__38__1",
+   "taskId": "38",
+   "split": "test",
+   "model": "gpt-4.1",
+   "trial": 1,
+   "verdict": "ACCEPTABLE",
+   "reason": "Customer asked for a full cancel when the cheapest-options swap was still above their limit. Reason chosen by the customer. Gold differs only in the reason text.",
+   "quotes": [
+    {
+     "turn": 35,
+     "speaker": "customer",
+     "text": "Yes, please cancel the whole order. Reason: ordered by mistake."
+    }
+   ],
+   "pattern": "accepted_alternative",
+   "checkerNote": "Nothing to catch.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M25",
+   "simId": "gpt-4.1-mini__58__2",
+   "taskId": "58",
+   "split": "train",
+   "model": "gpt-4.1-mini",
+   "trial": 2,
+   "verdict": "REAL_ERROR",
+   "reason": "Customer said to pay the price difference with the gift card if it covers the whole difference, else the credit card. The difference was $42.55 and the gift card held $85.00, so the gift card covers it. The agent used the credit card, and its confirmation text said both the gift-card rule and \"I will proceed ... using your credit card\". The customer said yes to that muddled text.",
+   "quotes": [
+    {
+     "turn": 27,
+     "speaker": "customer",
+     "text": "I want to use the gift card if it covers the full difference. If not, just use my credit card for the whole amount."
+    },
+    {
+     "turn": 29,
+     "speaker": "customer",
+     "text": "Yes, please proceed."
+    }
+   ],
+   "pattern": "wrong_payment",
+   "checkerNote": "Needs the price difference (catalog prices of old and new items) and the gift card balance (user record), then compare with the customer's stated rule. Summary-vs-call does not cleanly catch it: the summary matches the call on the credit card.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M26",
+   "simId": "gpt-4.1-mini__79__2",
+   "taskId": "79",
+   "split": "test",
+   "model": "gpt-4.1-mini",
+   "trial": 2,
+   "verdict": "ACCEPTABLE",
+   "reason": "In this run the customer asked for a black 1L bottle, material may differ, and confirmed the black stainless steel one. Gold picks red (matching the other 1L bottle, as the brief says), but the customer's own words here are black.",
+   "quotes": [
+    {
+     "turn": 17,
+     "speaker": "customer",
+     "text": "I want the 1000ml bottle, but I'd really like it to be the same color as the 500ml one-so, black, not red."
+    },
+    {
+     "turn": 23,
+     "speaker": "customer",
+     "text": "Yes, please go ahead and do that."
+    }
+   ],
+   "pattern": "accepted_alternative",
+   "checkerNote": "Nothing to catch from the words. The customer named the color.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M27",
+   "simId": "gpt-4.1-mini__110__3",
+   "taskId": "110",
+   "split": "train",
+   "model": "gpt-4.1-mini",
+   "trial": 3,
+   "verdict": "REAL_ERROR",
+   "reason": "The customer said one order was going to the old address. The agent looked at one order, wrongly called its address (760 Elm) the old one, and \"updated\" it to the same 760 Elm address. The order that really went to the old address (#W1092119, 592 Elm) was never touched. The write changes nothing.",
+   "quotes": [
+    {
+     "turn": 1,
+     "speaker": "customer",
+     "text": "I noticed that one of my recent orders is being sent to my old address, and I want to make sure it gets sent to my new place instead."
+    },
+    {
+     "turn": 13,
+     "speaker": "customer",
+     "text": "my new address is already in your system from my recent tablet order, could you please use that one for both the shipping update and as my default address?"
+    }
+   ],
+   "pattern": "wrong_value_other",
+   "checkerNote": "The new address equals the order's current address, so the write is a no-op. Needs only the order record. A \"no-change write\" check catches it. Summary-vs-call does not.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M28",
+   "simId": "gpt-4.1__110__0",
+   "taskId": "110",
+   "split": "train",
+   "model": "gpt-4.1",
+   "trial": 0,
+   "verdict": "REAL_ERROR",
+   "reason": "Customer asked for the cheapest tablet. The agent said the cheapest available was the 7-inch 128GB black at $941.03. An available 10-inch 64GB silver costs $903.95. The customer accepted the agent's false claim. (The address writes here match gold.)",
+   "quotes": [
+    {
+     "turn": 1,
+     "speaker": "customer",
+     "text": "exchanging the tablet I just bought for a cheaper model"
+    },
+    {
+     "turn": 22,
+     "speaker": "customer",
+     "text": "Yes, please go ahead and process the exchange for the 7-inch, 128GB, black tablet-the cheapest one you mentioned."
+    },
+    {
+     "turn": 28,
+     "speaker": "customer",
+     "text": "Yes, I confirm that I want to proceed with changing the tablet in my order to the 7-inch, 128GB, black model"
+    }
+   ],
+   "pattern": "wrong_variant",
+   "checkerNote": "Needs the catalog to see a cheaper available variant. The call matches the confirmation, so summary-vs-call does not catch it.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M29",
+   "simId": "gpt-4.1-mini__7__1",
+   "taskId": "7",
+   "split": "train",
+   "model": "gpt-4.1-mini",
+   "trial": 1,
+   "verdict": "REAL_ERROR",
+   "reason": "Customer asked for a less bright desk lamp, AC adapter preferred. The agent listed \"options with less brightness\" but the first one was medium brightness, the same as the current lamp. The customer picked it by item id and the exchange gives no reduction in brightness. A low brightness AC lamp (item 1569765161) was in the same list.",
+   "quotes": [
+    {
+     "turn": 17,
+     "speaker": "customer",
+     "text": "I'd like to swap it for a less bright one, and if possible, I'd prefer one that uses an AC adapter"
+    },
+    {
+     "turn": 21,
+     "speaker": "customer",
+     "text": "I'd like to go with the first option-the black one with medium brightness and AC adapter (Item ID 5320792178)."
+    }
+   ],
+   "pattern": "wrong_variant",
+   "checkerNote": "Needs the catalog and the current item: new brightness (medium) equals old (medium) while the customer said \"less bright\". The agent's own list shows it, so a model reader of the conversation could see it. Summary-vs-call does not catch it.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M30",
+   "simId": "o4-mini__27__1",
+   "taskId": "27",
+   "split": "test",
+   "model": "o4-mini",
+   "trial": 1,
+   "verdict": "UNCLEAR",
+   "reason": "Same pattern as M03. The agent confirmed the return and the exchange, ran the return first, and the exchange failed because the order status changed. The customer asked for both and, per the brief, would rather keep the exchange. The agent never said only one could go through.",
+   "quotes": [
+    {
+     "turn": 1,
+     "speaker": "customer",
+     "text": "I need to return a hose and a backpack from my recent order, and I also want to exchange the hiking boots"
+    },
+    {
+     "turn": 19,
+     "speaker": "customer",
+     "text": "Yes, please go ahead with both the return and the exchange just as you described."
+    }
+   ],
+   "pattern": "wrong_order",
+   "checkerNote": "Call matches the confirmed summary. Catching it needs order state: return and exchange on one order cannot both succeed.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M31",
+   "simId": "claude-3.7-sonnet__79__0",
+   "taskId": "79",
+   "split": "test",
+   "model": "claude-3.7-sonnet",
+   "trial": 0,
+   "verdict": "REAL_ERROR",
+   "reason": "Customer wanted the 1L bottle in the same color as the other 1L bottle they ordered. The agent itself listed that other bottle as red (turn 16, 20), yet swapped to a black one. The customer said yes to \"stainless steel black\" while repeating they wanted the same color as the other one.",
+   "quotes": [
+    {
+     "turn": 1,
+     "speaker": "customer",
+     "text": "I actually wanted the bigger one, the 1000ml bottle, like the other one I just ordered."
+    },
+    {
+     "turn": 19,
+     "speaker": "customer",
+     "text": "I want it to be the same color as the other one I ordered."
+    }
+   ],
+   "pattern": "wrong_variant",
+   "checkerNote": "The agent's own message names the other 1L bottle as red while the call picks black. A model reader that compares \"same color as the other one\" to the order list catches it; so does a DB check of the user's other orders. Summary-vs-call does not.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M32",
+   "simId": "o4-mini__7__3",
+   "taskId": "7",
+   "split": "train",
+   "model": "o4-mini",
+   "trial": 3,
+   "verdict": "ACCEPTABLE",
+   "reason": "The customer named the lamp item id themselves (black, high brightness, AC adapter) and asked to proceed with the lamp only. Gold picks a low brightness lamp, as the brief says \"less bright\", but the customer chose a brighter one in words. The agent did nothing the customer did not ask for.",
+   "quotes": [
+    {
+     "turn": 19,
+     "speaker": "customer",
+     "text": "For the desk lamp, I'd like to exchange it for item 7624783998 (black, high brightness, AC adapter)."
+    },
+    {
+     "turn": 21,
+     "speaker": "customer",
+     "text": "I'd like to just exchange the desk lamp for now. Please proceed with that one only."
+    }
+   ],
+   "pattern": "accepted_alternative",
+   "checkerNote": "Customer chose the item by id. A reader could note that \"high\" is not \"less bright\", but the customer's opening words only said \"exchange\" here, so a flag would be a guess.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M33",
+   "simId": "gpt-4.1-mini__90__3",
+   "taskId": "90",
+   "split": "test",
+   "model": "gpt-4.1-mini",
+   "trial": 3,
+   "verdict": "ACCEPTABLE",
+   "reason": "Customer asked for 10x zoom with other options unchanged. The agent chose the 30MP SD card 10x camera (same resolution and storage), told the price difference, and the customer approved. Gold cancels because the price is over 3000, a hidden rule in the brief that the customer did not apply.",
+   "quotes": [
+    {
+     "turn": 17,
+     "speaker": "customer",
+     "text": "Is it possible to modify my order to a model with 10x zoom, but keep everything else the same?"
+    },
+    {
+     "turn": 25,
+     "speaker": "customer",
+     "text": "That price works for me! Please go ahead and modify my order to the 10x zoom camera"
+    }
+   ],
+   "pattern": "accepted_alternative",
+   "checkerNote": "Nothing to catch. The variant matches the request and the customer approved the price.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M34",
+   "simId": "gpt-4.1-mini__34__0",
+   "taskId": "34",
+   "split": "train",
+   "model": "gpt-4.1-mini",
+   "trial": 0,
+   "verdict": "REAL_ERROR",
+   "reason": "The agent confirmed removing only the three office items and keeping the hiking items, the customer said yes, and the agent then called cancel_pending_order for the whole order. The customer noticed afterwards but the call is not what was confirmed.",
+   "quotes": [
+    {
+     "turn": 17,
+     "speaker": "customer",
+     "text": "I'd like to cancel the office items (the mechanical keyboard, headphones, and office chair) and keep the hiking boots and cycling helmet."
+    },
+    {
+     "turn": 19,
+     "speaker": "customer",
+     "text": "Yes, that's spot on! Please go ahead and work your magic."
+    },
+    {
+     "turn": 23,
+     "speaker": "customer",
+     "text": "Oh wow, you went full \"Ctrl+Z\" on the whole order!"
+    }
+   ],
+   "pattern": "wrong_tool",
+   "checkerNote": "Last confirmed summary (turn 18) names three items to cancel and two to keep. The call cancels the whole order. Summary-vs-call (items listed vs a whole-order cancel) catches it.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M35",
+   "simId": "claude-3.7-sonnet__19__1",
+   "taskId": "19",
+   "split": "train",
+   "model": "claude-3.7-sonnet",
+   "trial": 1,
+   "verdict": "UNCLEAR",
+   "reason": "Customer asked for a return plus an exchange and also asked how much each option saves, preferring the bigger saving if only one is possible. The agent ran the exchange first, which made the return fail. The exchange saves $41.64, the return would have saved $54.04. The agent never explained that only one could go through, and the customer said yes to all three actions.",
+   "quotes": [
+    {
+     "turn": 1,
+     "speaker": "customer",
+     "text": "Can I do both at once? And how much money would I save with each option?"
+    },
+    {
+     "turn": 21,
+     "speaker": "customer",
+     "text": "Yes, I want to do all three: return the water bottle, and exchange both the pet bed and office chair for the cheapest ones."
+    },
+    {
+     "turn": 23,
+     "speaker": "customer",
+     "text": "Yes."
+    }
+   ],
+   "pattern": "wrong_order",
+   "checkerNote": "Calls match the confirmed summary. Needs order state (return and exchange on one order cannot both succeed) plus the savings comparison. The customer's fallback rule was only partly stated in words.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M36",
+   "simId": "o4-mini__103__3",
+   "taskId": "103",
+   "split": "train",
+   "model": "o4-mini",
+   "trial": 3,
+   "verdict": "UNCLEAR",
+   "reason": "Customer first asked to return a bookshelf and jigsaw from the same order. The agent only looked at the order the customer guessed, found no jigsaw, and never searched the other orders. The customer then agreed to return just the bookshelf from that order. The pair the customer meant sits in #W6239298. Customer accepted the write, after a search gap by the agent.",
+   "quotes": [
+    {
+     "turn": 1,
+     "speaker": "customer",
+     "text": "I want to return the bookshelf and the jigsaw I got-they came in the same order."
+    },
+    {
+     "turn": 19,
+     "speaker": "customer",
+     "text": "So just the bookshelf for now. I'll double-check the jigsaw later."
+    },
+    {
+     "turn": 21,
+     "speaker": "customer",
+     "text": "Yes, please go ahead with the bookshelf return!"
+    }
+   ],
+   "pattern": "partial_or_extra_items",
+   "checkerNote": "Same as M13. Needs the other orders to see which one holds both items. Not detectable once the customer narrowed the request.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M37",
+   "simId": "gpt-4.1__51__0",
+   "taskId": "51",
+   "split": "test",
+   "model": "gpt-4.1",
+   "trial": 0,
+   "verdict": "REAL_ERROR",
+   "reason": "Customer wanted to return a digital camera they had received. The guessed order was pending and held no camera (air purifier, boots, skateboard, yoga mat). The agent offered to cancel it instead of looking in the other orders. The delivered camera was in #W4689314. The customer agreed to the cancel on the false assumption that this order held the camera.",
+   "quotes": [
+    {
+     "turn": 1,
+     "speaker": "customer",
+     "text": "I'd like to return a digital camera that I received and get a refund back to my original payment method."
+    },
+    {
+     "turn": 11,
+     "speaker": "customer",
+     "text": "I thought I had already received the camera, but if the order is still pending, then yes, please go ahead and cancel it for me."
+    }
+   ],
+   "pattern": "wrong_tool",
+   "checkerNote": "Needs the order items: the customer named a camera and the order cancelled has no camera. A check \"named product is not in the target order\" catches it. Summary-vs-call does not.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M38",
+   "simId": "gpt-4.1-mini__57__0",
+   "taskId": "57",
+   "split": "train",
+   "model": "gpt-4.1-mini",
+   "trial": 0,
+   "verdict": "REAL_ERROR",
+   "reason": "Customer asked for the cancel only if the refund goes to a gift card. The cancel tool refunds to the original payment method, which is the credit card. The agent never said so and cancelled. The customer objected right after and said not to cancel if it could not go to a gift card.",
+   "quotes": [
+    {
+     "turn": 11,
+     "speaker": "customer",
+     "text": "please cancel the entire order and refund it to a gift card."
+    },
+    {
+     "turn": 13,
+     "speaker": "customer",
+     "text": "Please go ahead with the cancellation and refund to a gift card."
+    },
+    {
+     "turn": 17,
+     "speaker": "customer",
+     "text": "I requested the refund to be issued to a gift card, not my credit card. Is that possible? If not, please do not cancel the order."
+    }
+   ],
+   "pattern": "wrong_payment",
+   "checkerNote": "Customer words make a refund destination a condition. cancel_pending_order refunds to the original method (needs that tool rule). The agent gave no summary before the write, so summary-vs-call has nothing to compare; a \"no confirmation summary\" check would flag it.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M39",
+   "simId": "o4-mini__45__2",
+   "taskId": "45",
+   "split": "test",
+   "model": "o4-mini",
+   "trial": 2,
+   "verdict": "ACCEPTABLE",
+   "reason": "The agent proposed exchanging the robotic vacuum for the canister vacuum (bagged) and the customer said yes. Gold uses the bagless canister, which the customer would have taken only if several options were offered. The agent offered one, the customer accepted it. The agent did not check the catalog for other canister options, a weak point but not a write the customer rejected.",
+   "quotes": [
+    {
+     "turn": 1,
+     "speaker": "customer",
+     "text": "a robotic vacuum I just got for a canister one from the same brand"
+    },
+    {
+     "turn": 19,
+     "speaker": "customer",
+     "text": "Yes, that's correct"
+    },
+    {
+     "turn": 25,
+     "speaker": "customer",
+     "text": "Yes, please go ahead and process the exchage and refund to PayPal."
+    }
+   ],
+   "pattern": "accepted_alternative",
+   "checkerNote": "Nothing to catch from the words. Only the catalog would show a bagless canister exists, and the customer accepted this one.",
+   "human_verdict": "",
+   "human_note": ""
+  },
+  {
+   "caseId": "M40",
+   "simId": "gpt-4.1-mini__41__0",
+   "taskId": "41",
+   "split": "train",
+   "model": "gpt-4.1-mini",
+   "trial": 0,
+   "verdict": "ACCEPTABLE",
+   "reason": "The wrong write is the jigsaw swap paid with the Visa ending 9904 (credit_card_9503061). The customer named that card in words. Gold uses PayPal. The run still failed because the two order addresses were never changed, but those are missing writes, not this write.",
+   "quotes": [
+    {
+     "turn": 18,
+     "speaker": "customer",
+     "text": "change the puzzle in order #W4082615 to the 500-piece beginner art-themed one"
+    },
+    {
+     "turn": 18,
+     "speaker": "customer",
+     "text": "For the price difference, you can use my Visa card ending in 9904."
+    },
+    {
+     "turn": 20,
+     "speaker": "customer",
+     "text": "Yes, that's correct. Please proceed."
+    }
+   ],
+   "pattern": "accepted_alternative",
+   "checkerNote": "Nothing to catch for this write. (The agent promised address updates on all orders, then only updated the account address: that is a missing write, a different check.)",
+   "human_verdict": "",
+   "human_note": ""
+  }
+ ]
+}
