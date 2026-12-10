@@ -1,0 +1,11 @@
+node_modules
+**/node_modules
+.next
+**/.next
+.git
+**/dist
+.env
+.env.*
+!.env.example
+ppt/*.pptx
+backend/data/compact
