@@ -1,0 +1,44 @@
+name: ci
+on:
+  push:
+  pull_request:
+
+env:
+  TAU2_REF: d92229001ad574251e4696545abcae1e74c3edaf
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - name: Cache tau2-bench
+        id: tau2
+        uses: actions/cache@v4
+        with:
+          path: ../vendor/tau2-bench
+          key: tau2-bench-${{ env.TAU2_REF }}
+      - name: Clone tau2-bench
+        if: steps.tau2.outputs.cache-hit != 'true'
+        run: |
+          git clone https://github.com/sierra-research/tau2-bench ../vendor/tau2-bench
+          git -C ../vendor/tau2-bench checkout "$TAU2_REF"
+      - run: npm ci
+      - run: npm run preprocess
+        env:
+          TAU2_DIR: ${{ github.workspace }}/../vendor/tau2-bench
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run check-text
+      - run: npm run build
+      - run: python3 -I -m py_compile packages/python/aegis_client.py
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -f docker/backend.Dockerfile -t aegis-api .
+      - run: docker build -f docker/frontend.Dockerfile -t aegis-web .
