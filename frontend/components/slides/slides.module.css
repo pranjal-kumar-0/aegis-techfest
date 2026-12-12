@@ -1,0 +1,197 @@
+/* Deck, stage and slide frame. Every slide is laid out on a fixed 1920 x 1080 stage. */
+.deck {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483000;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  overflow: hidden;
+  user-select: none;
+}
+
+.stage {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 1920px;
+  height: 1080px;
+  transform-origin: center center;
+  cursor: pointer;
+  overflow: hidden;
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(900px 520px at 88% 0%, rgba(43, 75, 242, 0.09), transparent 70%),
+    linear-gradient(var(--bg-grid) 2px, transparent 2px),
+    linear-gradient(90deg, var(--bg-grid) 2px, transparent 2px);
+  background-size: auto, 64px 64px, 64px 64px;
+  animation: drift 60s linear infinite;
+}
+@keyframes drift {
+  from {
+    background-position: 0 0, 0 0, 0 0;
+  }
+  to {
+    background-position: 0 0, 64px 64px, 64px 64px;
+  }
+}
+
+/* viewport chrome: buttons and progress, outside the scaled stage */
+.chrome {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 10px;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+.buttons {
+  display: flex;
+  gap: 8px;
+  opacity: 0.45;
+}
+.buttons:hover,
+.buttons:focus-within {
+  opacity: 1;
+}
+.buttons button {
+  pointer-events: auto;
+  width: 36px;
+  height: 28px;
+  border-radius: var(--r-chip);
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink-2);
+  font: 500 14px var(--font-mono);
+}
+.buttons button:hover {
+  color: var(--ink);
+  border-color: var(--line-strong);
+}
+.track {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 4px;
+  background: var(--line);
+}
+.progress {
+  height: 100%;
+  background: var(--accent);
+}
+
+/* slide frame: 96px side padding, headline block, fixed 680px body, footer */
+.slide {
+  position: absolute;
+  inset: 0;
+  padding: 56px 96px 0;
+  display: flex;
+  flex-direction: column;
+}
+.head {
+  height: 248px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.headRow {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 64px;
+  min-width: 0;
+}
+.headline {
+  margin: 0;
+  flex: 1 1 auto;
+  min-width: 0;
+  font-family: var(--font-display);
+  font-stretch: 125%;
+  font-weight: 800;
+  font-size: 88px;
+  line-height: 1.02;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+.line {
+  display: block;
+  white-space: nowrap;
+}
+.accent {
+  color: var(--accent);
+}
+.aside {
+  flex: 0 0 600px;
+  padding-bottom: 8px;
+  font-size: 28px;
+  line-height: 1.4;
+  color: var(--ink-2);
+}
+.aside p {
+  margin: 0;
+}
+.asideCap {
+  margin-top: 14px !important;
+  font: 400 20px/1.45 var(--font-mono);
+  color: var(--ink-3);
+}
+.body {
+  position: relative;
+  flex: 0 0 680px;
+  height: 680px;
+  min-height: 0;
+  margin-top: 8px;
+}
+.foot {
+  position: absolute;
+  left: 96px;
+  right: 96px;
+  bottom: 24px;
+  display: flex;
+  justify-content: space-between;
+  font: 500 20px var(--font-mono);
+  letter-spacing: 0.12em;
+  color: var(--ink-3);
+}
+
+/* big card */
+.stage .card32 {
+  border-radius: 32px;
+  min-height: 0;
+  overflow: hidden;
+}
+.gate {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  text-align: center;
+}
+.gateText {
+  margin: 0;
+  font-size: 32px;
+  color: var(--ink-2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stage {
+    animation: none;
+  }
+  .progress {
+    transition: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .buttons {
+    transition: opacity 150ms ease;
+  }
+  .progress {
+    transition: width 200ms ease;
+  }
+}

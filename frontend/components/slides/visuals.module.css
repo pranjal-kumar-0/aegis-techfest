@@ -1,0 +1,414 @@
+/* Visual parts of the slides. Layout containers fit the fixed 1728 x 680 slide body. */
+.fill {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+}
+.grow {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+.threeCols {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr) minmax(0, 0.8fr);
+  gap: 24px;
+}
+.twoCols {
+  height: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+}
+.cell {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  min-width: 0;
+}
+
+.label {
+  font: 500 20px/1.2 var(--font-mono);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.plain {
+  margin: 0;
+  font-size: 30px;
+  line-height: 1.4;
+  color: var(--ink-2);
+}
+.plainSmall {
+  margin: 0;
+  font-size: 28px;
+  line-height: 1.4;
+  color: var(--ink-3);
+}
+.mono {
+  margin: 0;
+  font: 400 20px/1.5 var(--font-mono);
+  letter-spacing: 0.02em;
+  color: var(--ink-3);
+}
+.sentence {
+  margin: 0;
+  font-size: 28px;
+  line-height: 1.4;
+  color: var(--ink-2);
+}
+
+.bubble {
+  width: 100%;
+  padding: 24px 28px;
+  background: var(--well);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  font-size: 32px;
+  line-height: 1.4;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.mark {
+  padding: 0 4px;
+  border-radius: 4px;
+  background: var(--accent-soft);
+  border-bottom: 4px solid var(--accent);
+  color: var(--ink);
+}
+
+.cell .tagBig {
+  height: 48px;
+  padding: 0 20px;
+  font-size: 24px;
+}
+
+.callHost {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.callHost > :first-child {
+  flex: 1 1 auto;
+  border-radius: 32px;
+}
+.rule {
+  position: absolute;
+  height: 5px;
+  border-radius: 3px;
+  pointer-events: none;
+  z-index: 2;
+}
+.rule_block {
+  background: var(--block);
+}
+.rule_ask {
+  background: var(--ask);
+}
+
+/* slide 3 */
+.sentence + .unitbar {
+  margin-top: 20px;
+}
+.unitbar {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.tileLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+}
+.swatch {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+.swatch_match {
+  background: var(--series-tool);
+}
+.swatch_differ {
+  background: var(--accent);
+}
+.swatch_rejected {
+  background: repeating-linear-gradient(135deg, var(--ink-3) 0 3px, #fff 3px 6px);
+  border: 1px solid var(--skip);
+}
+
+/* slide 4 */
+.checks {
+  list-style: none;
+  margin: 24px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.check {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 16px;
+  border-radius: 16px;
+}
+.checkAsk {
+  background: var(--ask-soft);
+}
+.checkLabel {
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--ink);
+}
+.icon {
+  position: relative;
+  display: block;
+  width: 36px;
+  height: 36px;
+}
+.icon svg {
+  display: block;
+}
+.iconPass {
+  position: absolute;
+  inset: 0;
+}
+.iconAsk {
+  display: block;
+}
+.compareHost {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.compareHost > :first-child {
+  flex: 1 1 auto;
+  border-radius: 32px;
+}
+
+/* slide 6 */
+.stepStrip {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 120px minmax(0, 1fr) 120px minmax(0, 1fr);
+  align-items: stretch;
+}
+.arrowBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.arrow {
+  width: 100%;
+  height: 40px;
+}
+.price {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 34px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+
+/* slide 7 */
+.mapHead {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 32px;
+  margin-bottom: 8px;
+  font: 500 20px/1.2 var(--font-mono);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.map {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 32px;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+  font-size: 28px;
+  line-height: 1.35;
+  font-weight: 600;
+  color: var(--ink);
+}
+.pairTo {
+  font-weight: 500;
+  color: var(--accent);
+}
+
+/* slides 8, 9, 10 */
+.chartRow {
+  height: 100%;
+  display: grid;
+  grid-template-columns: 960px minmax(0, 1fr);
+  gap: 24px;
+}
+.side {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+}
+.side .mono {
+  margin-top: -8px;
+}
+.realRow,
+.limitsRow {
+  height: 100%;
+  display: grid;
+  grid-template-columns: 880px minmax(0, 1fr);
+  gap: 24px;
+}
+.tilesCol {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+.tileGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-content: start;
+  min-width: 0;
+}
+.limits {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.limits li {
+  position: relative;
+  padding: 16px 0 16px 40px;
+  border-bottom: 1px solid var(--line);
+  font-size: 28px;
+  line-height: 1.4;
+  color: var(--ink);
+}
+.limits li:last-child {
+  border-bottom: 0;
+}
+.limits li::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 28px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.limitsSmall li {
+  padding: 12px 0 12px 40px;
+  font-size: 23px;
+  line-height: 1.35;
+}
+.limitsSmall li::before {
+  top: 21px;
+}
+.thesis {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.thesis p {
+  margin: 0;
+  font-size: 36px;
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+/* Policy studio slide: five step flow and three counts. */
+.flow {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0;
+  align-items: stretch;
+}
+.step {
+  position: relative;
+  padding: 22px 20px 20px;
+  background: var(--well);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-right: 36px;
+  min-width: 0;
+}
+.step:last-child {
+  margin-right: 0;
+}
+.step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: -30px;
+  top: 50%;
+  width: 24px;
+  height: 4px;
+  background: var(--ink-3);
+  transform-origin: left center;
+  border-radius: 2px;
+}
+.stepName {
+  font-size: 30px;
+  line-height: 1.2;
+  color: var(--ink);
+}
+.chip {
+  align-self: flex-start;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font: 500 18px/1.2 var(--font-mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border: 1px solid var(--line);
+  color: var(--ink-3);
+  background: #fff;
+}
+.chipModel {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.counts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+.count {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.countNum {
+  font-size: 84px;
+  line-height: 1;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.countNumAccent {
+  color: var(--accent);
+}
+.countLabel {
+  font-size: 26px;
+  line-height: 1.25;
+  color: var(--ink-2);
+}
