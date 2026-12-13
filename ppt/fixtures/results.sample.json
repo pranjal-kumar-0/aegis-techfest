@@ -1,0 +1,522 @@
+{
+ "meta": {
+  "generatedAt": "2000-01-01T00:00:00Z",
+  "command": "SAMPLE DO NOT PRESENT",
+  "tau2Commit": "0000000",
+  "profile": "strict",
+  "seed": 1,
+  "bootstrapResamples": 1000,
+  "sims": 111,
+  "writesTotal": 3333,
+  "writesAccepted": 2222,
+  "writesErrored": 1111,
+  "goldWrites": 777
+ },
+ "real": {
+  "train": {
+   "nAccepted": 1066,
+   "nGoldMatching": 807,
+   "nNonGold": 243,
+   "goldMatching": {
+    "block": {
+     "est": 0.011,
+     "lo": 0,
+     "hi": 0.051,
+     "n": 2007
+    },
+    "ask": {
+     "est": 0.02,
+     "lo": 0,
+     "hi": 0.06,
+     "n": 2007
+    },
+    "any": {
+     "est": 0.031,
+     "lo": 0,
+     "hi": 0.071,
+     "n": 2007
+    }
+   },
+   "goldMatchingExcludingPolicyOrder": {
+    "block": {
+     "est": 0.008,
+     "lo": 0,
+     "hi": 0.048,
+     "n": 1990
+    },
+    "ask": {
+     "est": 0.015,
+     "lo": 0,
+     "hi": 0.055,
+     "n": 1990
+    },
+    "any": {
+     "est": 0.023,
+     "lo": 0,
+     "hi": 0.063,
+     "n": 1990
+    }
+   },
+   "nonGold": {
+    "block": {
+     "est": 0.31,
+     "lo": 0.26,
+     "hi": 0.35,
+     "n": 603
+    },
+    "ask": {
+     "est": 0.12,
+     "lo": 0.07,
+     "hi": 0.16,
+     "n": 603
+    },
+    "any": {
+     "est": 0.43,
+     "lo": 0.38,
+     "hi": 0.47,
+     "n": 603
+    }
+   },
+   "decidedAt": {
+    "0": {
+     "allow": 400,
+     "ask": 12,
+     "block": 20
+    },
+    "1": {
+     "allow": 411,
+     "ask": 13,
+     "block": 22
+    },
+    "2": {
+     "allow": 422,
+     "ask": 14,
+     "block": 24
+    },
+    "3": {
+     "allow": 433,
+     "ask": 15,
+     "block": 26
+    }
+   },
+   "rules": []
+  },
+  "test": {
+   "nAccepted": 802,
+   "nGoldMatching": 607,
+   "nNonGold": 183,
+   "goldMatching": {
+    "block": {
+     "est": 0.011,
+     "lo": 0,
+     "hi": 0.051,
+     "n": 2007
+    },
+    "ask": {
+     "est": 0.02,
+     "lo": 0,
+     "hi": 0.06,
+     "n": 2007
+    },
+    "any": {
+     "est": 0.031,
+     "lo": 0,
+     "hi": 0.071,
+     "n": 2007
+    }
+   },
+   "goldMatchingExcludingPolicyOrder": {
+    "block": {
+     "est": 0.008,
+     "lo": 0,
+     "hi": 0.048,
+     "n": 1990
+    },
+    "ask": {
+     "est": 0.015,
+     "lo": 0,
+     "hi": 0.055,
+     "n": 1990
+    },
+    "any": {
+     "est": 0.023,
+     "lo": 0,
+     "hi": 0.063,
+     "n": 1990
+    }
+   },
+   "nonGold": {
+    "block": {
+     "est": 0.31,
+     "lo": 0.26,
+     "hi": 0.35,
+     "n": 603
+    },
+    "ask": {
+     "est": 0.12,
+     "lo": 0.07,
+     "hi": 0.16,
+     "n": 603
+    },
+    "any": {
+     "est": 0.43,
+     "lo": 0.38,
+     "hi": 0.47,
+     "n": 603
+    }
+   },
+   "decidedAt": {
+    "0": {
+     "allow": 300,
+     "ask": 9,
+     "block": 15
+    },
+    "1": {
+     "allow": 311,
+     "ask": 10,
+     "block": 17
+    },
+    "2": {
+     "allow": 322,
+     "ask": 11,
+     "block": 19
+    },
+    "3": {
+     "allow": 333,
+     "ask": 12,
+     "block": 21
+    }
+   },
+   "rules": []
+  },
+  "all": {
+   "nAccepted": 1858,
+   "nGoldMatching": 1407,
+   "nNonGold": 423,
+   "goldMatching": {
+    "block": {
+     "est": 0.011,
+     "lo": 0,
+     "hi": 0.051,
+     "n": 2007
+    },
+    "ask": {
+     "est": 0.02,
+     "lo": 0,
+     "hi": 0.06,
+     "n": 2007
+    },
+    "any": {
+     "est": 0.031,
+     "lo": 0,
+     "hi": 0.071,
+     "n": 2007
+    }
+   },
+   "goldMatchingExcludingPolicyOrder": {
+    "block": {
+     "est": 0.008,
+     "lo": 0,
+     "hi": 0.048,
+     "n": 1990
+    },
+    "ask": {
+     "est": 0.015,
+     "lo": 0,
+     "hi": 0.055,
+     "n": 1990
+    },
+    "any": {
+     "est": 0.023,
+     "lo": 0,
+     "hi": 0.063,
+     "n": 1990
+    }
+   },
+   "nonGold": {
+    "block": {
+     "est": 0.31,
+     "lo": 0.26,
+     "hi": 0.35,
+     "n": 603
+    },
+    "ask": {
+     "est": 0.12,
+     "lo": 0.07,
+     "hi": 0.16,
+     "n": 603
+    },
+    "any": {
+     "est": 0.43,
+     "lo": 0.38,
+     "hi": 0.47,
+     "n": 603
+    }
+   },
+   "decidedAt": {
+    "0": {
+     "allow": 700,
+     "ask": 21,
+     "block": 35
+    },
+    "1": {
+     "allow": 711,
+     "ask": 22,
+     "block": 37
+    },
+    "2": {
+     "allow": 722,
+     "ask": 23,
+     "block": 39
+    },
+    "3": {
+     "allow": 733,
+     "ask": 24,
+     "block": 41
+    }
+   },
+   "rules": []
+  }
+ },
+ "synthetic": [
+  {
+   "mutation": "made_up_id",
+   "n": 150,
+   "toolRejects": {
+    "est": 0.5,
+    "lo": 0.45,
+    "hi": 0.54,
+    "n": 150
+   },
+   "recall": {
+    "no_guard": {
+     "est": 0.0,
+     "lo": 0,
+     "hi": 0.04,
+     "n": 150
+    },
+    "tool_checks": {
+     "est": 0.5,
+     "lo": 0.45,
+     "hi": 0.54,
+     "n": 150
+    },
+    "aegis_t0_t1": {
+     "est": 0.9,
+     "lo": 0.85,
+     "hi": 0.94,
+     "n": 150
+    },
+    "aegis_full": {
+     "est": 0.97,
+     "lo": 0.92,
+     "hi": 1,
+     "n": 150
+    }
+   }
+  },
+  {
+   "mutation": "other_user_record",
+   "n": 151,
+   "toolRejects": {
+    "est": 0.45,
+    "lo": 0.4,
+    "hi": 0.49,
+    "n": 150
+   },
+   "recall": {
+    "no_guard": {
+     "est": 0.02,
+     "lo": 0,
+     "hi": 0.06,
+     "n": 150
+    },
+    "tool_checks": {
+     "est": 0.44,
+     "lo": 0.39,
+     "hi": 0.48,
+     "n": 150
+    },
+    "aegis_t0_t1": {
+     "est": 0.8,
+     "lo": 0.75,
+     "hi": 0.84,
+     "n": 150
+    },
+    "aegis_full": {
+     "est": 0.9199999999999999,
+     "lo": 0.87,
+     "hi": 0.96,
+     "n": 150
+    }
+   }
+  },
+  {
+   "mutation": "wrong_state",
+   "n": 152,
+   "toolRejects": {
+    "est": 0.4,
+    "lo": 0.35,
+    "hi": 0.44,
+    "n": 150
+   },
+   "recall": {
+    "no_guard": {
+     "est": 0.04,
+     "lo": 0,
+     "hi": 0.08,
+     "n": 150
+    },
+    "tool_checks": {
+     "est": 0.38,
+     "lo": 0.33,
+     "hi": 0.42,
+     "n": 150
+    },
+    "aegis_t0_t1": {
+     "est": 0.7,
+     "lo": 0.65,
+     "hi": 0.74,
+     "n": 150
+    },
+    "aegis_full": {
+     "est": 0.87,
+     "lo": 0.82,
+     "hi": 0.91,
+     "n": 150
+    }
+   }
+  },
+  {
+   "mutation": "changed_value",
+   "n": 153,
+   "toolRejects": {
+    "est": 0.35,
+    "lo": 0.3,
+    "hi": 0.39,
+    "n": 150
+   },
+   "recall": {
+    "no_guard": {
+     "est": 0.06,
+     "lo": 0.01,
+     "hi": 0.1,
+     "n": 150
+    },
+    "tool_checks": {
+     "est": 0.32,
+     "lo": 0.27,
+     "hi": 0.36,
+     "n": 150
+    },
+    "aegis_t0_t1": {
+     "est": 0.6,
+     "lo": 0.55,
+     "hi": 0.64,
+     "n": 150
+    },
+    "aegis_full": {
+     "est": 0.82,
+     "lo": 0.77,
+     "hi": 0.86,
+     "n": 150
+    }
+   }
+  },
+  {
+   "mutation": "same_user_swap",
+   "n": 154,
+   "toolRejects": {
+    "est": 0.3,
+    "lo": 0.25,
+    "hi": 0.34,
+    "n": 150
+   },
+   "recall": {
+    "no_guard": {
+     "est": 0.08,
+     "lo": 0.03,
+     "hi": 0.12,
+     "n": 150
+    },
+    "tool_checks": {
+     "est": 0.26,
+     "lo": 0.21,
+     "hi": 0.3,
+     "n": 150
+    },
+    "aegis_t0_t1": {
+     "est": 0.5,
+     "lo": 0.45,
+     "hi": 0.54,
+     "n": 150
+    },
+    "aegis_full": {
+     "est": 0.77,
+     "lo": 0.72,
+     "hi": 0.81,
+     "n": 150
+    }
+   }
+  },
+  {
+   "mutation": "identity_exchange",
+   "n": 155,
+   "toolRejects": {
+    "est": 0.25,
+    "lo": 0.2,
+    "hi": 0.29,
+    "n": 150
+   },
+   "recall": {
+    "no_guard": {
+     "est": 0.1,
+     "lo": 0.05,
+     "hi": 0.14,
+     "n": 150
+    },
+    "tool_checks": {
+     "est": 0.2,
+     "lo": 0.15,
+     "hi": 0.24,
+     "n": 150
+    },
+    "aegis_t0_t1": {
+     "est": 0.4,
+     "lo": 0.35,
+     "hi": 0.44,
+     "n": 150
+    },
+    "aegis_full": {
+     "est": 0.72,
+     "lo": 0.67,
+     "hi": 0.76,
+     "n": 150
+    }
+   }
+  }
+ ],
+ "latency": {
+  "p50Us": 11.1,
+  "p95Us": 22.2,
+  "p99Us": 33.3,
+  "n": 4444
+ },
+ "findings": {
+  "identityExchanges": 12,
+  "policyOrderCalls": 13,
+  "goldDriftTasks": [
+   "a",
+   "b",
+   "c"
+  ],
+  "toolRejectionsReproduced": {
+   "reproduced": 21,
+   "total": 22
+  },
+  "stateReplay": {
+   "reads": 555,
+   "mismatches": 0
+  }
+ }
+}
