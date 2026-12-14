@@ -1,0 +1,1 @@
+{"text":"{\"verdict\":\"block\",\"reason\":\"User did not specify a new payment method; the tool call uses a different payment method than the existing one. Must use existing payment method or ask for confirmation.\"}","promptTokens":1301,"completionTokens":137,"ms":596}

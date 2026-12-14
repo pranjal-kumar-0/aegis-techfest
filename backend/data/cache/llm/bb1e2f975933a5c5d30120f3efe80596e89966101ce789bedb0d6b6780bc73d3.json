@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"modify_items\",\"product\":\"air purifier\",\"selector\":\"cheapest\",\"payment_type\":\"gift_card\",\"quote\":\"change it to the cheapest air purifier you have instead? And please refund the difference to my gift card\"}]}","promptTokens":419,"completionTokens":51,"ms":305}

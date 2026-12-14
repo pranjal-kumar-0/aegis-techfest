@@ -1,0 +1,1 @@
+{"text":"{\"verdict\":\"block\",\"reason\":\"Order status unknown; exchange requires modify_items, not just address change. Must confirm pending status and perform full exchange before address update.\"}","promptTokens":1277,"completionTokens":100,"ms":785}

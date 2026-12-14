@@ -1,0 +1,1 @@
+{"text":"{\"tool\":[\"cancel_pending_order\",\"modify_pending_order_items\"],\"conditions\":{\"any\":[{\"fact\":\"order.status\",\"operator\":\"notEqual\",\"value\":\"pending\"}]},\"severity\":\"BLOCK\",\"message\":\"Cannot modify or cancel orders that are not pending.\"}","promptTokens":1130,"completionTokens":109,"ms":660}

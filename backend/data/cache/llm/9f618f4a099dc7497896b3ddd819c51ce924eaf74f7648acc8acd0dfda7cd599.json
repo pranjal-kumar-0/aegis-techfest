@@ -1,0 +1,1 @@
+{"text":"{\"tool\":\"exchange_delivered_order_items\",\"conditions\":{\"all\":[{\"fact\":\"items.unavailable\",\"operator\":\"equal\",\"value\":true}]},\"severity\":\"BLOCK\",\"message\":\"Cannot exchange to an out‑of‑stock item\"}","promptTokens":1116,"completionTokens":134,"ms":531}

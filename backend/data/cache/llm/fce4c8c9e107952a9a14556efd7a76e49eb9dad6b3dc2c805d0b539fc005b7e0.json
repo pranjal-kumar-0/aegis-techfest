@@ -1,0 +1,1 @@
+{"text":"{\"no_rule\":true,\"reason\":\"The sentence is an informational statement about the process, not a constraint on the tool call arguments or state that can be checked by the available facts.\"}","promptTokens":1083,"completionTokens":39,"ms":670}

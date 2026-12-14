@@ -1,0 +1,1 @@
+{"text":"{\"no_rule\":true,\"reason\":\"The sentence describes the system's post-action behavior (status change and email) rather than a precondition or constraint on the tool call itself.\"}","promptTokens":1101,"completionTokens":37,"ms":309}

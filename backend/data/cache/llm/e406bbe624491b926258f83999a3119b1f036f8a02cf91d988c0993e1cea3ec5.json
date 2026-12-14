@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"modify_items\",\"product\":\"boots\",\"wants\":{\"size\":\"8\",\"material\":\"synthetic\"},\"payment_type\":\"gift_card\",\"quote\":\"change my order to the size 8 synthetic boots. If there’s any price difference, just use the gift card balance.\"}]}","promptTokens":371,"completionTokens":61,"ms":386}

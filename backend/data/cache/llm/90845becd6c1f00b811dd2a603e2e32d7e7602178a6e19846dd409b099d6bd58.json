@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"exchange\",\"product\":\"desk lamp\",\"order_id\":\"W6390527\",\"wants\":{\"color\":\"black\",\"brightness\":\"high\",\"power\":\"AC adapter\"},\"payment_type\":\"paypal\",\"quote\":\"I’d like to exchange my current desk lamp for the black, high brightness one with the AC adapter.\"}]}","promptTokens":538,"completionTokens":71,"ms":304}

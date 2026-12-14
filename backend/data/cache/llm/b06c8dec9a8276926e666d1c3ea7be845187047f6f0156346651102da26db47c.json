@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"cancel\",\"order_id\":\"W1845024\",\"payment_type\":\"paypal\",\"quote\":\"please cancel order #W1845024 and refund the full amount to my PayPal\"}]}","promptTokens":628,"completionTokens":49,"ms":293}

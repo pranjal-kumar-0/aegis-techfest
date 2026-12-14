@@ -1,0 +1,1 @@
+{"text":"{\"tool\":\"cancel_pending_order\",\"conditions\":{\"all\":[{\"fact\":\"order.status\",\"operator\":\"notEqual\",\"value\":\"pending\"}]},\"severity\":\"BLOCK\",\"message\":\"Order status must be pending to cancel\"}","promptTokens":1141,"completionTokens":110,"ms":819}

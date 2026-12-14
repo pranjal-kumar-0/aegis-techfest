@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"modify_items\",\"quote\":\"remove just the office items. I’ll keep the hiking gear\",\"payment_original\":true},{\"action\":\"modify_user_address\",\"place\":\"Seattle\",\"quote\":\"update my default shipping address to the one I used for this order\"}]}","promptTokens":692,"completionTokens":56,"ms":283}

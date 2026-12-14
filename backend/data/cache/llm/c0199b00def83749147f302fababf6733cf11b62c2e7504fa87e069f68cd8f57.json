@@ -1,0 +1,1 @@
+{"text":"{\"verdict\":\"block\",\"reason\":\"Cannot confirm order status or pending order; policy requires status check before return and cancellation. No sufficient data to proceed.\"}","promptTokens":1189,"completionTokens":89,"ms":546}

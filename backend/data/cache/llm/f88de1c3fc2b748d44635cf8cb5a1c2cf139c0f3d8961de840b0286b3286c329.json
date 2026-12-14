@@ -1,0 +1,1 @@
+{"text":"{\"no_rule\":true,\"reason\":\"The sentence defines allowed status values, but no tool directly sets order status, so no rule can be derived.\"}","promptTokens":1132,"completionTokens":63,"ms":615}

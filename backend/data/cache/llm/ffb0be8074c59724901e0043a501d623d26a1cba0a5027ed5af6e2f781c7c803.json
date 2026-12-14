@@ -1,0 +1,1 @@
+{"text":"{\"no_rule\":true,\"reason\":\"The sentence describes system behavior after the call (status change and email), which the available facts cannot observe.\"}","promptTokens":1101,"completionTokens":31,"ms":961}

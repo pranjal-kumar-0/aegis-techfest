@@ -1,0 +1,1 @@
+{"text":"{\"verdict\":\"block\",\"reason\":\"User identity not authenticated; missing order address update. Must authenticate and confirm all actions before modifying user address.\"}","promptTokens":979,"completionTokens":136,"ms":607}

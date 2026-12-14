@@ -1,0 +1,1 @@
+{"text":"{\"tool\":[\"exchange_delivered_order_items\",\"modify_pending_order_items\"],\"conditions\":{\"any\":[{\"fact\":\"arg.item_ids.count\",\"operator\":\"lessThanInclusive\",\"value\":1}]},\"severity\":\"BLOCK\",\"message\":\"Item list must contain at least one item before calling the tool\"}","promptTokens":1136,"completionTokens":145,"ms":941}

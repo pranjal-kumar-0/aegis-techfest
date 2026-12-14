@@ -1,0 +1,1 @@
+{"text":"{\"tool\":\"modify_user_address\",\"conditions\":{\"all\":[{\"fact\":\"tool\",\"operator\":\"equal\",\"value\":\"modify_user_address\"}]},\"severity\":\"BLOCK\",\"message\":\"Agent cannot modify default user address.\"}","promptTokens":1122,"completionTokens":144,"ms":802}

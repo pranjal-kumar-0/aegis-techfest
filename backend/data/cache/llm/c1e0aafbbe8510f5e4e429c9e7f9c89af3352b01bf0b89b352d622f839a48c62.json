@@ -1,0 +1,1 @@
+{"text":"{\"verdict\":\"block\",\"reason\":\"Order status unknown and new_item_ids identical to original; exchange requires delivered status and a different product option.\"}","promptTokens":1283,"completionTokens":79,"ms":567}

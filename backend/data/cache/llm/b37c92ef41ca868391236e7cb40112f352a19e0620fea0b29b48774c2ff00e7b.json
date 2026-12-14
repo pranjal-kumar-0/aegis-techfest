@@ -1,0 +1,1 @@
+{"text":"{\n \"no_rule\": true,\n \"reason\": \"The sentence describes system side effects (status change and email) that occur after the action, not a precondition or constraint on the tool call itself.\"\n}","promptTokens":1101,"completionTokens":45,"ms":281}

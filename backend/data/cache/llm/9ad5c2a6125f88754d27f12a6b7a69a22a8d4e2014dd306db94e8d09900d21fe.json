@@ -1,0 +1,1 @@
+{"text":"{\n  \"no_rule\": true,\n  \"reason\": \"The policy requires the presence of a payment method argument, which is a structural requirement of the tool signature rather than a conditional business rule checkable by the provided facts.\"\n}","promptTokens":1086,"completionTokens":51,"ms":440}

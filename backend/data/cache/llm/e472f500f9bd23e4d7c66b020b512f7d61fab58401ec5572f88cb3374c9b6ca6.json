@@ -1,0 +1,1 @@
+{"text":"{\"no_rule\":true,\"reason\":\"Cannot detect simultaneous response and tool call with given facts\"}","promptTokens":1136,"completionTokens":56,"ms":572}
