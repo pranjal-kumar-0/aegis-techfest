@@ -48,7 +48,7 @@ function userNamedIds(ctx: Ctx): string[] {
  * that names products applies to them. A clause that names none applies to the products of the
  * nearest earlier clause that did, or to every item when it says "all" or "both".
  */
-function selectorTargets(text: string, productNames: string[]): Map<string, "cheapest" | "most_expensive"> {
+export function selectorTargets(text: string, productNames: string[]): Map<string, "cheapest" | "most_expensive"> {
   const out = new Map<string, "cheapest" | "most_expensive">();
   const clauses = text.split(/[.!?\n;,]+| and | but | then /);
   let recent: string[] = [];

@@ -10,6 +10,7 @@ import { isNotFound, type Interval } from "@/lib/api";
 import { useRealFailures, useRealFailuresClean } from "@/hooks/useRealFailures";
 import { gsap, useGSAP, withMotion } from "@/lib/gsap";
 import { Card, Eyebrow, IntervalBar, StatTile } from "@/components/ui";
+import { JudgeCompare } from "./JudgeCompare";
 import s from "./benchmarks.module.css";
 
 const num = (n: number) => n.toLocaleString("en-US");
@@ -204,6 +205,10 @@ export function BenchmarksView() {
             ))}
           </div>
         </Card>
+      </div>
+
+      <div data-load>
+        <JudgeCompare />
       </div>
 
       <div data-load>

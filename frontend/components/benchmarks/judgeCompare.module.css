@@ -1,0 +1,68 @@
+.cap {
+  margin: 0 0 16px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+.groups {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.glabel {
+  margin: 0 0 2px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.row {
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  color: var(--ink-2);
+}
+.track {
+  position: relative;
+  height: 26px;
+  border-radius: 6px;
+  background: var(--well);
+}
+.bar {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  min-width: 44px;
+  padding-left: 8px;
+  border-radius: 6px;
+  transform-origin: left center;
+  font-size: 12px;
+}
+.aegis {
+  background: var(--accent);
+  color: #fff;
+}
+.judge {
+  background: var(--series-tool);
+  color: var(--ink);
+}
+.range {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 12px;
+  color: var(--ink-3);
+  white-space: nowrap;
+  pointer-events: none;
+}
+.foot {
+  margin: 16px 0 0;
+  font-size: 12px;
+  color: var(--ink-3);
+}

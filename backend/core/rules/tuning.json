@@ -313,6 +313,48 @@
       "precision": 0.5,
       "severity": "ASK"
     },
+    "t2.words.cheapest": {
+      "fires": 29,
+      "onGold": 14,
+      "onNonGold": 15,
+      "precision": 0.517,
+      "severity": "ASK"
+    },
+    "t2.words.compare": {
+      "fires": 4,
+      "onGold": 0,
+      "onNonGold": 4,
+      "precision": 1,
+      "severity": "ASK"
+    },
+    "t2.target.noop": {
+      "fires": 43,
+      "onGold": 10,
+      "onNonGold": 33,
+      "precision": 0.767,
+      "severity": "ASK"
+    },
+    "t2.target.ambiguous": {
+      "fires": 1,
+      "onGold": 0,
+      "onNonGold": 1,
+      "precision": 1,
+      "severity": "ASK"
+    },
+    "t2.target.all": {
+      "fires": 3,
+      "onGold": 1,
+      "onNonGold": 2,
+      "precision": 0.667,
+      "severity": "ASK"
+    },
+    "t2.confirm.scope": {
+      "fires": 22,
+      "onGold": 10,
+      "onNonGold": 12,
+      "precision": 0.545,
+      "severity": "ASK"
+    },
     "t2.frame.action": {
       "fires": 0,
       "onGold": 0,

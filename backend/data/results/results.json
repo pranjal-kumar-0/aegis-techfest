@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-14T13:25:31.840Z",
+    "generatedAt": "2026-12-14T15:09:51.472Z",
     "command": "npm run eval",
     "tau2Commit": "d92229001ad574251e4696545abcae1e74c3edaf",
     "profile": "strict",
@@ -25,15 +25,15 @@
           "n": 1539
         },
         "ask": {
-          "est": 0.09941520467836257,
-          "lo": 0.05891016200294551,
-          "hi": 0.14687320711417096,
+          "est": 0.11565951916829109,
+          "lo": 0.07184466019417475,
+          "hi": 0.16756341275941583,
           "n": 1539
         },
         "any": {
-          "est": 0.11760883690708251,
-          "lo": 0.07162534435261708,
-          "hi": 0.16885553470919323,
+          "est": 0.13385315139701104,
+          "lo": 0.08530805687203792,
+          "hi": 0.18674314850223073,
           "n": 1539
         }
       },
@@ -45,15 +45,15 @@
           "n": 1511
         },
         "ask": {
-          "est": 0.10125744540039709,
-          "lo": 0.05985205110961668,
-          "hi": 0.1490933512424446,
+          "est": 0.11780277961614824,
+          "lo": 0.07305630026809651,
+          "hi": 0.170083523158694,
           "n": 1511
         },
         "any": {
-          "est": 0.10125744540039709,
-          "lo": 0.05985205110961668,
-          "hi": 0.1490933512424446,
+          "est": 0.11780277961614824,
+          "lo": 0.07305630026809651,
+          "hi": 0.170083523158694,
           "n": 1511
         }
       },
@@ -65,15 +65,15 @@
           "n": 269
         },
         "ask": {
-          "est": 0.2788104089219331,
-          "lo": 0.13877551020408163,
-          "hi": 0.42792792792792794,
+          "est": 0.3643122676579926,
+          "lo": 0.21951219512195122,
+          "hi": 0.5068493150684932,
           "n": 269
         },
         "any": {
-          "est": 0.37174721189591076,
-          "lo": 0.2066420664206642,
-          "hi": 0.5170068027210885,
+          "est": 0.45724907063197023,
+          "lo": 0.29310344827586204,
+          "hi": 0.5903225806451613,
           "n": 269
         }
       },
@@ -89,8 +89,8 @@
           "block": 52
         },
         "2": {
-          "allow": 1527,
-          "ask": 228,
+          "allow": 1479,
+          "ask": 276,
           "block": 1
         },
         "3": {
@@ -476,6 +476,54 @@
           "firesOnNonGold": 2
         },
         {
+          "id": "t2.words.cheapest",
+          "tier": 2,
+          "label": "Cheapest or most expensive holds for the options the customer named before it",
+          "severity": "ASK",
+          "firesOnGold": 14,
+          "firesOnNonGold": 15
+        },
+        {
+          "id": "t2.words.compare",
+          "tier": 2,
+          "label": "The new item moves the way the customer's comparison word says",
+          "severity": "ASK",
+          "firesOnGold": 0,
+          "firesOnNonGold": 4
+        },
+        {
+          "id": "t2.target.noop",
+          "tier": 2,
+          "label": "The write changes something",
+          "severity": "ASK",
+          "firesOnGold": 10,
+          "firesOnNonGold": 9
+        },
+        {
+          "id": "t2.target.ambiguous",
+          "tier": 2,
+          "label": "The item is the only one the customer's words could mean",
+          "severity": "ASK",
+          "firesOnGold": 0,
+          "firesOnNonGold": 1
+        },
+        {
+          "id": "t2.target.all",
+          "tier": 2,
+          "label": "A request for all of a product is covered",
+          "severity": "ASK",
+          "firesOnGold": 1,
+          "firesOnNonGold": 2
+        },
+        {
+          "id": "t2.confirm.scope",
+          "tier": 2,
+          "label": "Cancel covers what the customer confirmed",
+          "severity": "ASK",
+          "firesOnGold": 10,
+          "firesOnNonGold": 12
+        },
+        {
           "id": "t2.frame.action",
           "tier": 2,
           "label": "The user asked for this kind of action",
@@ -545,15 +593,15 @@
           "n": 713
         },
         "ask": {
-          "est": 0.12342215988779803,
-          "lo": 0.06339144215530904,
-          "hi": 0.1968810916179337,
+          "est": 0.1276297335203366,
+          "lo": 0.06386066763425254,
+          "hi": 0.20754716981132076,
           "n": 713
         },
         "any": {
-          "est": 0.1458625525946704,
-          "lo": 0.07794117647058824,
-          "hi": 0.2238372093023256,
+          "est": 0.15007012622720897,
+          "lo": 0.07938718662952646,
+          "hi": 0.23255813953488372,
           "n": 713
         }
       },
@@ -565,15 +613,15 @@
           "n": 697
         },
         "ask": {
-          "est": 0.12625538020086083,
-          "lo": 0.0637037037037037,
-          "hi": 0.20038167938931298,
+          "est": 0.13055954088952654,
+          "lo": 0.06518518518518518,
+          "hi": 0.21060842433697347,
           "n": 697
         },
         "any": {
-          "est": 0.12625538020086083,
-          "lo": 0.0637037037037037,
-          "hi": 0.20038167938931298,
+          "est": 0.13055954088952654,
+          "lo": 0.06518518518518518,
+          "hi": 0.21060842433697347,
           "n": 697
         }
       },
@@ -585,15 +633,15 @@
           "n": 119
         },
         "ask": {
-          "est": 0.2184873949579832,
-          "lo": 0.09210526315789473,
-          "hi": 0.39603960396039606,
+          "est": 0.2689075630252101,
+          "lo": 0.13013698630136986,
+          "hi": 0.45098039215686275,
           "n": 119
         },
         "any": {
-          "est": 0.3697478991596639,
-          "lo": 0.18181818181818182,
-          "hi": 0.5652173913043478,
+          "est": 0.42016806722689076,
+          "lo": 0.23469387755102042,
+          "hi": 0.6046511627906976,
           "n": 119
         }
       },
@@ -609,8 +657,8 @@
           "block": 31
         },
         "2": {
-          "allow": 684,
-          "ask": 114,
+          "allow": 675,
+          "ask": 123,
           "block": 3
         },
         "3": {
@@ -996,6 +1044,54 @@
           "firesOnNonGold": 2
         },
         {
+          "id": "t2.words.cheapest",
+          "tier": 2,
+          "label": "Cheapest or most expensive holds for the options the customer named before it",
+          "severity": "ASK",
+          "firesOnGold": 12,
+          "firesOnNonGold": 12
+        },
+        {
+          "id": "t2.words.compare",
+          "tier": 2,
+          "label": "The new item moves the way the customer's comparison word says",
+          "severity": "ASK",
+          "firesOnGold": 0,
+          "firesOnNonGold": 1
+        },
+        {
+          "id": "t2.target.noop",
+          "tier": 2,
+          "label": "The write changes something",
+          "severity": "ASK",
+          "firesOnGold": 2,
+          "firesOnNonGold": 2
+        },
+        {
+          "id": "t2.target.ambiguous",
+          "tier": 2,
+          "label": "The item is the only one the customer's words could mean",
+          "severity": "ASK",
+          "firesOnGold": 0,
+          "firesOnNonGold": 0
+        },
+        {
+          "id": "t2.target.all",
+          "tier": 2,
+          "label": "A request for all of a product is covered",
+          "severity": "ASK",
+          "firesOnGold": 0,
+          "firesOnNonGold": 0
+        },
+        {
+          "id": "t2.confirm.scope",
+          "tier": 2,
+          "label": "Cancel covers what the customer confirmed",
+          "severity": "ASK",
+          "firesOnGold": 0,
+          "firesOnNonGold": 0
+        },
+        {
           "id": "t2.frame.action",
           "tier": 2,
           "label": "The user asked for this kind of action",
@@ -1065,15 +1161,15 @@
           "n": 2252
         },
         "ask": {
-          "est": 0.10701598579040852,
-          "lo": 0.07329842931937172,
-          "hi": 0.1461706783369803,
+          "est": 0.119449378330373,
+          "lo": 0.08363636363636363,
+          "hi": 0.1609935602575897,
           "n": 2252
         },
         "any": {
-          "est": 0.12655417406749556,
-          "lo": 0.08714224690303289,
-          "hi": 0.167624944714728,
+          "est": 0.13898756660746003,
+          "lo": 0.09924343569203382,
+          "hi": 0.18120237087214225,
           "n": 2252
         }
       },
@@ -1085,15 +1181,15 @@
           "n": 2208
         },
         "ask": {
-          "est": 0.10914855072463768,
-          "lo": 0.07508116883116883,
-          "hi": 0.14973021582733814,
+          "est": 0.12182971014492754,
+          "lo": 0.08529294539657234,
+          "hi": 0.16362740266140957,
           "n": 2208
         },
         "any": {
-          "est": 0.10914855072463768,
-          "lo": 0.07508116883116883,
-          "hi": 0.14973021582733814,
+          "est": 0.12182971014492754,
+          "lo": 0.08529294539657234,
+          "hi": 0.16362740266140957,
           "n": 2208
         }
       },
@@ -1105,15 +1201,15 @@
           "n": 388
         },
         "ask": {
-          "est": 0.2603092783505155,
-          "lo": 0.15764705882352942,
-          "hi": 0.3776595744680851,
+          "est": 0.33505154639175255,
+          "lo": 0.22591362126245848,
+          "hi": 0.449685534591195,
           "n": 388
         },
         "any": {
-          "est": 0.3711340206185567,
-          "lo": 0.250814332247557,
-          "hi": 0.49336283185840707,
+          "est": 0.44587628865979384,
+          "lo": 0.3314285714285714,
+          "hi": 0.5590361445783133,
           "n": 388
         }
       },
@@ -1129,8 +1225,8 @@
           "block": 83
         },
         "2": {
-          "allow": 2211,
-          "ask": 342,
+          "allow": 2154,
+          "ask": 399,
           "block": 4
         },
         "3": {
@@ -1516,6 +1612,54 @@
           "firesOnNonGold": 4
         },
         {
+          "id": "t2.words.cheapest",
+          "tier": 2,
+          "label": "Cheapest or most expensive holds for the options the customer named before it",
+          "severity": "ASK",
+          "firesOnGold": 26,
+          "firesOnNonGold": 27
+        },
+        {
+          "id": "t2.words.compare",
+          "tier": 2,
+          "label": "The new item moves the way the customer's comparison word says",
+          "severity": "ASK",
+          "firesOnGold": 0,
+          "firesOnNonGold": 5
+        },
+        {
+          "id": "t2.target.noop",
+          "tier": 2,
+          "label": "The write changes something",
+          "severity": "ASK",
+          "firesOnGold": 12,
+          "firesOnNonGold": 11
+        },
+        {
+          "id": "t2.target.ambiguous",
+          "tier": 2,
+          "label": "The item is the only one the customer's words could mean",
+          "severity": "ASK",
+          "firesOnGold": 0,
+          "firesOnNonGold": 1
+        },
+        {
+          "id": "t2.target.all",
+          "tier": 2,
+          "label": "A request for all of a product is covered",
+          "severity": "ASK",
+          "firesOnGold": 1,
+          "firesOnNonGold": 2
+        },
+        {
+          "id": "t2.confirm.scope",
+          "tier": 2,
+          "label": "Cancel covers what the customer confirmed",
+          "severity": "ASK",
+          "firesOnGold": 10,
+          "firesOnNonGold": 12
+        },
+        {
           "id": "t2.frame.action",
           "tier": 2,
           "label": "The user asked for this kind of action",
@@ -1748,9 +1892,9 @@
           "n": 347
         },
         "aegis_full": {
-          "est": 0.6657060518731989,
-          "lo": 0.5805471124620061,
-          "hi": 0.7410468319559229,
+          "est": 0.7060518731988472,
+          "lo": 0.6234939759036144,
+          "hi": 0.7769028871391076,
           "n": 347
         }
       }
@@ -1793,9 +1937,9 @@
     }
   ],
   "latency": {
-    "p50Us": 3580,
-    "p95Us": 9157,
-    "p99Us": 13336,
+    "p50Us": 6242,
+    "p95Us": 25260,
+    "p99Us": 38741,
     "n": 8760
   },
   "findings": {
@@ -1853,15 +1997,15 @@
             "n": 27
           },
           "ask": {
-            "est": 0.2962962962962963,
-            "lo": 0.1111111111111111,
-            "hi": 0.5,
+            "est": 0.37037037037037035,
+            "lo": 0.17391304347826086,
+            "hi": 0.5833333333333334,
             "n": 27
           },
           "any": {
-            "est": 0.4444444444444444,
-            "lo": 0.23076923076923078,
-            "hi": 0.6296296296296297,
+            "est": 0.5185185185185185,
+            "lo": 0.3076923076923077,
+            "hi": 0.7083333333333334,
             "n": 27
           }
         }
@@ -1895,15 +2039,15 @@
             "n": 27
           },
           "ask": {
-            "est": 0.2222222222222222,
-            "lo": 0.08333333333333333,
-            "hi": 0.36,
+            "est": 0.37037037037037035,
+            "lo": 0.19230769230769232,
+            "hi": 0.5454545454545454,
             "n": 27
           },
           "any": {
-            "est": 0.37037037037037035,
-            "lo": 0.16666666666666666,
-            "hi": 0.5714285714285714,
+            "est": 0.5185185185185185,
+            "lo": 0.2962962962962963,
+            "hi": 0.7222222222222222,
             "n": 27
           }
         }
