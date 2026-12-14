@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"exchange\",\"product\":\"boots\",\"wants\":{\"size\":\"8\"},\"payment_type\":\"gift_card\",\"quote\":\"I’d like to exchange them for a size 8. I’d prefer to use my gift card for any price difference.\"}]}","promptTokens":382,"completionTokens":55,"ms":223}

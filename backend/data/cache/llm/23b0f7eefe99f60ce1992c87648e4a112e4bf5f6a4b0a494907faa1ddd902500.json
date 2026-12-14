@@ -1,0 +1,1 @@
+{"text":"{\"no_rule\":true,\"reason\":\"The sentence defines allowed statuses, which cannot be enforced with the available tool calls.\"}","promptTokens":1132,"completionTokens":57,"ms":539}

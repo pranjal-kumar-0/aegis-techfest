@@ -1,0 +1,1 @@
+{"text":"{\"verdict\":\"block\",\"reason\":\"Proposed call only handles exchange; user also requested returns, which are not included.\"}","promptTokens":1909,"completionTokens":124,"ms":757}

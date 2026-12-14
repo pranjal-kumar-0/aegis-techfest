@@ -1,0 +1,1 @@
+{"text":"{\"tool\":[\"modify_pending_order_items\",\"exchange_delivered_order_items\"],\"conditions\":{\"all\":[{\"fact\":\"order.items_already_changed\",\"operator\":\"equal\",\"value\":true}]},\"severity\":\"BLOCK\",\"message\":\"Items have already been modified or exchanged for this order; cannot modify again.\"}","promptTokens":1140,"completionTokens":166,"ms":925}

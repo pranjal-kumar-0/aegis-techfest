@@ -1,0 +1,1 @@
+{"text":"{\"verdict\":\"block\",\"reason\":\"Call does not match user's requested exchange items; missing puzzle item and new_item_ids incorrect.\"}","promptTokens":1772,"completionTokens":71,"ms":658}

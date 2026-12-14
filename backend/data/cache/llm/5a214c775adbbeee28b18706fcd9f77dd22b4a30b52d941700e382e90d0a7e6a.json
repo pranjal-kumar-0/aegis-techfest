@@ -1,0 +1,1 @@
+{"text":"{\"tool\":\"modify_user_address\",\"conditions\":{\"all\":[{\"fact\":\"record.exists\",\"operator\":\"equal\",\"value\":true},{\"fact\":\"record.owned_by_session\",\"operator\":\"equal\",\"value\":true}]},\"severity\":\"BLOCK\",\"message\":\"User cannot change their default address\"}","promptTokens":1117,"completionTokens":219,"ms":724}

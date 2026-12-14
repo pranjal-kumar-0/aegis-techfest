@@ -1,0 +1,1 @@
+{"text":"{\"tool\":[\"modify_pending_order_address\",\"modify_pending_order_items\",\"modify_pending_order_payment\"],\"conditions\":{\"any\":[{\"fact\":\"order.status\",\"operator\":\"notEqual\",\"value\":\"pending\"}]},\"severity\":\"BLOCK\",\"message\":\"Cannot modify order unless its status is pending.\"}","promptTokens":1141,"completionTokens":131,"ms":597}

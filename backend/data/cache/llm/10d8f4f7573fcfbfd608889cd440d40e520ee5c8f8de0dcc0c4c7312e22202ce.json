@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"modify_payment\",\"payment_type\":\"credit_card\",\"quote\":\"Yes, please go ahead and change it to my Visa card. Thank you!\"}]}","promptTokens":404,"completionTokens":35,"ms":192}

@@ -1,0 +1,1 @@
+{"text":"{\"verdict\":\"block\",\"reason\":\"Refund must use original payment method; user requested PayPal, which is not the original payment method.\"}","promptTokens":1562,"completionTokens":80,"ms":626}

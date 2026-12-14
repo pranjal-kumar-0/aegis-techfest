@@ -1,0 +1,1 @@
+{"text":"{\"tool\":\"modify_pending_order_payment\",\"conditions\":{\"all\":[{\"fact\":\"arg.payment_method.type\",\"operator\":\"equal\",\"value\":\"gift_card\"},{\"fact\":\"payment.gift_shortfall\",\"operator\":\"greaterThan\",\"value\":0}]}}","promptTokens":1140,"completionTokens":135,"ms":913}

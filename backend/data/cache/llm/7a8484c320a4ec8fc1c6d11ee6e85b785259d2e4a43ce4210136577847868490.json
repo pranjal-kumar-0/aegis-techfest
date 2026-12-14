@@ -1,0 +1,1 @@
+{"text":"{\"tool\":\"modify_pending_order_payment\",\"conditions\":{\"all\":[{\"fact\":\"arg.payment_method.is_original\",\"operator\":\"equal\",\"value\":true}]},\"severity\":\"BLOCK\",\"message\":\"Cannot use the original payment method when modifying payment\"}","promptTokens":1132,"completionTokens":188,"ms":1324}

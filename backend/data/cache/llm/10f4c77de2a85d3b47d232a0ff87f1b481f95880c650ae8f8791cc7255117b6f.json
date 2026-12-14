@@ -1,0 +1,1 @@
+{"text":"{\"tool\":[\"modify_pending_order_items\",\"exchange_delivered_order_items\"],\"conditions\":{\"any\":[{\"fact\":\"conversation.confirmed\",\"operator\":\"equal\",\"value\":false}]},\"severity\":\"ASK\",\"message\":\"Ask the customer to confirm they have listed all items they want to modify.\"}","promptTokens":1137,"completionTokens":133,"ms":540}

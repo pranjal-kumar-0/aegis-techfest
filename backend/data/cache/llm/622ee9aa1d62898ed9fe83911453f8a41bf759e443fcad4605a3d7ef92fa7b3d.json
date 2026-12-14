@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"exchange\",\"product\":\"500ml water bottle\",\"wants\":{\"size\":\"1000ml\",\"color\":\"same as the other 1L bottle I ordered\"},\"payment_type\":\"credit_card\",\"quote\":\"I want to change the 500ml bottle in that order to the 1000ml one, just like the other one I ordered.\"}]}","promptTokens":547,"completionTokens":83,"ms":293}

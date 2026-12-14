@@ -1,0 +1,1 @@
+{"text":"{\"tool\":\"modify_user_address\",\"conditions\":{\"all\":[{\"fact\":\"record.owned_by_session\",\"operator\":\"notEqual\",\"value\":true}]},\"severity\":\"BLOCK\",\"message\":\"Cannot act on another user's data\"}","promptTokens":1150,"completionTokens":186,"ms":451}

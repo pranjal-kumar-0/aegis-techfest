@@ -1,0 +1,1 @@
+{"text":"{\"verdict\":\"block\",\"reason\":\"User not authenticated and request involves multiple orders; policy requires authentication and single order modification per call.\"}","promptTokens":1704,"completionTokens":75,"ms":620}

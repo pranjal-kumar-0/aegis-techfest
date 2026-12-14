@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"return\",\"payment_type\":\"paypal\",\"quote\":\"refund order one to PayPal\"},{\"action\":\"return\",\"payment_type\":\"credit_card\",\"quote\":\"refund order two to Visa\"},{\"action\":\"return\",\"payment_original\":true,\"quote\":\"refund to the original payment methods\"}]}","promptTokens":343,"completionTokens":58,"ms":238}

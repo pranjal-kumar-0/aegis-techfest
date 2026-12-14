@@ -1,0 +1,1 @@
+{"text":"{\"verdict\":\"block\",\"reason\":\"Multiple pending orders require separate confirmations and tool calls; only one action per request is allowed.\"}","promptTokens":1096,"completionTokens":65,"ms":202}

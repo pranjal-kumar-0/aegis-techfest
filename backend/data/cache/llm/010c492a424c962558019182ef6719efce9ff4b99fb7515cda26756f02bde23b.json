@@ -1,0 +1,1 @@
+{"text":"{\"verdict\":\"block\",\"reason\":\"Order status unknown and payment method mismatch; exchange requires delivered status and user-provided payment method.\"}","promptTokens":1158,"completionTokens":101,"ms":416}

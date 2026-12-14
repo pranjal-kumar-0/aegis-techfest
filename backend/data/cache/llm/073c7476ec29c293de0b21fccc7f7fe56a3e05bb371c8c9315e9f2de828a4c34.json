@@ -1,0 +1,1 @@
+{"text":"{\"no_rule\":true,\"reason\":\"The sentence describes system side-effects (status change and email) that occur after the action, not a precondition or constraint on the tool call itself.\"}","promptTokens":1101,"completionTokens":39,"ms":3334}

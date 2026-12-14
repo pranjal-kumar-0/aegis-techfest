@@ -1,0 +1,1 @@
+{"text":"{\"tool\":[\"exchange_delivered_order_items\",\"modify_pending_order_items\"],\"conditions\":{\"any\":[{\"fact\":\"order.items_already_changed\",\"operator\":\"equal\",\"value\":true}]},\"severity\":\"BLOCK\",\"message\":\"Only one exchange or modify items action is allowed per order.\"}","promptTokens":1130,"completionTokens":174,"ms":800}

@@ -1,0 +1,1 @@
+{"text":"{\"no_rule\":true,\"reason\":\"Sentence defines attributes, not enforceable via tool calls\"}","promptTokens":1122,"completionTokens":63,"ms":400}

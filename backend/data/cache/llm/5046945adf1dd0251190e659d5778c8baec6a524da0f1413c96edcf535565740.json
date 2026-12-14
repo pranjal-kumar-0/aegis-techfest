@@ -1,0 +1,1 @@
+{"text":"{\"tool\":\"exchange_delivered_order_items\",\"conditions\":{\"all\":[{\"fact\":\"items.product_changes\",\"operator\":\"equal\",\"value\":true}]},\"severity\":\"BLOCK\",\"message\":\"Exchanging items for a different product type is not allowed.\"}","promptTokens":1090,"completionTokens":54,"ms":306}
