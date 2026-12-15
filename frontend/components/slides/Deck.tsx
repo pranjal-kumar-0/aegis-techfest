@@ -2,7 +2,7 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type MouseEvent } from "react";
 import { DeckContext, type SkipFn } from "./DeckContext";
 import { buildSlides } from "./slideList";
-import { useRealFailures, useRealFailuresClean } from "@/hooks/useRealFailures";
+import { useAdjudicated, useRealFailures, useRealFailuresClean } from "@/hooks/useRealFailures";
 import { usePolicyClauses } from "@/hooks/usePolicy";
 import { useResults } from "@/hooks/useResults";
 import s from "./slides.module.css";
@@ -20,7 +20,9 @@ export function Deck() {
   const real = useRealFailures();
   const clean = useRealFailuresClean();
   const policy = usePolicyClauses(0);
-  const slides = useMemo(() => buildSlides(results, real, clean, policy), [results, real, clean, policy]);
+  const adj = useAdjudicated();
+  const slides = useMemo(() => buildSlides({ results, real, clean, policy, adj }), [results, real, clean, policy, adj]);
+  const [notes, setNotes] = useState(false);
   const total = slides.length;
 
   const [want, setWant] = useState<number | null>(null);
@@ -36,6 +38,7 @@ export function Deck() {
 
   useEffect(() => {
     setWant(readUrl());
+    setNotes(new URLSearchParams(window.location.search).get("notes") === "1");
     const onPop = () => setWant(readUrl());
     window.addEventListener("popstate", onPop);
     const html = document.documentElement;
@@ -92,6 +95,10 @@ export function Deck() {
           if (document.fullscreenElement) void document.exitFullscreen();
           else void deckRef.current?.requestFullscreen?.();
           break;
+        case "n":
+        case "N":
+          setNotes((v) => !v);
+          break;
         case "Escape":
           if (document.fullscreenElement) void document.exitFullscreen();
           break;
@@ -126,6 +133,12 @@ export function Deck() {
             <button type="button" aria-label="Next slide" onClick={() => step(1)}>&gt;</button>
           </span>
         </div>
+        {notes && slide ? (
+          <aside className={s.notes} aria-label="Speaker notes">
+            <span className={s.notesHead}>Notes · slide {cur} of {total} · N hides</span>
+            <p>{slide.notes}</p>
+          </aside>
+        ) : null}
         <div className={s.track}>
           <div className={s.progress} style={{ width: `${(cur / total) * 100}%` }} />
         </div>

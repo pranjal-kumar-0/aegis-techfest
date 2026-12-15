@@ -195,3 +195,28 @@
     transition: width 200ms ease;
   }
 }
+
+/* Speaker notes, toggled with N. Sits over the bottom of the deck, outside the scaled stage. */
+.notes {
+  position: fixed;
+  left: 24px;
+  right: 24px;
+  bottom: 24px;
+  z-index: 20;
+  max-height: 38vh;
+  overflow: auto;
+  padding: 18px 24px;
+  background: rgba(11, 13, 18, 0.92);
+  color: #f2f4f8;
+  border-radius: 14px;
+  font: 400 18px/1.55 var(--font-ui);
+}
+.notes p {
+  margin: 6px 0 0;
+}
+.notesHead {
+  font: 500 12px/1 var(--font-mono);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #8ea2ff;
+}
