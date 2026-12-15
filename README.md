@@ -38,6 +38,18 @@ npm run eval              # every number on the site, about 10 seconds
 npm test && npm run typecheck && npm run check-text
 ```
 
+No API key is needed for any of this. Model answers used in the evaluation are cached in `backend/data/cache/llm`, so every number replays offline.
+
+Round 3 (hand-checked failures and the model-reader test), also offline:
+
+```
+npm run eval:real -w backend && npm run eval:clean -w backend
+npm run eval:adjudicated -w backend          # scores Aegis on the labels in backend/data/labels/adjudication
+AEGIS_OFFLINE=1 AEGIS_FRAME_MODEL=claude-haiku-5-5 npx tsx backend/scripts/adjudicate-llm.ts   # word patterns vs Claude Haiku reader
+```
+
+Only fetching new model answers needs a key, set in `backend/.env`: `ANTHROPIC_API_KEY` for Claude models (`AEGIS_FRAME_MODEL=claude-haiku-5-5 npx tsx backend/scripts/fetch-frames.ts`) or `GROQ_API_KEY` for the Qwen reader (`REAL_FETCH=1 npm run eval:real -w backend`). To rebuild the review case files: `npm run adjudicate:export -w backend`. It rewrites `cases/`, `manifest.json` and `key.json` and keeps the labels; the labels only stay valid if the benchmark data has not changed.
+
 ## Claim
 
 **Round 3 headline.** The benchmark calls 307 runs a wrong write. We read every one, blind to Aegis: 176 are real agent mistakes, 105 are the simulated customer breaking its own script, 26 are fine. Aegis stops 56.8% (95% interval 44 to 69) of the real mistakes before they run, 48.4% (25 to 73) on the 40 held-out tasks. The cost is an unneeded question on about 10% of passing runs; another 6% are blocked by policy rules where the benchmark's own expected action breaks the written policy. Labels are by Claude models to a written guide, not by people; a second pass agreed with kappa 0.79. Details in docs/evaluation.md, "Hand adjudicated real failures". The numbers below are the earlier view against the benchmark's raw labels.

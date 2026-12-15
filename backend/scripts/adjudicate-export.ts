@@ -82,7 +82,8 @@ function header(r: RunInput): string {
 }
 
 const runs = realRuns();
-fs.rmSync(OUT, { recursive: true, force: true });
+// Replace the case files only. labels/, batches/ and recon/ hold review work and are never deleted here.
+fs.rmSync(path.join(OUT, "cases"), { recursive: true, force: true });
 fs.mkdirSync(path.join(OUT, "cases"), { recursive: true });
 
 type ManifestCase = { case: string; kind: "W" | "P"; simId: string; taskId: string; split: string; targets: { tag: string; msg: number; name: string; args: Record<string, unknown> }[] };
