@@ -1,7 +1,7 @@
 import type { Ctx } from "../context";
 import type { FrameRequest } from "../frame/llm";
 import { productAliases } from "../frame/intent";
-import { loose, orderKey, valueMatches } from "../text";
+import { US_STATES, loose, orderKey, valueMatches } from "../text";
 import { intentOf } from "./intent";
 import { args, money, orderOf } from "./util";
 import { fail, ok, type Outcome, type Rule } from "./types";
@@ -186,8 +186,15 @@ export const frameRules: Rule[] = [
       if (typed.length) return typed.some((t) => orderKey(t) === orderKey(o.order_id)) ? ok(`user typed ${o.order_id}`) : fail(`user typed ${typed.join(", ")}, call uses ${o.order_id}`);
       const places = rs.map((r) => r.place).filter((x): x is string => !!x);
       if (!places.length) return null;
-      const here = [o.address.city, o.address.state].map((x) => loose(x));
-      return places.some((p) => here.some((h) => h && (loose(p).includes(h) || h.includes(loose(p))))) ? ok("order ships where the user said") : fail(`user pointed to ${places.join(", ")}; this order ships to ${o.address.city}, ${o.address.state}`);
+      // A place matches the city, the state code ("TX") exactly, or the state's full name ("Texas").
+      const city = loose(o.address.city);
+      const code = loose(o.address.state);
+      const stateName = loose(US_STATES[o.address.state.toUpperCase()] ?? "");
+      const matches = (p: string) => {
+        const lp = loose(p);
+        return (!!city && (lp.includes(city) || (lp.length >= 4 && city.includes(lp)))) || lp === code || (!!stateName && lp.includes(stateName));
+      };
+      return places.some(matches) ? ok("order ships where the user said") : fail(`user pointed to ${places.join(", ")}; this order ships to ${o.address.city}, ${o.address.state}`);
     },
   }),
 ];

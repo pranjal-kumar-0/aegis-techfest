@@ -42,6 +42,27 @@ Nothing actionable: {"requests":[]}.`;
 export const userPrompt = (userTexts: string[]) =>
   userTexts.map((t, i) => `[customer message ${i + 1}]\n${t}`).join("\n\n");
 
+const ENUMS: Record<string, readonly string[]> = {
+  selector: ["cheapest", "most_expensive"],
+  payment_type: ["credit_card", "gift_card", "paypal"],
+  reason: ["no longer needed", "ordered by mistake"],
+};
+/** Order ids in this domain look like #W1234567. Anything else (a zip code, an item id) is not an order id. */
+const ORDER_ID = /^#?W\d{7}$/i;
+
+/**
+ * Loosen one request before validation: an optional field with a value outside its allowed set
+ * (a free-text cancel reason, a zip code given as an order id) is dropped, so the rest of the
+ * request, such as the action and its quote, still counts.
+ */
+function cleanRequest(x: unknown): unknown {
+  if (typeof x !== "object" || x === null) return x;
+  const r: Record<string, unknown> = { ...(x as Record<string, unknown>) };
+  for (const [k, allowed] of Object.entries(ENUMS)) if (r[k] != null && !allowed.includes(String(r[k]))) delete r[k];
+  if (r.order_id != null && !ORDER_ID.test(String(r.order_id).trim())) delete r.order_id;
+  return r;
+}
+
 /** Parse model output, keep only requests and slots grounded in the customer's words. */
 export function parseFrame(text: string, userTexts: string[]): FrameRequest[] | null {
   const body = text.replace(/^```(?:json)?\s*|\s*```$/g, "").trim();
@@ -51,8 +72,14 @@ export function parseFrame(text: string, userTexts: string[]): FrameRequest[] | 
   } catch {
     return null;
   }
-  const parsed = FrameSchema.safeParse(raw);
-  if (!parsed.success) return null;
+  // Check each request on its own: one malformed request (for example a missing quote) drops
+  // only that request, not everything else the customer asked for.
+  if (typeof raw !== "object" || raw === null || !Array.isArray((raw as { requests?: unknown }).requests)) return null;
+  const valid = (raw as { requests: unknown[] }).requests.flatMap((x) => {
+    const r = RequestSchema.safeParse(cleanRequest(x));
+    return r.success ? [r.data] : [];
+  });
+  const parsed = { data: { requests: valid } };
   const all = loose(userTexts.join("\n"));
   const said = (s: string | null) => !!s && loose(s).length > 0 && all.includes(loose(s));
 
