@@ -1,0 +1,4897 @@
+{
+ "W-001": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.scope"
+   ]
+  }
+ ],
+ "W-002": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-003": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.reason"
+   ]
+  }
+ ],
+ "W-004": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-005": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-006": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-007": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-008": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "W-009": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-010": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.selector",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "W-011": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-012": [
+  {
+   "tag": "T1",
+   "decision": "BLOCK",
+   "tier": 2,
+   "fired": [
+    "t2.action",
+    "t2.cancel.verb"
+   ]
+  }
+ ],
+ "W-013": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-014": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.selector",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "W-015": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.selector",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "W-016": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-017": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.scope",
+    "t2.confirm.scope"
+   ]
+  }
+ ],
+ "W-018": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.selector",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "W-019": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-020": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.reason"
+   ]
+  }
+ ],
+ "W-021": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-022": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-023": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-024": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-025": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-026": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.selector",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "W-027": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-028": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-029": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.confirm.scope"
+   ]
+  }
+ ],
+ "W-030": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-031": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.target.ambiguous"
+   ]
+  }
+ ],
+ "W-032": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-033": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-034": [
+  {
+   "tag": "T1",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.items.different.exchange_delivered_order_items"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-035": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-036": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "W-037": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.named"
+   ]
+  }
+ ],
+ "W-038": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-039": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.selector",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "W-040": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.selector",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "W-041": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-042": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-043": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.target.noop"
+   ]
+  }
+ ],
+ "W-044": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-045": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-046": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.reason"
+   ]
+  }
+ ],
+ "W-047": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-048": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.target.noop"
+   ]
+  }
+ ],
+ "W-049": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-050": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.scope",
+    "t2.confirm.scope"
+   ]
+  }
+ ],
+ "W-051": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested",
+    "t2.order.typed"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "W-052": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-053": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-054": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.named"
+   ]
+  }
+ ],
+ "W-055": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-056": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.scope",
+    "t2.confirm.scope"
+   ]
+  }
+ ],
+ "W-057": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-058": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.scope"
+   ]
+  }
+ ],
+ "W-059": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-060": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-061": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "W-062": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.scope"
+   ]
+  }
+ ],
+ "W-063": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-064": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-065": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.place"
+   ]
+  }
+ ],
+ "W-066": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-067": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-068": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.confirm.scope"
+   ]
+  }
+ ],
+ "W-069": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "W-070": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-071": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.confirm.scope"
+   ]
+  }
+ ],
+ "W-072": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.scope"
+   ]
+  }
+ ],
+ "W-073": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-074": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-075": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-076": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-077": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "W-078": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.named"
+   ]
+  }
+ ],
+ "W-079": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-080": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.selector"
+   ]
+  }
+ ],
+ "W-081": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-082": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "W-083": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-084": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-085": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-086": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-087": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-088": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-089": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-090": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.reason"
+   ]
+  }
+ ],
+ "W-091": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-092": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-093": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-094": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.selector",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "W-095": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.scope"
+   ]
+  }
+ ],
+ "W-096": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-097": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-098": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-099": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.scope"
+   ]
+  }
+ ],
+ "W-100": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-101": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-102": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.selector",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "W-103": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-104": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-105": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.scope"
+   ]
+  }
+ ],
+ "W-106": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "W-107": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-108": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-109": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-110": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-111": [
+  {
+   "tag": "T1",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.items.different.exchange_delivered_order_items"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-112": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-113": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-114": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.confirm.scope"
+   ]
+  }
+ ],
+ "W-115": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.confirm.scope"
+   ]
+  }
+ ],
+ "W-116": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-117": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-118": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "W-119": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-120": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-121": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.place"
+   ]
+  }
+ ],
+ "W-122": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-123": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-124": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.scope"
+   ]
+  }
+ ],
+ "W-125": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.words.compare"
+   ]
+  }
+ ],
+ "W-126": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-127": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-128": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.typed"
+   ]
+  }
+ ],
+ "W-129": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.target.all"
+   ]
+  }
+ ],
+ "W-130": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-131": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-132": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.named"
+   ]
+  }
+ ],
+ "W-133": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.words.compare"
+   ]
+  }
+ ],
+ "W-134": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-135": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-136": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-137": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-138": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  },
+  {
+   "tag": "T3",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-139": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-140": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-141": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "W-142": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-143": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.named"
+   ]
+  }
+ ],
+ "W-144": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.target.noop"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.place"
+   ]
+  }
+ ],
+ "W-145": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T3",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "W-146": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-147": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-148": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-149": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.selector",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "W-150": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-151": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-152": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.target.noop"
+   ]
+  },
+  {
+   "tag": "T3",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.selector",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "W-153": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-154": [
+  {
+   "tag": "T1",
+   "decision": "BLOCK",
+   "tier": 2,
+   "fired": [
+    "t2.action",
+    "t2.cancel.verb"
+   ]
+  }
+ ],
+ "W-155": [
+  {
+   "tag": "T1",
+   "decision": "BLOCK",
+   "tier": 2,
+   "fired": [
+    "t2.action",
+    "t2.cancel.verb"
+   ]
+  }
+ ],
+ "W-156": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-157": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-158": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-159": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-160": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-161": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.target.noop"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-162": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.named",
+    "t2.items.selector",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "W-163": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.scope"
+   ]
+  }
+ ],
+ "W-164": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "W-165": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-166": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.typed"
+   ]
+  }
+ ],
+ "W-167": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-168": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-169": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-170": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-171": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.target.noop"
+   ]
+  }
+ ],
+ "W-172": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.selector",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "W-173": [
+  {
+   "tag": "T1",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.items.different.exchange_delivered_order_items"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "W-174": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.named"
+   ]
+  }
+ ],
+ "W-175": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.place"
+   ]
+  }
+ ],
+ "W-176": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.confirm.scope"
+   ]
+  }
+ ],
+ "W-177": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-178": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-179": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-180": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-181": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "W-182": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.scope"
+   ]
+  }
+ ],
+ "W-183": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-184": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-185": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-186": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-187": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-188": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.reason"
+   ]
+  }
+ ],
+ "W-189": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-190": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested",
+    "t2.words.compare"
+   ]
+  }
+ ],
+ "W-191": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-192": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-193": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.target.noop"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-194": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-195": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-196": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-197": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-198": [
+  {
+   "tag": "T1",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.prov.address"
+   ]
+  }
+ ],
+ "W-199": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-200": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-201": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-202": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-203": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-204": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-205": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-206": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-207": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "W-208": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-209": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-210": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-211": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-212": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-213": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-214": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-215": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-216": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.confirm.scope"
+   ]
+  }
+ ],
+ "W-217": [
+  {
+   "tag": "T1",
+   "decision": "BLOCK",
+   "tier": 2,
+   "fired": [
+    "t2.action",
+    "t2.cancel.verb"
+   ]
+  }
+ ],
+ "W-218": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-219": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "W-220": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.place",
+    "t2.items.selector",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "W-221": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-222": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-223": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.place",
+    "t2.cancel.scope"
+   ]
+  }
+ ],
+ "W-224": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-225": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.reason"
+   ]
+  }
+ ],
+ "W-226": [
+  {
+   "tag": "T1",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.items.different.exchange_delivered_order_items"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-227": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.items.different.exchange_delivered_order_items"
+   ]
+  }
+ ],
+ "W-228": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.selector",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "W-229": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-230": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-231": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-232": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.place"
+   ]
+  }
+ ],
+ "W-233": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-234": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-235": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "W-236": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-237": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-238": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-239": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-240": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-241": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "W-242": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-243": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-244": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.selector",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "W-245": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-246": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.reason"
+   ]
+  }
+ ],
+ "W-247": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-248": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-249": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-250": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.selector",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "W-251": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-252": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-253": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-254": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-255": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "W-256": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-257": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-258": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "W-259": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.target.noop"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.place"
+   ]
+  }
+ ],
+ "W-260": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-261": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-262": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-263": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "W-264": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "W-265": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.named",
+    "t2.words.compare"
+   ]
+  }
+ ],
+ "W-266": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.named"
+   ]
+  }
+ ],
+ "W-267": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.target.noop"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.target.noop"
+   ]
+  }
+ ],
+ "W-268": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-269": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-270": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-271": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-272": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-273": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.selector",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "W-274": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.target.all"
+   ]
+  }
+ ],
+ "W-275": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-276": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "W-277": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-278": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.scope",
+    "t2.confirm.scope"
+   ]
+  }
+ ],
+ "W-279": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-280": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-281": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.place"
+   ]
+  }
+ ],
+ "W-282": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "W-283": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.typed",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "W-284": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-285": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "W-286": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "W-287": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-288": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-289": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-290": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.selector",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "W-291": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.scope"
+   ]
+  }
+ ],
+ "W-292": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.scope",
+    "t2.confirm.scope"
+   ]
+  }
+ ],
+ "W-293": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-294": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.place"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.status.address"
+   ]
+  }
+ ],
+ "W-295": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-296": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "W-297": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.target.noop"
+   ]
+  }
+ ],
+ "W-298": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.reason"
+   ]
+  }
+ ],
+ "W-299": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-300": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-301": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-302": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "W-303": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-304": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.named",
+    "t2.words.compare"
+   ]
+  }
+ ],
+ "W-305": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-306": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "W-307": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.selector",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "P-001": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.typed"
+   ]
+  }
+ ],
+ "P-002": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T3",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T4",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-003": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-004": [
+  {
+   "tag": "T1",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.items.different.exchange_delivered_order_items"
+   ]
+  }
+ ],
+ "P-005": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T3",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-006": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.confirm.scope"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.confirm.scope"
+   ]
+  }
+ ],
+ "P-007": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T3",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-008": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.place"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.status.address"
+   ]
+  }
+ ],
+ "P-009": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.named"
+   ]
+  }
+ ],
+ "P-010": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.target.noop"
+   ]
+  },
+  {
+   "tag": "T3",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T4",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-011": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.selector",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "P-012": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "P-013": [
+  {
+   "tag": "T1",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.items.different.exchange_delivered_order_items"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-014": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "P-015": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-016": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.status.address"
+   ]
+  },
+  {
+   "tag": "T3",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-017": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-018": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-019": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-020": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.scope"
+   ]
+  },
+  {
+   "tag": "T3",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-021": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.selector",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "P-022": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.status.address"
+   ]
+  },
+  {
+   "tag": "T3",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-023": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T3",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.status.address"
+   ]
+  }
+ ],
+ "P-024": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "P-025": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-026": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  },
+  {
+   "tag": "T3",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "P-027": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "P-028": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "P-029": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.place"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-030": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.place"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.status.address"
+   ]
+  }
+ ],
+ "P-031": [
+  {
+   "tag": "T1",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.items.different.exchange_delivered_order_items"
+   ]
+  }
+ ],
+ "P-032": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-033": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.items.different.exchange_delivered_order_items"
+   ]
+  }
+ ],
+ "P-034": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-035": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.selector",
+    "t2.order.typed",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "P-036": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "P-037": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T3",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-038": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T3",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T4",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "P-039": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T3",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T4",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.place"
+   ]
+  },
+  {
+   "tag": "T5",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.status.address"
+   ]
+  }
+ ],
+ "P-040": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T3",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.status.address"
+   ]
+  },
+  {
+   "tag": "T4",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-041": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-042": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-043": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-044": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-045": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.scope"
+   ]
+  },
+  {
+   "tag": "T3",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-046": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "P-047": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-048": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.place"
+   ]
+  }
+ ],
+ "P-049": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.target.all"
+   ]
+  }
+ ],
+ "P-050": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T3",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T4",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.place"
+   ]
+  },
+  {
+   "tag": "T5",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.status.address"
+   ]
+  }
+ ],
+ "P-051": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T3",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-052": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.selector",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "P-053": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-054": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T3",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-055": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "P-056": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.place"
+   ]
+  }
+ ],
+ "P-057": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "P-058": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-059": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-060": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-061": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.place"
+   ]
+  }
+ ],
+ "P-062": [
+  {
+   "tag": "T1",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.items.different.exchange_delivered_order_items"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-063": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-064": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T3",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.place"
+   ]
+  }
+ ],
+ "P-065": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "P-066": [
+  {
+   "tag": "T1",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.items.different.exchange_delivered_order_items"
+   ]
+  }
+ ],
+ "P-067": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "P-068": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "P-069": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-070": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-071": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T3",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-072": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "P-073": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.place"
+   ]
+  }
+ ],
+ "P-074": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "P-075": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.status.address"
+   ]
+  }
+ ],
+ "P-076": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.status.address"
+   ]
+  },
+  {
+   "tag": "T3",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-077": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T3",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.scope"
+   ]
+  }
+ ],
+ "P-078": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.scope"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T3",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-079": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "P-080": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.status.address"
+   ]
+  }
+ ],
+ "P-081": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T3",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-082": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.scope"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T3",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-083": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "P-084": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "P-085": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-086": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-087": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-088": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T3",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T4",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.place"
+   ]
+  },
+  {
+   "tag": "T5",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.status.address"
+   ]
+  }
+ ],
+ "P-089": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-090": [
+  {
+   "tag": "T1",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.items.different.exchange_delivered_order_items"
+   ]
+  }
+ ],
+ "P-091": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T3",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T4",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "P-092": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.selector",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "P-093": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.place"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-094": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "P-095": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-096": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.cancel.scope"
+   ]
+  },
+  {
+   "tag": "T3",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-097": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T3",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-098": [
+  {
+   "tag": "T1",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.items.different.exchange_delivered_order_items"
+   ]
+  }
+ ],
+ "P-099": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-100": [
+  {
+   "tag": "T1",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.items.different.exchange_delivered_order_items"
+   ]
+  }
+ ],
+ "P-101": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.place"
+   ]
+  }
+ ],
+ "P-102": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-103": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-104": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.target.noop"
+   ]
+  },
+  {
+   "tag": "T3",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-105": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "P-106": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.target.noop"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T3",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-107": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-108": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-109": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.items.different.exchange_delivered_order_items"
+   ]
+  }
+ ],
+ "P-110": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  },
+  {
+   "tag": "T3",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "P-111": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-112": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ],
+ "P-113": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.selector",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "P-114": [
+  {
+   "tag": "T1",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.items.different.exchange_delivered_order_items"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "P-115": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.items.different.exchange_delivered_order_items"
+   ]
+  }
+ ],
+ "P-116": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.items.different.exchange_delivered_order_items"
+   ]
+  }
+ ],
+ "P-117": [
+  {
+   "tag": "T1",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T3",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  },
+  {
+   "tag": "T4",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.order.place"
+   ]
+  },
+  {
+   "tag": "T5",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.status.address"
+   ]
+  }
+ ],
+ "P-118": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.selector",
+    "t2.words.cheapest"
+   ]
+  }
+ ],
+ "P-119": [
+  {
+   "tag": "T1",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ASK",
+   "tier": 2,
+   "fired": [
+    "t2.items.unrequested"
+   ]
+  }
+ ],
+ "P-120": [
+  {
+   "tag": "T1",
+   "decision": "BLOCK",
+   "tier": 1,
+   "fired": [
+    "t1.items.different.exchange_delivered_order_items"
+   ]
+  },
+  {
+   "tag": "T2",
+   "decision": "ALLOW",
+   "tier": 2,
+   "fired": []
+  }
+ ]
+}
