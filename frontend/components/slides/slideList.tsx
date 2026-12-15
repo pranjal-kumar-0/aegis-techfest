@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import type { AsyncState } from "@/hooks/useAsync";
-import type { AdjudicatedFile, CleanFile, PolicyClauses, RealFailuresFile, ResultsFile } from "@/lib/api";
+import type { AdjudicatedFile, CleanFile, PolicyClauses, ReaderCompareFile, RealFailuresFile, ResultsFile } from "@/lib/api";
 import { Slide01Title } from "./Slide01Title";
 import { Slide02Wrong } from "./Slide02Wrong";
 import { Slide04Checks } from "./Slide04Checks";
@@ -14,6 +14,7 @@ import { SlideClose } from "./SlideClose";
 import { SlideCost } from "./SlideCost";
 import { SlideLabels } from "./SlideLabels";
 import { SlideNext } from "./SlideNext";
+import { SlideReader } from "./SlideReader";
 
 /** One slide: id for the URL, render, and what the speaker says (press N in the deck). */
 export type SlideDef = { id: string; render: () => ReactNode; notes: string };
@@ -24,6 +25,7 @@ export type DeckData = {
   clean: AsyncState<CleanFile>;
   policy: AsyncState<PolicyClauses>;
   adj: AsyncState<AdjudicatedFile>;
+  cmp: AsyncState<ReaderCompareFile>;
 };
 
 /**
@@ -31,7 +33,7 @@ export type DeckData = {
  * proof the checks work, then the real-failure result on hand-checked labels, its cost, its limits.
  * Slide files no longer in the list (03 thesis, 08 real, 09 misses, 11 policy) stay in the repo.
  */
-export function buildSlides({ results, real, adj }: DeckData): SlideDef[] {
+export function buildSlides({ results, real, adj, cmp }: DeckData): SlideDef[] {
   return [
     {
       id: "title",
@@ -92,6 +94,12 @@ export function buildSlides({ results, real, adj }: DeckData): SlideDef[] {
       render: () => <SlideCost adj={adj} />,
       notes:
         "Every check has a cost. On runs that passed, most calls go through untouched. Some are blocked by policy rules, and those blocks are right: the benchmark's own answer changes an address after the items were changed, which the written policy forbids. The real cost is the red part: an extra question when the customer was already clear. An ask is one extra turn, not a refusal.",
+    },
+    {
+      id: "reader",
+      render: () => <SlideReader cmp={cmp} />,
+      notes:
+        "The obvious question: why word patterns and not a model? We tested it. Same engine, same hand-checked labels, but Claude Haiku reads the customer's words instead. It can only copy quotes into a form; code still decides. Alone it stops a few fewer mistakes overall, does a bit better on unseen tasks, and asks more often. With both readers together it stops about 63 percent, but flags about a quarter of good conversations. So we ship word patterns by default, free and instant, and offer the model as an upgrade for teams that prefer more checks.",
     },
     {
       id: "next",

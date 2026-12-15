@@ -8,7 +8,7 @@ export function loadResults(): ResultsFile | null {
   return fs.existsSync(p) ? (JSON.parse(fs.readFileSync(p, "utf8")) as ResultsFile) : null;
 }
 
-export function loadRealFailures(file: "real-failures.json" | "real-failures-sample.json" | "real-failures-clean.json" | "adjudicated.json"): unknown | null {
+export function loadRealFailures(file: "real-failures.json" | "real-failures-sample.json" | "real-failures-clean.json" | "adjudicated.json" | "reader-compare.json"): unknown | null {
   const p = path.join(dataDir(), "results", file);
   return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, "utf8")) : null;
 }

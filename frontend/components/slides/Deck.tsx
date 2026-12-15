@@ -2,7 +2,7 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type MouseEvent } from "react";
 import { DeckContext, type SkipFn } from "./DeckContext";
 import { buildSlides } from "./slideList";
-import { useAdjudicated, useRealFailures, useRealFailuresClean } from "@/hooks/useRealFailures";
+import { useAdjudicated, useReaderCompare, useRealFailures, useRealFailuresClean } from "@/hooks/useRealFailures";
 import { usePolicyClauses } from "@/hooks/usePolicy";
 import { useResults } from "@/hooks/useResults";
 import s from "./slides.module.css";
@@ -21,7 +21,8 @@ export function Deck() {
   const clean = useRealFailuresClean();
   const policy = usePolicyClauses(0);
   const adj = useAdjudicated();
-  const slides = useMemo(() => buildSlides({ results, real, clean, policy, adj }), [results, real, clean, policy, adj]);
+  const cmp = useReaderCompare();
+  const slides = useMemo(() => buildSlides({ results, real, clean, policy, adj, cmp }), [results, real, clean, policy, adj, cmp]);
   const [notes, setNotes] = useState(false);
   const total = slides.length;
 

@@ -107,6 +107,20 @@ Real mistakes Aegis let through, by reviewer pattern: wrong order 23 of 33, wron
 
 Nothing in the engine changed in round 3. Only the yardstick did.
 
+## Word patterns versus a model reader (round 3)
+
+Tier 2 reads the customer's words with word patterns. To test a model instead, Claude Haiku 5.5 (`claude-haiku-5-5`, thinking off) read the customer messages before every executed write (1,999 distinct prefixes, cached in `backend/data/cache/llm`) and filled the same form the Qwen reader uses: action, product, order, place, wanted options, cheapest or most expensive, payment, reason, each with the customer's exact quote. Code drops any quote not in the chat and still makes every decision. `AEGIS_FRAME_MODEL=claude-haiku-5-5 npx tsx scripts/fetch-frames.ts` fills the cache; `AEGIS_OFFLINE=1 AEGIS_FRAME_MODEL=claude-haiku-5-5 npx tsx scripts/adjudicate-llm.ts` writes `backend/data/results/reader-compare.json`.
+
+| Reader | Real mistakes stopped (176) | Held-out tasks (64) | Passing runs flagged (1,324) |
+| --- | --- | --- | --- |
+| Word patterns (default) | 56.8% (44 to 69) | 48.4% (25 to 73) | 17.7% (12 to 23) |
+| Claude Haiku reader | 50.0% (39 to 60) | 54.7% (35 to 75) | 22.4% (17 to 28) |
+| Either one flags | 62.5% (52 to 73) | 59.4% (42 to 79) | 25.5% (20 to 31) |
+
+Three parsing fixes were made after a first run, found by reading flags on passing runs: an out-of-range optional field (for example a free-text cancel reason) now drops only that field, not the whole request; an order id must look like `#W` plus seven digits (the model had put a zip code there); and a named state ("Texas") now matches the state code ("TX"). These are format fixes, but they were found on the same runs that are scored, so the model rows are slightly optimistic. Before the fixes the model reader stopped 52.3% and flagged 28.5% of passing runs. Writes the model could not parse (2 prefixes) fall back to word patterns. The labels were also made by Claude models, which a reader could see as a bias in favour of the Claude reader; it scored lower anyway.
+
+Reading: the model reader alone does not beat word patterns overall and asks more often. Used together, they stop more mistakes at the cost of more confirmation questions. Word patterns stay the default.
+
 ## Limits
 
 - The evaluation is offline, with simulated customers. It makes no claim about task success.

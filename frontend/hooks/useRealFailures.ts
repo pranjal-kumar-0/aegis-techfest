@@ -1,5 +1,5 @@
 "use client";
-import { api, type AdjudicatedFile, type CleanFile, type RealFailuresFile } from "@/lib/api";
+import { api, type AdjudicatedFile, type ReaderCompareFile, type CleanFile, type RealFailuresFile } from "@/lib/api";
 import { useAsync } from "./useAsync";
 
 export function useRealFailures() {
@@ -12,4 +12,8 @@ export function useRealFailuresClean() {
 
 export function useAdjudicated() {
   return useAsync<AdjudicatedFile>(() => api.adjudicated(), "adjudicated");
+}
+
+export function useReaderCompare() {
+  return useAsync<ReaderCompareFile>(() => api.readerCompare(), "reader-compare");
 }

@@ -109,6 +109,11 @@ api.get("/real-failures/adjudicated", (c) => {
   const r = loadRealFailures("adjudicated.json");
   return r ? c.json(r) : c.json({ error: "adjudicated.json not found, run npm run eval:adjudicated" }, 404);
 });
+/** Word patterns versus the model reader on the adjudicated labels. Written by scripts/adjudicate-llm.ts. */
+api.get("/real-failures/reader-compare", (c) => {
+  const r = loadRealFailures("reader-compare.json");
+  return r ? c.json(r) : c.json({ error: "reader-compare.json not found, run npx tsx scripts/adjudicate-llm.ts" }, 404);
+});
 api.get("/real-failures/sample", (c) => {
   const r = loadRealFailures("real-failures-sample.json");
   return r ? c.json(r) : c.json({ error: "real-failures-sample.json not found, run npm run eval:real" }, 404);

@@ -7,7 +7,7 @@ import type { Verdict, Profile } from "@core/verdict";
 import type { ResultsFile } from "@core/results";
 import type { RealFailuresFile } from "@core/realFailures";
 import type { CleanFile } from "@core/cleanTasks";
-import type { AdjudicatedFile } from "@core/adjudicated";
+import type { AdjudicatedFile, ReaderCompareFile } from "@core/adjudicated";
 import type { AuditUnit as CoreAuditUnit, Label as AuditLabel, LabelValue } from "@core/audit";
 import type { GoldAction } from "@core/types";
 import type { Evaluation } from "@core/policy/evaluate";
@@ -18,7 +18,7 @@ export type { Message, ToolCall, Order, User, Product, Variant, Address, Payment
 export type { Verdict, Check, Decision, Tier, CheckStatus, Profile } from "@core/verdict";
 export type { AuditLabel, LabelValue, GoldAction };
 export type { Expanded } from "@core/expand";
-export type { RealFailuresFile, CleanFile, AdjudicatedFile };
+export type { RealFailuresFile, CleanFile, AdjudicatedFile, ReaderCompareFile };
 export type { ResultsFile, Interval, RealSplit, RuleRow, SyntheticRow, SplitName, SystemName, MutationType } from "@core/results";
 
 export type Split = "train" | "test";
@@ -169,6 +169,7 @@ export const api = {
   realFailures: () => request<RealFailuresFile>("/api/real-failures"),
   realFailuresClean: () => request<CleanFile>("/api/real-failures/clean"),
   adjudicated: () => request<AdjudicatedFile>("/api/real-failures/adjudicated"),
+  readerCompare: () => request<ReaderCompareFile>("/api/real-failures/reader-compare"),
   auditUnits: (labeller?: string) => request<AuditListItem[]>(`/api/audit/units${query({ labeller })}`),
   auditUnit: (id: string, reveal = false) => request<AuditDetail>(`/api/audit/units/${encodeURIComponent(id)}${reveal ? "?reveal=1" : ""}`),
   postLabel: (body: AuditLabelBody) => request<AuditLabel>("/api/audit/labels", { method: "POST", body: JSON.stringify(body) }),
