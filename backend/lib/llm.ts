@@ -2,6 +2,7 @@ import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { dataDir } from "./data";
+import Anthropic from "@anthropic-ai/sdk";
 import { loadEnv } from "./env";
 
 loadEnv();
@@ -42,6 +43,28 @@ export const offline = () => process.env.AEGIS_OFFLINE === "1";
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
+let anthropic: Anthropic | null = null;
+
+/**
+ * Claude models ("claude-..."), through the official SDK. The key comes from the environment
+ * (ANTHROPIC_API_KEY). Thinking is off: the job is copying the customer's words into a form,
+ * and code checks every quote afterwards. The SDK retries rate limits and server errors itself.
+ */
+async function viaAnthropic(r: LlmRequest): Promise<Omit<LlmResult, "cached">> {
+  anthropic ??= new Anthropic({ maxRetries: 8 });
+  const t = performance.now();
+  const msg = await anthropic.messages.create({
+    model: r.model,
+    max_tokens: r.maxTokens ?? 1200,
+    thinking: { type: "disabled" },
+    system: r.system,
+    messages: [{ role: "user", content: r.user }],
+  });
+  if (msg.stop_reason === "refusal") throw new Error(`anthropic refusal: ${msg.stop_details?.category ?? "unknown"}`);
+  const text = msg.content.flatMap((b) => (b.type === "text" ? [b.text] : [])).join("");
+  return { text, promptTokens: msg.usage.input_tokens, completionTokens: msg.usage.output_tokens, ms: Math.round(performance.now() - t) };
+}
+
 export async function complete(r: LlmRequest): Promise<LlmResult> {
   const file = path.join(CACHE_DIR, `${keyOf(r)}.json`);
   if (fs.existsSync(file)) {
@@ -49,6 +72,13 @@ export async function complete(r: LlmRequest): Promise<LlmResult> {
     return { ...(JSON.parse(fs.readFileSync(file, "utf8")) as Omit<LlmResult, "cached">), cached: true };
   }
   if (offline()) throw new Error("LLM cache miss in offline mode");
+  if (r.model.startsWith("claude-")) {
+    const out = await viaAnthropic(r);
+    fs.mkdirSync(CACHE_DIR, { recursive: true });
+    fs.writeFileSync(file, JSON.stringify(out));
+    stats.network++;
+    return { ...out, cached: false };
+  }
   const key = process.env.GROQ_API_KEY;
   if (!key) throw new Error("GROQ_API_KEY is not set (see backend/.env.example)");
 

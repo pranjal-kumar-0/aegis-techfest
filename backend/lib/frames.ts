@@ -1,13 +1,17 @@
 import { FRAME_MODEL, FRAME_VERSION, SYSTEM, parseFrame, userPrompt, type FrameRequest } from "../core/frame/llm";
 import { complete, peek, type LlmRequest } from "./llm";
 
+/** Reader model. AEGIS_FRAME_MODEL picks another one (for example claude-haiku-5-5); answers are cached per model. */
+export const frameModel = (): string => process.env.AEGIS_FRAME_MODEL ?? FRAME_MODEL;
+
 const request = (userTexts: string[]): LlmRequest => ({
-  model: FRAME_MODEL,
+  model: frameModel(),
   system: SYSTEM,
   user: userPrompt(userTexts),
   promptVersion: FRAME_VERSION,
   json: true,
-  maxTokens: 400,
+  // Claude answers in plain text JSON; leave room so several requests are not cut off.
+  maxTokens: frameModel().startsWith("claude-") ? 1024 : 400,
 });
 
 /** Frame for these customer messages if it is already cached. Never calls the network. */
