@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"exchange\",\"product\":\"T-shirt\",\"wants\":{\"color\":\"purple\",\"size\":\"XL\"},\"quote\":\"I’d like to get one size smaller if possible.\"}]}","promptTokens":560,"completionTokens":67,"ms":872}

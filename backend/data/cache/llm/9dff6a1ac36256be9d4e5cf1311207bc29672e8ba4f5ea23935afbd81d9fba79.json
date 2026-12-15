@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"return\",\"place\":\"Texas\",\"quote\":\"I want to return everything in that order except for the pet bed.\"},{\"action\":\"modify_payment\",\"payment_type\":\"paypal\",\"quote\":\"Yes, refunding to my PayPal is fine.\"}]}","promptTokens":536,"completionTokens":89,"ms":1454}

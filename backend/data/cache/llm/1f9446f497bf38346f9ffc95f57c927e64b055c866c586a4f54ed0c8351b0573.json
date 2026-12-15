@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"cancel\",\"reason\":\"ordered by mistake\",\"quote\":\"Yes, please go ahead and cancel both of those pending orders. The reason is that I ordered the items by mistake.\"},{\"action\":\"cancel\",\"quote\":\"Hi, I’d like to cancel all of my pending orders, please.\"}]}","promptTokens":421,"completionTokens":109,"ms":1220}

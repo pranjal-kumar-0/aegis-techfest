@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"cancel\",\"reason\":\"no longer needed\",\"quote\":\"Yes, cancel both pending orders.\"},{\"action\":\"return\",\"quote\":\"Return everything from the delivered orders except the boots.\"}]}","promptTokens":469,"completionTokens":75,"ms":6031}

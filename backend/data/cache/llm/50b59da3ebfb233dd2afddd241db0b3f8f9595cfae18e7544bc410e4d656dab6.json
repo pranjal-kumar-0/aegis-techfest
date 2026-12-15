@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"modify_user_address\",\"place\":\"Phoenix, AZ\",\"quote\":\"update my address to 157 Oak Street, Suite 258, Phoenix, AZ, 85033, USA\"},{\"product\":\"t-shirt\",\"selector\":\"cheapest\",\"quote\":\"I'm on a quest for the cheapest t-shirt you've got\"}]}","promptTokens":890,"completionTokens":123,"ms":2027}

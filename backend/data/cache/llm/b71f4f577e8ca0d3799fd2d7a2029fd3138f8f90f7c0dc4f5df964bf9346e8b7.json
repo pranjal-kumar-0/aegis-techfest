@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"modify_address\",\"place\":\"NYC\",\"quote\":\"I want to update the delivery address to my NYC address\"},{\"action\":\"modify_items\",\"product\":\"laptop\",\"new_item_id\":\"9844888101\",\"quote\":\"change the laptop to item number 9844888101 instead\"}]}","promptTokens":610,"completionTokens":99,"ms":1032}

@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"exchange\",\"product\":\"Fleece Jacket\",\"wants\":{\"size\":\"large\",\"color\":\"red\",\"zipper\":\"half zipper\"},\"quote\":\"I guess I’d like to change the Fleece Jacket in that order, then. Can I get a large red one with a half zipper instead?\"}]}","promptTokens":476,"completionTokens":105,"ms":1148}

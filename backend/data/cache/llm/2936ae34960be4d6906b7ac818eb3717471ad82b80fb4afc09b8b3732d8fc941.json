@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"exchange\",\"email\":\"amelia.gonzalez4271@example.com\",\"product\":\"T-shirt\",\"wants\":{\"color\":\"red\",\"size\":\"XXL\",\"material\":\"cotton\",\"neckline\":\"crew neck\"},\"payment_type\":\"gift_card\",\"quote\":\"Yes, I definitely want to exchange it\"}]}","promptTokens":1085,"completionTokens":114,"ms":1024}

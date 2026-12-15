@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"return\",\"quote\":\"Yes, please go ahead and start the return for all the items in that order.\"},{\"action\":\"modify_user_address\",\"quote\":\"I'd like to change my default shipping address to my daughter's so I don't have to keep updating it every time.\"}]}","promptTokens":1007,"completionTokens":92,"ms":1063}

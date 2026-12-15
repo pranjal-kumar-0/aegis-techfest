@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"modify_user_address\",\"place\":\"Fort Worth, Texas\",\"quote\":\"If it's different, I'd like to update it to that.\"},{\"action\":\"modify_user_address\",\"place\":\"Fort Worth, TX\",\"quote\":\"Yes, please update it to 445 Maple Drive, Suite 394, Fort Worth, TX 76165. Thank you!\"}]}","promptTokens":538,"completionTokens":129,"ms":1228}

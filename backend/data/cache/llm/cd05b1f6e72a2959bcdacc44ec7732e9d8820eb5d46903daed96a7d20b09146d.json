@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"modify_user_address\",\"quote\":\"I'd like to update both my default account address and all my order shipping addresses, please.\"},{\"action\":\"modify_address\",\"quote\":\"I'd like to update both my default account address and all my order shipping addresses, please.\"}]}","promptTokens":458,"completionTokens":90,"ms":1232}

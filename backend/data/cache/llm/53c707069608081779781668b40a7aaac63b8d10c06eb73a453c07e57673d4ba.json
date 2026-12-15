@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"exchange\",\"product\":\"Fleece Jacket\",\"wants\":{\"color\":\"red\",\"zipper\":\"half zipper\"},\"selector\":\"most recent\"},{\"action\":\"modify_user_address\",\"place\":\"Washington DC\",\"quote\":\"update my default address to my Washington DC one\"}]}","promptTokens":544,"completionTokens":101,"ms":1129}

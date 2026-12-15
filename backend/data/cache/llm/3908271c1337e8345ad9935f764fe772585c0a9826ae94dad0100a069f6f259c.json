@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"exchange\",\"product\":\"perfume\",\"wants\":{\"size\":\"100ml\",\"scent\":\"woody\"},\"payment_type\":\"paypal\",\"payment_original\":true,\"quote\":\"I'd like to exchange my current 30ml bottle for the 100ml woody scent variant, please.\"}]}","promptTokens":549,"completionTokens":102,"ms":1189}

@@ -51,3 +51,19 @@ export type AdjudicatedFile = {
   };
 };
 
+/** One reader's scores on the adjudicated labels (scripts/adjudicate-llm.ts). */
+export type ReaderScore = {
+  realMistakesStopped: Interval;
+  realMistakesStoppedTest: Interval;
+  fineRunsFlagged: Interval;
+  passingRunsFlagged: Interval;
+  labelledPassingWrites: { n: number; flaggedNotNeeded: number; flaggedNeeded: number };
+};
+
+/** Shape of data/results/reader-compare.json: word patterns, the model reader, and either. */
+export type ReaderCompareFile = {
+  meta: { generatedAt: string; command: string; frameModel: string; frameCoverage: number; note: string };
+  lexical: ReaderScore;
+  llm: ReaderScore;
+  either: ReaderScore;
+};

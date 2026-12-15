@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"return\",\"reason\":null,\"quote\":\"I’d like to return most of the items from my recent purchase, except for the coffee machine.\"},{\"action\":\"modify_payment\",\"payment_original\":true,\"quote\":\"I’d like the refund to go back to my original credit card.\"}]}","promptTokens":402,"completionTokens":96,"ms":1172}

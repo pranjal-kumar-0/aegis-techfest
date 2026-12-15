@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"modify_items\",\"product\":\"fleece jacket\",\"wants\":{\"size\":\"large\",\"color\":\"red\",\"zipper\":\"half zipper\"},\"quote\":\"I’d like to change it before it ships, if that’s possible. I want a large, red fleece jacket, but with a half zipper instead of a full one.\"}]}","promptTokens":494,"completionTokens":108,"ms":1100}

@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"exchange\",\"product\":\"fleece jacket\",\"wants\":{\"size\":\"large\",\"color\":\"red\",\"zipper\":\"half zipper\"},\"payment_type\":\"paypal\",\"quote\":\"I want a large, red fleece jacket, but with a half zipper instead of a full zipper.\"}]}","promptTokens":511,"completionTokens":100,"ms":1240}

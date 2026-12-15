@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"return\",\"product\":\"office chair\",\"quote\":\"I want to return it.\"},{\"action\":\"exchange\",\"product\":\"office chair\",\"wants\":{\"product\":\"same chair\"},\"quote\":\"Instead of a return, can I exchange it for the same chair?\"}]}","promptTokens":490,"completionTokens":90,"ms":1346}

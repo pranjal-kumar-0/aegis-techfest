@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"exchange\",\"order_id\":\"W4073673\",\"wants\":{\"processor\":\"i7\",\"ram\":\"8GB\",\"storage\":\"1TB SSD\"},\"payment_type\":\"credit_card\",\"quote\":\"I want to exchange my current laptop for one with an i7 processor, 8GB RAM, and a 1TB SSD.\"}]}","promptTokens":583,"completionTokens":117,"ms":9773}

@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"exchange\",\"product\":\"perfume\",\"wants\":{\"size\":\"100 ml\"},\"payment_type\":\"paypal\",\"payment_original\":true,\"quote\":\"Yes, I'd like to exchange my current bottle for the 100 ml version. Please refund the $10.48 back to my original PayPal.\"}]}","promptTokens":459,"completionTokens":109,"ms":1332}

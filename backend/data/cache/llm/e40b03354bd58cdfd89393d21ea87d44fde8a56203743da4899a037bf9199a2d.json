@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"modify_address\",\"place\":\"Washington DC\",\"quote\":\"I want to change the address for all my pending orders to my Washington DC address.\"},{\"action\":\"modify_user_address\",\"place\":\"Washington DC\",\"quote\":\"I’d like to set that same address as my default.\"}]}","promptTokens":422,"completionTokens":95,"ms":1033}

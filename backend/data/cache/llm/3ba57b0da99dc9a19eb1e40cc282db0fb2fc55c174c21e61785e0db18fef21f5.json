@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"return\",\"product\":\"tablet\",\"reason\":\"damaged\",\"payment_type\":\"gift_card\",\"payment_original\":true,\"quote\":\"Yes, please go ahead and process the return for the tablet and refund it to my original gift card.\"}]}","promptTokens":545,"completionTokens":85,"ms":992}

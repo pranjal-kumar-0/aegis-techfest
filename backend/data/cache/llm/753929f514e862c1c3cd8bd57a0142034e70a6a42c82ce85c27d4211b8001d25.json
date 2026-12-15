@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"exchange\",\"product\":\"jacket\",\"order_id\":\"W2466703\",\"wants\":{\"size\":\"large\",\"color\":\"red\",\"style\":\"half zipper\"},\"new_item_id\":\"8733974883\",\"payment_type\":\"paypal\",\"quote\":\"I'd like to switch to the large red one with the half zipper\"}]}","promptTokens":468,"completionTokens":107,"ms":1176}

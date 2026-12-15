@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"modify_items\",\"product\":\"t-shirt\",\"wants\":{\"color\":\"purple\",\"size\":\"small\",\"neckline\":\"v-neck\",\"material\":\"polyester\"},\"quote\":\"I want them all to be purple, still small, v-neck, and preferably polyester.\"}]}","promptTokens":472,"completionTokens":94,"ms":3506}

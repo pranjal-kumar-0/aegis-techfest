@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"modify_user_address\",\"place\":\"445 Maple Drive (zip 76165)\",\"quote\":\"Yes, it should be 445 Maple Drive, not 443. Can you update that for me?\"},{\"action\":\"modify_address\",\"place\":\"445 Maple Drive\",\"quote\":\"Yes, please update both orders to 445 Maple Drive. Thank you!\"}]}","promptTokens":534,"completionTokens":129,"ms":1092}

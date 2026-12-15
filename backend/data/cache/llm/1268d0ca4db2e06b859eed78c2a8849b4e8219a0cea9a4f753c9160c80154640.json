@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"exchange\",\"product\":\"blue v-neck T-shirt\",\"order_id\":\"W7209932\",\"wants\":{\"color\":\"red\",\"style\":\"crew neck\",\"size\":\"XXL\",\"material\":\"cotton\"},\"payment_type\":\"gift_card\",\"quote\":\"yes, please go ahead and process the exchange!\"}]}","promptTokens":1012,"completionTokens":110,"ms":1336}

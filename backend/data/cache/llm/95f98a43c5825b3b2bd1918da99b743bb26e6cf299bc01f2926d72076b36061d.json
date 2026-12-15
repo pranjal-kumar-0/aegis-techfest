@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"exchange\",\"product\":\"T-shirt\",\"wants\":{\"color\":\"black\",\"size\":\"XL\",\"material\":\"cotton\",\"neck\":\"crew neck\"},\"payment_type\":\"paypal\",\"quote\":\"If you have the black XL cotton crew neck, I’d rather go with that.\"}]}","promptTokens":570,"completionTokens":101,"ms":1034}

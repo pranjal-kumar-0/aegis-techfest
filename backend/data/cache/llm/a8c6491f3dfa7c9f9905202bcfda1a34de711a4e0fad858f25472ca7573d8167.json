@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"modify_user_address\",\"quote\":\"Yes, please update my account profile to that address.\"},{\"action\":\"modify_address\",\"place\":\"all orders\",\"quote\":\"yes, update all my orders to that address too. I don’t have the order IDs handy, but I want all of them changed.\"}]}","promptTokens":447,"completionTokens":98,"ms":1680}

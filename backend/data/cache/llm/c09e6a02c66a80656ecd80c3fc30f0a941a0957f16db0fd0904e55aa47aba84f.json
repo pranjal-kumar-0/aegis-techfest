@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"cancel\",\"product\":\"charger\",\"reason\":\"no longer needed\",\"quote\":\"I'd like to cancel the charger I just bought, since it goes with the tablet.\"},{\"action\":\"return\",\"product\":\"sneaker\",\"payment_type\":\"gift_card\",\"quote\":\"I want to return the sneaker I got.\"}]}","promptTokens":736,"completionTokens":109,"ms":1324}

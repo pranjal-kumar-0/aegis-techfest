@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"return\",\"product\":\"tablet\",\"wants\":{\"color\":\"gold\"},\"selector\":\"most_expensive\",\"payment_type\":\"gift_card\",\"reason\":\"\",\"quote\":\"Please start the return for the gold tablet and refund it to my gift card. Thanks!\"}]}","promptTokens":691,"completionTokens":96,"ms":1020}

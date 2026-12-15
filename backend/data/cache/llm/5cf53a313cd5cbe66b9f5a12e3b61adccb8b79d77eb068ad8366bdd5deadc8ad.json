@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"cancel\",\"reason\":\"no longer needed\",\"quote\":\"I'd like to cancel all my pending orders since I don't need them anymore.\"},{\"action\":\"return\",\"product\":\"Smart Watch\",\"quote\":\"I want to return the \\\"Smart Watch\\\" from the delivered order.\"}]}","promptTokens":446,"completionTokens":102,"ms":974}

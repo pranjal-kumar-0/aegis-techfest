@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"exchange\",\"product\":\"T-shirt\",\"wants\":{\"size\":\"XL\",\"color\":\"black\"},\"payment_original\":true,\"quote\":\"Yes, please go ahead and exchange my red XXL T-shirt for the black XL one. I'm fine with using the same payment method for any price difference.\"}]}","promptTokens":799,"completionTokens":107,"ms":1181}

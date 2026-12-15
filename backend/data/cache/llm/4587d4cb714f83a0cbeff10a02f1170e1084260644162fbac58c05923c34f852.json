@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"exchange\",\"product\":\"fleece jacket\",\"order_id\":\"#W6832752\",\"wants\":{\"size\":\"large\",\"color\":\"red\",\"zip\":\"half zipper\"},\"quote\":\"I want to exchange it for a large red one with a half zipper.\"}]}","promptTokens":582,"completionTokens":90,"ms":1264}

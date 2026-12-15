@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"cancel\",\"reason\":\"no longer needed\",\"quote\":\"Yes, please, I definitely want to cancel that order.\"},{\"action\":\"return\",\"quote\":\"are there any other orders that might be eligible for cancellation or return?\"}]}","promptTokens":766,"completionTokens":85,"ms":1059}

@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"exchange\",\"product\":\"laptop\",\"wants\":{\"screen_size\":\"15-inch\",\"ram\":\"8GB\",\"processor\":\"i7\",\"storage\":\"1TB SSD\"},\"payment_original\":true,\"quote\":\"I just want to swap the 15-inch, 32GB laptop I got for the i7, 8GB, 1TB SSD version.\"}]}","promptTokens":668,"completionTokens":124,"ms":1746}

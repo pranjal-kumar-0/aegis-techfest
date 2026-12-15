@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"modify_items\",\"product\":\"boots\",\"order_id\":\"W5199551\",\"wants\":{\"size\":\"8\"},\"payment_type\":\"gift_card\",\"quote\":\"please go ahead and change the size to 8\"}]}","promptTokens":558,"completionTokens":77,"ms":1500}

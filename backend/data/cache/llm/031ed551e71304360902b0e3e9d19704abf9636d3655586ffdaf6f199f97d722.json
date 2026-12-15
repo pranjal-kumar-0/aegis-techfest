@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"exchange\",\"order_id\":\"W7209932\",\"product\":\"T-shirt\",\"wants\":{\"color\":\"red\",\"size\":\"XXL\",\"material\":\"cotton\",\"neck\":\"crew neck\"},\"payment_type\":\"gift_card\",\"quote\":\"Let's go ahead and do the exchange, please. I'm excited to get the new shirt!\"}]}","promptTokens":983,"completionTokens":119,"ms":1224}

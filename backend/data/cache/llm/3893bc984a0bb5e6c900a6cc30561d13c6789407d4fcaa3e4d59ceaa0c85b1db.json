@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"modify_payment\",\"payment_type\":\"credit_card\",\"quote\":\"Yes, that's correct. Please go ahead and change it to my Visa ending in 8902. Thank you!\"}]}","promptTokens":586,"completionTokens":73,"ms":1500}

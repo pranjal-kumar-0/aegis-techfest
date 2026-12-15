@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"modify_payment\",\"payment_type\":\"credit_card\",\"quote\":\"Can I split the payment with another card?\"},{\"action\":\"cancel\",\"reason\":\"ordered by mistake\",\"quote\":\"Yes, please cancel it. Reason: ordered by mistake.\"}]}","promptTokens":545,"completionTokens":97,"ms":1225}

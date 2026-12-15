@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"return\",\"quote\":\"I want to return everything I ordered.\"},{\"action\":\"return\",\"quote\":\"I have two orders. I want to return everything from both.\"},{\"action\":\"return\",\"payment_original\":true,\"quote\":\"Fine, just refund to the original payment methods then.\"}]}","promptTokens":441,"completionTokens":96,"ms":1140}

@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"return\",\"product\":\"everything from that order except the Espresso Machine\",\"payment_original\":true,\"payment_type\":\"credit_card\",\"quote\":\"I'd like to return everything from that order except for the coffee machine.\"}]}","promptTokens":507,"completionTokens":79,"ms":1128}

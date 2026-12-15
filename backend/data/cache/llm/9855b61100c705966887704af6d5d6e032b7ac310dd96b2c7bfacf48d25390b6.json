@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"modify_user_address\",\"place\":\"Seattle\",\"quote\":\"could you update my default shipping address to the one I used for this order? I'll be spending more time at my parents' place in Seattle, and it'd be great if future orders went there automatically.\"}]}","promptTokens":1452,"completionTokens":89,"ms":1229}

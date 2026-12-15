@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"modify_items\",\"product\":\"backpack\",\"wants\":{\"size\":\"medium\",\"material\":\"polyester\",\"color\":\"grey\"},\"payment_type\":\"paypal\",\"quote\":\"I’d like to update just the backpack to the grey, medium, polyester option and use PayPal for the price difference?\"}]}","promptTokens":825,"completionTokens":104,"ms":1186}

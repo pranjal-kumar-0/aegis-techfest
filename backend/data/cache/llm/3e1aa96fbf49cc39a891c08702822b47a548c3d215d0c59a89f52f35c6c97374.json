@@ -1,0 +1,1 @@
+{"text":"```json\n{\"requests\":[{\"action\":\"exchange\",\"product\":\"Midnight Blossom\",\"wants\":{\"size\":\"100ml\"},\"payment_type\":\"paypal\",\"payment_original\":true,\"quote\":\"Yes, I confirm that I'd like to proceed with the exchange and have the refund sent to my PayPal.\"}]}\n```","promptTokens":603,"completionTokens":109,"ms":1223}

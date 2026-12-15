@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"return\",\"product\":\"everything except for the tablet\",\"order_id\":null,\"quote\":\"I'd like to return everything except for the tablet.\"},{\"action\":\"return\",\"product\":\"E-Reader\",\"quote\":\"There's also an E-Reader in the order that I want to send back.\"}]}","promptTokens":529,"completionTokens":96,"ms":1304}

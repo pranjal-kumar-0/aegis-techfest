@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"exchange\",\"product\":\"500ml water bottle\",\"wants\":{\"size\":\"1L\",\"color\":\"black\"},\"quote\":\"I want the 1L black bottle instead of the 500ml one.\"}]}","promptTokens":504,"completionTokens":73,"ms":1060}

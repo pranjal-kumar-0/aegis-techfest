@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"return\",\"quote\":\"I’d like to return most of the items from my recent purchase, except for the coffee machine.\"},{\"action\":\"return\",\"payment_type\":\"credit_card\",\"quote\":\"refunding the amount back to my Visa ending in 8991 works perfectly\"}]}","promptTokens":465,"completionTokens":97,"ms":939}

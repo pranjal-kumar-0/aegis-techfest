@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"modify_user_address\",\"order_id\":\"W1845024\",\"place\":\"Seattle\",\"quote\":\"could you update my default address in my user profile to match the Seattle address from this order?\"}]}","promptTokens":1112,"completionTokens":69,"ms":1997}

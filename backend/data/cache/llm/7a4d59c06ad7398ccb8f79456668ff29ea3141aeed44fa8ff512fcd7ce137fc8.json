@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"exchange\",\"product\":\"office chair\",\"quote\":\"Actually, can I think about it for a bit?\"},{\"action\":\"exchange\",\"product\":\"office chair\",\"wants\":{\"item\":\"same chair\"},\"quote\":\"I changed my mind. Can I exchange it for the same chair instead?\"}]}","promptTokens":455,"completionTokens":104,"ms":1335}

@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"cancel\",\"quote\":\"I'd like to cancel any orders that haven't shipped yet\"},{\"action\":\"return\",\"product\":\"Smart Watch\",\"order_id\":\"W9389413\",\"quote\":\"I want to return the Smart Watch from the delivered order #W9389413.\"}]}","promptTokens":456,"completionTokens":100,"ms":1432}

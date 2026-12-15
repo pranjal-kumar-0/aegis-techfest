@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"modify_items\",\"product\":\"1000ml water bottle\",\"wants\":{\"size\":\"1000ml\",\"color\":\"same color as the other bottle I just ordered\"},\"quote\":\"I actually wanted the bigger one, the 1000ml bottle, like the other one I just ordered. Is it possible to change it?\"}]}","promptTokens":585,"completionTokens":111,"ms":1277}

@@ -1,0 +1,1 @@
+{"text":"```json\n{\"requests\":[{\"action\":\"exchange\",\"product\":\"500ml water bottle\",\"wants\":{\"capacity\":\"1L\",\"color\":\"black\"},\"reason\":null,\"quote\":\"I want to switch it for the 1000ml bottle I just ordered as well. Is that possible?\"}]}\n```","promptTokens":537,"completionTokens":97,"ms":1196}

@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"exchange\",\"product\":\"desk lamp\",\"wants\":{\"color\":\"silver\",\"brightness\":\"low\",\"power_source\":\"AC adapter\"},\"quote\":\"I’d like to exchange my current desk lamp for the silver one with low brightness and an AC adapter.\"}]}","promptTokens":580,"completionTokens":97,"ms":1007}

@@ -1,0 +1,1 @@
+{"text":"{\"requests\":[{\"action\":\"exchange\",\"product\":\"tablet\",\"quote\":\"I'd like to exchange it for the same model.\"},{\"action\":\"return\",\"product\":\"tablet\",\"reason\":\"damaged\",\"payment_type\":\"gift_card\",\"quote\":\"I'd rather just return the damaged tablet for a refund, then.\"}]}","promptTokens":506,"completionTokens":104,"ms":1905}

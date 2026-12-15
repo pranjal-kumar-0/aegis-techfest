@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-15T09:48:26.308Z",
+    "command": "npx tsx scripts/adjudicate-llm.ts",
+    "frameModel": "claude-haiku-5-5",
+    "frameCoverage": 0.9345890410958904,
+    "note": "Same engine, same labels. Only the reader of the customer's words differs. Writes without a cached frame fall back to the word patterns."
+  },
+  "lexical": {
+    "realMistakesStopped": {
+      "est": 0.5681818181818182,
+      "lo": 0.436046511627907,
+      "hi": 0.69375,
+      "n": 176
+    },
+    "realMistakesStoppedTest": {
+      "est": 0.484375,
+      "lo": 0.2542372881355932,
+      "hi": 0.7321428571428571,
+      "n": 64
+    },
+    "fineRunsFlagged": {
+      "est": 0.20610687022900764,
+      "lo": 0.10256410256410256,
+      "hi": 0.3384615384615385,
+      "n": 131
+    },
+    "passingRunsFlagged": {
+      "est": 0.17673716012084592,
+      "lo": 0.12371888726207907,
+      "hi": 0.2290852228303362,
+      "n": 1324
+    },
+    "labelledPassingWrites": {
+      "n": 231,
+      "flaggedNotNeeded": 85,
+      "flaggedNeeded": 11
+    }
+  },
+  "llm": {
+    "realMistakesStopped": {
+      "est": 0.5,
+      "lo": 0.39473684210526316,
+      "hi": 0.6045197740112994,
+      "n": 176
+    },
+    "realMistakesStoppedTest": {
+      "est": 0.546875,
+      "lo": 0.35294117647058826,
+      "hi": 0.7464788732394366,
+      "n": 64
+    },
+    "fineRunsFlagged": {
+      "est": 0.2900763358778626,
+      "lo": 0.176,
+      "hi": 0.3984375,
+      "n": 131
+    },
+    "passingRunsFlagged": {
+      "est": 0.2243202416918429,
+      "lo": 0.17301829268292682,
+      "hi": 0.2786516853932584,
+      "n": 1324
+    },
+    "labelledPassingWrites": {
+      "n": 231,
+      "flaggedNotNeeded": 80,
+      "flaggedNeeded": 7
+    }
+  },
+  "either": {
+    "realMistakesStopped": {
+      "est": 0.625,
+      "lo": 0.5178571428571429,
+      "hi": 0.7272727272727273,
+      "n": 176
+    },
+    "realMistakesStoppedTest": {
+      "est": 0.59375,
+      "lo": 0.4166666666666667,
+      "hi": 0.7857142857142857,
+      "n": 64
+    },
+    "fineRunsFlagged": {
+      "est": 0.3511450381679389,
+      "lo": 0.23333333333333334,
+      "hi": 0.4772727272727273,
+      "n": 131
+    },
+    "passingRunsFlagged": {
+      "est": 0.2552870090634441,
+      "lo": 0.19985358711566617,
+      "hi": 0.31169811320754715,
+      "n": 1324
+    },
+    "labelledPassingWrites": {
+      "n": 231,
+      "flaggedNotNeeded": 95,
+      "flaggedNeeded": 11
+    }
+  }
+}

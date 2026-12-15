@@ -1,0 +1,1 @@
+{"text":"```json\n{\"requests\":[{\"action\":\"return\",\"product\":\"digital camera\",\"order_id\":\"#W4689314\",\"payment_type\":\"credit_card\",\"payment_original\":true,\"quote\":\"I want to return the digital camera from order #W4689314. Please refund the amount to my original Mastercard ending in 8484.\"}]}\n```","promptTokens":524,"completionTokens":104,"ms":1057}
