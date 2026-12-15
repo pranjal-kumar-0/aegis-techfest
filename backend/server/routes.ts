@@ -104,6 +104,11 @@ api.get("/real-failures/clean", (c) => {
   const r = loadRealFailures("real-failures-clean.json");
   return r ? c.json(r) : c.json({ error: "real-failures-clean.json not found, run npm run eval:clean" }, 404);
 });
+/** Hand adjudicated real failures (every wrong-write run read and labelled). Written by `npm run eval:adjudicated`. */
+api.get("/real-failures/adjudicated", (c) => {
+  const r = loadRealFailures("adjudicated.json");
+  return r ? c.json(r) : c.json({ error: "adjudicated.json not found, run npm run eval:adjudicated" }, 404);
+});
 api.get("/real-failures/sample", (c) => {
   const r = loadRealFailures("real-failures-sample.json");
   return r ? c.json(r) : c.json({ error: "real-failures-sample.json not found, run npm run eval:real" }, 404);
