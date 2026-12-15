@@ -12,6 +12,8 @@
     "eval": "tsx scripts/eval.ts",
     "eval:real": "tsx scripts/eval-real.ts",
     "eval:clean": "tsx scripts/eval-clean.ts",
+    "eval:adjudicated": "tsx scripts/adjudicate-score.ts",
+    "adjudicate:export": "tsx scripts/adjudicate-export.ts",
     "frames": "tsx scripts/frames.ts",
     "judge": "tsx scripts/judge.ts",
     "check-text": "tsx scripts/check-text.ts",

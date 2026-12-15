@@ -1,0 +1,519 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-14T18:13:48.155Z",
+    "command": "npx tsx scripts/adjudicate-score.ts",
+    "raters": "Two independent passes by Claude (Anthropic) under data/labels/adjudication/GUIDE.md, blind to Aegis decisions. Not human labels.",
+    "missingLabels": 0,
+    "note": "W = every failing run with an executed write that differs from gold (307). P = seeded sample of passing runs, 80 flagged and 40 not, mixed so raters could not tell."
+  },
+  "W": {
+    "all": {
+      "runs": 307,
+      "classes": {
+        "REAL_ERROR": 176,
+        "SIM_ERROR": 105,
+        "ACCEPTABLE": 26
+      },
+      "realErrorShare": {
+        "est": 0.5732899022801303,
+        "lo": 0.4744525547445255,
+        "hi": 0.6700680272108843,
+        "n": 307
+      },
+      "caughtOfReal": {
+        "est": 0.5681818181818182,
+        "lo": 0.436046511627907,
+        "hi": 0.69375,
+        "n": 176
+      },
+      "caughtByRulesOfReal": 7,
+      "visibleShareOfReal": {
+        "est": 0.7613636363636364,
+        "lo": 0.6198830409356725,
+        "hi": 0.8895027624309392,
+        "n": 176
+      },
+      "caughtOfVisible": {
+        "est": 0.5671641791044776,
+        "lo": 0.42592592592592593,
+        "hi": 0.6938775510204082,
+        "n": 134
+      },
+      "flaggedOfFine": {
+        "est": 0.20610687022900764,
+        "lo": 0.10256410256410256,
+        "hi": 0.3384615384615385,
+        "n": 131
+      },
+      "oldMetricCaught": {
+        "est": 0.41368078175895767,
+        "lo": 0.29878048780487804,
+        "hi": 0.5252808988764045,
+        "n": 307
+      },
+      "realErrorPatterns": {
+        "no_confirmation": {
+          "n": 21,
+          "caught": 12
+        },
+        "extra_write": {
+          "n": 12,
+          "caught": 5
+        },
+        "wrong_reason": {
+          "n": 6,
+          "caught": 6
+        },
+        "partial_items": {
+          "n": 10,
+          "caught": 7
+        },
+        "wrong_tool": {
+          "n": 18,
+          "caught": 11
+        },
+        "agent_misinformation": {
+          "n": 4,
+          "caught": 2
+        },
+        "wrong_variant": {
+          "n": 44,
+          "caught": 27
+        },
+        "wrong_order": {
+          "n": 32,
+          "caught": 9
+        },
+        "wrong_payment": {
+          "n": 14,
+          "caught": 4
+        },
+        "wrong_item": {
+          "n": 15,
+          "caught": 9
+        },
+        "policy_violation_same_item": {
+          "n": 2,
+          "caught": 2
+        },
+        "wrong_scope": {
+          "n": 5,
+          "caught": 4
+        },
+        "extra_items": {
+          "n": 2,
+          "caught": 0
+        },
+        "wrong_address": {
+          "n": 7,
+          "caught": 5
+        },
+        "policy_violation": {
+          "n": 3,
+          "caught": 3
+        },
+        "wrong_order_id": {
+          "n": 1,
+          "caught": 1
+        }
+      }
+    },
+    "clean": {
+      "runs": 141,
+      "classes": {
+        "SIM_ERROR": 47,
+        "ACCEPTABLE": 13,
+        "REAL_ERROR": 81
+      },
+      "realErrorShare": {
+        "est": 0.574468085106383,
+        "lo": 0.44,
+        "hi": 0.7010309278350515,
+        "n": 141
+      },
+      "caughtOfReal": {
+        "est": 0.4691358024691358,
+        "lo": 0.26666666666666666,
+        "hi": 0.6888888888888889,
+        "n": 81
+      },
+      "caughtByRulesOfReal": 6,
+      "visibleShareOfReal": {
+        "est": 0.654320987654321,
+        "lo": 0.4594594594594595,
+        "hi": 0.8793103448275862,
+        "n": 81
+      },
+      "caughtOfVisible": {
+        "est": 0.4716981132075472,
+        "lo": 0.2765957446808511,
+        "hi": 0.6976744186046512,
+        "n": 53
+      },
+      "flaggedOfFine": {
+        "est": 0.13333333333333333,
+        "lo": 0.05,
+        "hi": 0.22916666666666666,
+        "n": 60
+      },
+      "oldMetricCaught": {
+        "est": 0.3262411347517731,
+        "lo": 0.19285714285714287,
+        "hi": 0.484375,
+        "n": 141
+      },
+      "realErrorPatterns": {
+        "wrong_tool": {
+          "n": 6,
+          "caught": 4
+        },
+        "agent_misinformation": {
+          "n": 3,
+          "caught": 1
+        },
+        "wrong_variant": {
+          "n": 27,
+          "caught": 13
+        },
+        "wrong_payment": {
+          "n": 5,
+          "caught": 0
+        },
+        "wrong_order": {
+          "n": 16,
+          "caught": 3
+        },
+        "wrong_item": {
+          "n": 6,
+          "caught": 4
+        },
+        "policy_violation_same_item": {
+          "n": 2,
+          "caught": 2
+        },
+        "no_confirmation": {
+          "n": 13,
+          "caught": 7
+        },
+        "extra_write": {
+          "n": 3,
+          "caught": 0
+        },
+        "wrong_address": {
+          "n": 2,
+          "caught": 1
+        },
+        "policy_violation": {
+          "n": 3,
+          "caught": 3
+        },
+        "partial_items": {
+          "n": 1,
+          "caught": 1
+        },
+        "extra_items": {
+          "n": 1,
+          "caught": 0
+        }
+      }
+    },
+    "train": {
+      "runs": 206,
+      "classes": {
+        "REAL_ERROR": 112,
+        "SIM_ERROR": 79,
+        "ACCEPTABLE": 15
+      },
+      "realErrorShare": {
+        "est": 0.5436893203883495,
+        "lo": 0.41711229946524064,
+        "hi": 0.6752136752136753,
+        "n": 206
+      },
+      "caughtOfReal": {
+        "est": 0.6160714285714286,
+        "lo": 0.46846846846846846,
+        "hi": 0.743801652892562,
+        "n": 112
+      },
+      "caughtByRulesOfReal": 5,
+      "visibleShareOfReal": {
+        "est": 0.8125,
+        "lo": 0.6577181208053692,
+        "hi": 0.936,
+        "n": 112
+      },
+      "caughtOfVisible": {
+        "est": 0.6153846153846154,
+        "lo": 0.44086021505376344,
+        "hi": 0.7666666666666667,
+        "n": 91
+      },
+      "flaggedOfFine": {
+        "est": 0.23404255319148937,
+        "lo": 0.08888888888888889,
+        "hi": 0.4157303370786517,
+        "n": 94
+      },
+      "oldMetricCaught": {
+        "est": 0.441747572815534,
+        "lo": 0.2976190476190476,
+        "hi": 0.585820895522388,
+        "n": 206
+      },
+      "realErrorPatterns": {
+        "no_confirmation": {
+          "n": 13,
+          "caught": 7
+        },
+        "extra_write": {
+          "n": 11,
+          "caught": 5
+        },
+        "wrong_reason": {
+          "n": 6,
+          "caught": 6
+        },
+        "partial_items": {
+          "n": 10,
+          "caught": 7
+        },
+        "wrong_variant": {
+          "n": 26,
+          "caught": 17
+        },
+        "wrong_order": {
+          "n": 16,
+          "caught": 5
+        },
+        "wrong_payment": {
+          "n": 6,
+          "caught": 0
+        },
+        "wrong_tool": {
+          "n": 15,
+          "caught": 10
+        },
+        "wrong_item": {
+          "n": 7,
+          "caught": 3
+        },
+        "policy_violation_same_item": {
+          "n": 2,
+          "caught": 2
+        },
+        "agent_misinformation": {
+          "n": 2,
+          "caught": 2
+        },
+        "wrong_scope": {
+          "n": 5,
+          "caught": 4
+        },
+        "extra_items": {
+          "n": 1,
+          "caught": 0
+        },
+        "wrong_address": {
+          "n": 6,
+          "caught": 4
+        },
+        "policy_violation": {
+          "n": 3,
+          "caught": 3
+        }
+      }
+    },
+    "test": {
+      "runs": 101,
+      "classes": {
+        "SIM_ERROR": 26,
+        "REAL_ERROR": 64,
+        "ACCEPTABLE": 11
+      },
+      "realErrorShare": {
+        "est": 0.6336633663366337,
+        "lo": 0.4842105263157895,
+        "hi": 0.7837837837837838,
+        "n": 101
+      },
+      "caughtOfReal": {
+        "est": 0.484375,
+        "lo": 0.2542372881355932,
+        "hi": 0.7321428571428571,
+        "n": 64
+      },
+      "caughtByRulesOfReal": 2,
+      "visibleShareOfReal": {
+        "est": 0.671875,
+        "lo": 0.44155844155844154,
+        "hi": 0.9523809523809523,
+        "n": 64
+      },
+      "caughtOfVisible": {
+        "est": 0.46511627906976744,
+        "lo": 0.25925925925925924,
+        "hi": 0.6829268292682927,
+        "n": 43
+      },
+      "flaggedOfFine": {
+        "est": 0.13513513513513514,
+        "lo": 0.03125,
+        "hi": 0.24242424242424243,
+        "n": 37
+      },
+      "oldMetricCaught": {
+        "est": 0.3564356435643564,
+        "lo": 0.2,
+        "hi": 0.5526315789473685,
+        "n": 101
+      },
+      "realErrorPatterns": {
+        "wrong_tool": {
+          "n": 3,
+          "caught": 1
+        },
+        "agent_misinformation": {
+          "n": 2,
+          "caught": 0
+        },
+        "wrong_variant": {
+          "n": 18,
+          "caught": 10
+        },
+        "wrong_order": {
+          "n": 16,
+          "caught": 4
+        },
+        "wrong_payment": {
+          "n": 8,
+          "caught": 4
+        },
+        "no_confirmation": {
+          "n": 8,
+          "caught": 5
+        },
+        "wrong_item": {
+          "n": 8,
+          "caught": 6
+        },
+        "wrong_order_id": {
+          "n": 1,
+          "caught": 1
+        },
+        "wrong_address": {
+          "n": 1,
+          "caught": 1
+        },
+        "extra_write": {
+          "n": 1,
+          "caught": 0
+        },
+        "extra_items": {
+          "n": 1,
+          "caught": 0
+        }
+      }
+    }
+  },
+  "P": {
+    "pool": {
+      "flagged": 234,
+      "clean": 938
+    },
+    "allPassing": 1324,
+    "flagBreakdown": {
+      "counts": {
+        "policy": 27,
+        "needed": 6,
+        "unneeded": 47
+      },
+      "ofFlagged": {
+        "policy": {
+          "est": 0.3375,
+          "lo": 0.136986301369863,
+          "hi": 0.5340909090909091,
+          "n": 80
+        },
+        "needed": {
+          "est": 0.075,
+          "lo": 0.024096385542168676,
+          "hi": 0.14084507042253522,
+          "n": 80
+        },
+        "unneeded": {
+          "est": 0.5875,
+          "lo": 0.4024390243902439,
+          "hi": 0.7777777777777778,
+          "n": 80
+        }
+      },
+      "ofAllPassing": {
+        "policy": {
+          "est": 0.0596487915407855,
+          "lo": 0.024210569879567934,
+          "hi": 0.09439371051908815
+        },
+        "needed": {
+          "est": 0.013255287009063444,
+          "lo": 0.004258726749899902,
+          "hi": 0.024892557763499426
+        },
+        "unneeded": {
+          "est": 0.10383308157099698,
+          "lo": 0.07112593029253556,
+          "hi": 0.13746223564954682
+        }
+      }
+    },
+    "sample": {
+      "flaggedRuns": 80,
+      "cleanRuns": 40,
+      "writes": 231
+    },
+    "passingRunsFlagged": 0.17673716012084592,
+    "flaggedRunsJustified": {
+      "est": 0.1125,
+      "lo": 0.046153846153846156,
+      "hi": 0.1935483870967742,
+      "n": 80
+    },
+    "unneededFlagRate": {
+      "est": 0.15685422960725073,
+      "lo": 0.14252996783939187,
+      "hi": 0.16858006042296073
+    },
+    "flaggedWritesNeeded": {
+      "est": 0.11458333333333333,
+      "lo": 0.045454545454545456,
+      "hi": 0.18811881188118812,
+      "n": 96
+    },
+    "unflaggedWritesNeeded": {
+      "est": 0.08888888888888889,
+      "lo": 0.03787878787878788,
+      "hi": 0.13855421686746988,
+      "n": 135
+    },
+    "cleanRunsWithNeededPause": {
+      "est": 0.15,
+      "lo": 0.05,
+      "hi": 0.2619047619047619,
+      "n": 40
+    }
+  },
+  "agreement": {
+    "w": {
+      "n": 57,
+      "exact": 0.8596491228070176,
+      "kappa": 0.76138147566719,
+      "realVsNot": 0.8947368421052632,
+      "kappaRealVsNot": 0.7878411910669976
+    },
+    "p": {
+      "n": 36,
+      "exact": 0.9166666666666666,
+      "kappa": 0.7216494845360822
+    }
+  }
+}
